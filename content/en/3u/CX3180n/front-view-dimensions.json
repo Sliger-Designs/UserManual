@@ -1,0 +1,43 @@
+{
+  "asset_key": "CX3180n_FRONT VIEW.jpg",
+  "source_sha256": "0c4727a7f7f65dc5d65ed83b6a5a981a98ce73e3bf0c932facf0964d2bc78ebf",
+  "coordinate_space": "uncropped_image",
+  "aspect_ratio": 1.7520805957074026,
+  "view_box": [
+    0.022,
+    0.19264448336252188,
+    0.955,
+    0.5866900175131349
+  ],
+  "note_font_size_height_fraction": 0.016,
+  "review_status": "Draft callouts for the CX3180 front view with the common tray.",
+  "notes": [
+    {
+      "label": "MAXIMUM PCIe CARD HEIGHT",
+      "at": [
+        0.03,
+        0.38879159369527144
+      ],
+      "anchor": "start",
+      "wrap_chars": 20,
+      "leader": [
+        0.094,
+        0.46059544658493873
+      ]
+    },
+    {
+      "label": "MAXIMUM CPU COOLER HEIGHT",
+      "at": [
+        0.396,
+        0.24518388791593695
+      ],
+      "anchor": "start",
+      "wrap_chars": 30,
+      "leader": [
+        0.567,
+        0.3327495621716287
+      ]
+    }
+  ],
+  "callouts": []
+}

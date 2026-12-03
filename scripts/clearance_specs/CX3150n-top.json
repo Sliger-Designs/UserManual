@@ -1,0 +1,135 @@
+{
+  "image": "illustrations/3u/CX3150n/CX3150n_TOP VIEW.jpg",
+  "annotation": "content/en/3u/CX3150n/top-view-dimensions.json",
+  "frame_px": [
+    850,
+    485
+  ],
+  "view_box_px": [
+    22,
+    8,
+    806,
+    471
+  ],
+  "note_font_size_height_fraction": 0.018,
+  "review_status": "Draft top-view callouts for review against the Solid Edge PMI.",
+  "notes": [
+    {
+      "label": "MAXIMUM MOTHERBOARD WIDTH WITHOUT SIDE FAN",
+      "at": [
+        300,
+        11
+      ],
+      "anchor": "start",
+      "leader": [
+        379,
+        46
+      ],
+      "wrap_chars": 55
+    },
+    {
+      "label": "FAN BRACKET TO MOTHERBOARD EDGE",
+      "at": [
+        153,
+        113
+      ],
+      "anchor": "end",
+      "leader": [
+        253,
+        74
+      ],
+      "wrap_chars": 22
+    },
+    {
+      "label": "MINI-ITX BOARD EDGE TO 25mm SIDE FAN",
+      "at": [
+        160,
+        55
+      ],
+      "anchor": "end",
+      "leader": [
+        273,
+        64
+      ],
+      "wrap_chars": 22
+    },
+    {
+      "label": "MAXIMUM PCIe CARD LENGTH",
+      "at": [
+        145,
+        145
+      ],
+      "anchor": "end",
+      "leader": [
+        198,
+        144
+      ],
+      "wrap_chars": 26
+    },
+    {
+      "label": "MAXIMUM PSU LENGTH TO TRAY EDGE",
+      "at": [
+        689,
+        125
+      ],
+      "anchor": "start",
+      "leader": [
+        635,
+        127
+      ],
+      "wrap_chars": 24
+    },
+    {
+      "label": "DISTANCE FROM REAR OF CASE TO BACK OF RACK EARS",
+      "at": [
+        716,
+        211
+      ],
+      "anchor": "start",
+      "leader": [
+        663,
+        210
+      ],
+      "wrap_chars": 24
+    },
+    {
+      "label": "TOTAL CASE WIDTH",
+      "at": [
+        649,
+        18
+      ],
+      "anchor": "start",
+      "leader": [
+        549,
+        30
+      ],
+      "wrap_chars": 26
+    },
+    {
+      "label": "HANDLE PROJECTION PAST RACK POST",
+      "at": [
+        150,
+        452
+      ],
+      "anchor": "end",
+      "leader": [
+        205,
+        421
+      ],
+      "wrap_chars": 24
+    },
+    {
+      "label": "TOTAL WIDTH WITH RACK EARS INSTALLED",
+      "at": [
+        615,
+        472
+      ],
+      "anchor": "start",
+      "leader": [
+        541,
+        455
+      ],
+      "wrap_chars": 42
+    }
+  ]
+}

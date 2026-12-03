@@ -65,7 +65,10 @@ def content_inset(path, pad=0.03):
 def top_view_drawing(item):
     """Top-view clearance drawings are tall: their notes go in a left column and the drawing's
     empty margins are cropped so it fills the rest of the page."""
-    return item['layout'] == 'reference-drawing' and any('TOP VIEW' in name.upper() for name in item['images'] if not pending_image(name))
+    return item['layout'] == 'reference-drawing' and any(
+        'TOP VIEW' in name.upper() or item.get('layout_variant') in ('notes-above', 'notes-narrow')
+        for name in item['images'] if not pending_image(name)
+    )
 
 
 def load(model):
@@ -163,8 +166,9 @@ def build(model, browser_path, public_preview=False, localizer=None, html_only=F
         if item['layout'] == 'cover':
             sources = []  # The cover template shows no Markdown; it is not a translation source.
         sections = []
+        markdown_layout = 'visual-left' if item.get('layout_variant') == 'visual-left' else item['layout']
         for source_index, source_path in enumerate(sources):
-            source = read_markdown(content_directory(model) / source_path, item['layout'], number)
+            source = read_markdown(content_directory(model) / source_path, markdown_layout, number)
             if source_index == 0:
                 for rule in compatibility_rules:
                     if height_u == rule['scope']['height_u'] and item['id'] in rule['scope']['page_ids']:
@@ -176,6 +180,14 @@ def build(model, browser_path, public_preview=False, localizer=None, html_only=F
         sections, contact = split_contact(item['layout'], sections)
         page['contact_html'] = keep_units_together(contact)
         page['html'] = keep_units_together(''.join('<div class="reference-section">' + section + '</div>' for section in sections) if len(sections) > 1 else (sections[0] if sections else ''))
+        if item.get('layout_variant') == 'visual-left':
+            # Text before the chosen step heading sits above the illustration in the left column;
+            # the rest fills the right column.
+            headings = [match.start() for match in re.finditer('<h3', page['html'])]
+            cut = headings[item['split_before_heading'] - 1]
+            page['html'], page['html_right'] = page['html'][:cut], page['html'][cut:]
+        if item.get('right_illustration'):
+            assert item.get('layout_variant') == 'visual-left' and item['images'][-1] == item['right_illustration'], item['id']
         page['images'] = []
         page['side_notes'] = top_view_drawing(item)
         for name in item['images']:

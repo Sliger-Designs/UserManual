@@ -101,12 +101,12 @@ class TokenLocalizer(Localizer):
 
     Strings become `@@S-<id>@@`. Markdown becomes `@@MD-<index>-A@@` (HTML up to and
     including the first `</p>`) and `@@MD-<index>-B@@` (the rest), so templates that
-    split rendered Markdown still place each part correctly. Front I/O and illustrated-card
-    Markdown keep their `###` headings: `F0` is the introduction and `D<n>` each heading's
-    text; `T<n>` is a front I/O title (number stripped), `H<n>` a card heading as written.
+    split rendered Markdown still place each part correctly. Front I/O, illustrated cards,
+    and visual-left procedures keep their `###` headings: `F0` is the introduction and
+    `D<n>` each heading's text; `T<n>` strips the step number and `H<n>` keeps it.
     On reference-column pages, `C` is the contact block after a `---` rule.
     """
-    HEADING_LAYOUTS = {'front-io': 'T', 'illustrated-cards': 'H'}
+    HEADING_LAYOUTS = {'front-io': 'T', 'illustrated-cards': 'H', 'visual-left': 'H'}
     language = '@@LANG@@'
 
     def __init__(self, catalog, markdown_files):

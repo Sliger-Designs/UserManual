@@ -1,0 +1,160 @@
+{
+  "asset_key": "CX3180g_TOP VIEW.jpg",
+  "source_sha256": "33617bbeae493ce73086cb4fd18cac5f63d523c9cc78b64700242b19bbbed106",
+  "coordinate_space": "uncropped_image",
+  "aspect_ratio": 1.7520805957074026,
+  "view_box": [
+    0.02588235294117647,
+    0.016494845360824743,
+    0.9482352941176471,
+    0.9711340206185567
+  ],
+  "note_font_size_height_fraction": 0.018,
+  "review_status": "Draft top-view callouts for review against the Solid Edge PMI.",
+  "notes": [
+    {
+      "label": "MAXIMUM MOTHERBOARD WIDTH WITHOUT SIDE FAN",
+      "at": [
+        0.11764705882352941,
+        0.03505154639175258
+      ],
+      "anchor": "start",
+      "wrap_chars": 34,
+      "leader": [
+        0.36823529411764705,
+        0.09484536082474226
+      ]
+    },
+    {
+      "label": "MINI-ITX BOARD EDGE TO INSIDE CASE WALL",
+      "at": [
+        0.18235294117647058,
+        0.2329896907216495
+      ],
+      "anchor": "end",
+      "wrap_chars": 22,
+      "leader": [
+        0.2964705882352941,
+        0.1134020618556701
+      ]
+    },
+    {
+      "label": "MAXIMUM PCIe CARD LENGTH",
+      "at": [
+        0.18941176470588236,
+        0.32783505154639175
+      ],
+      "anchor": "end",
+      "wrap_chars": 26,
+      "leader": [
+        0.25058823529411767,
+        0.30721649484536084
+      ]
+    },
+    {
+      "label": "CLEARANCE FOR REAR FAN AND PSU CONNECTOR",
+      "at": [
+        0.8105882352941176,
+        0.1731958762886598
+      ],
+      "anchor": "start",
+      "wrap_chars": 24,
+      "leader": [
+        0.6976470588235294,
+        0.18969072164948453
+      ]
+    },
+    {
+      "label": "MAXIMUM PSU LENGTH TO CLEAR MOUNTING SCREWS",
+      "at": [
+        0.8117647058823529,
+        0.3237113402061856
+      ],
+      "anchor": "start",
+      "wrap_chars": 24,
+      "leader": [
+        0.7011764705882353,
+        0.3319587628865979
+      ]
+    },
+    {
+      "label": "DISTANCE FROM REAR OF CASE TO BACK OF RACK EARS",
+      "at": [
+        0.8211764705882353,
+        0.4556701030927835
+      ],
+      "anchor": "start",
+      "wrap_chars": 24,
+      "leader": [
+        0.7647058823529411,
+        0.44948453608247424
+      ]
+    },
+    {
+      "label": "MAXIMUM BAY DEVICE LENGTH WITH MINI-ITX MOTHERBOARD",
+      "at": [
+        0.8211764705882353,
+        0.6206185567010309
+      ],
+      "anchor": "start",
+      "wrap_chars": 24,
+      "leader": [
+        0.7376470588235294,
+        0.6082474226804123
+      ]
+    },
+    {
+      "label": "MAXIMUM BAY DEVICE LENGTH",
+      "at": [
+        0.8117647058823529,
+        0.7938144329896907
+      ],
+      "anchor": "start",
+      "wrap_chars": 22,
+      "leader": [
+        0.7011764705882353,
+        0.7443298969072165
+      ]
+    },
+    {
+      "label": "TOTAL CASE WIDTH",
+      "at": [
+        0.7635294117647059,
+        0.03711340206185567
+      ],
+      "anchor": "start",
+      "wrap_chars": 26,
+      "leader": [
+        0.6458823529411765,
+        0.061855670103092786
+      ]
+    },
+    {
+      "label": "HANDLE PROJECTION PAST RACK POST",
+      "at": [
+        0.17647058823529413,
+        0.931958762886598
+      ],
+      "anchor": "end",
+      "wrap_chars": 24,
+      "leader": [
+        0.2529411764705882,
+        0.8804123711340206
+      ]
+    },
+    {
+      "label": "TOTAL WIDTH WITH RACK EARS INSTALLED",
+      "at": [
+        0.7235294117647059,
+        0.9731958762886598
+      ],
+      "anchor": "start",
+      "wrap_chars": 42,
+      "leader": [
+        0.6364705882352941,
+        0.9381443298969072
+      ]
+    }
+  ],
+  "callouts": []
+}
