@@ -357,13 +357,14 @@
       "raw": "115"
     },
     "gpu_length_baseline_mm": {
-      "value": 261,
+      "value": 258,
       "source": {
-        "id": "compatibility",
-        "record": 123,
-        "column": "Max GPU Length Baseline(mm)"
+        "id": "decision",
+        "date": "2026-12-03",
+        "record": "CX3180g top-view clearance review"
       },
-      "raw": "261"
+      "raw": "261",
+      "note": "Round the drawing's 258.46 mm PCIe card clearance to 258 mm for the compatibility table and storefront specs."
     },
     "gpu_length_fans_only_mm": {
       "value": null,

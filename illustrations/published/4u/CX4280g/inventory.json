@@ -542,6 +542,18 @@
       "sha256": "37ce26e484e77ed17f2e6bff900de45982eba43ca887eefc8d8735e695c684e5",
       "selection_status": "candidate",
       "note": "Solid Edge render of the CX4280g; installed fans and PSU, cable-routing area highlighted in the guide."
+    },
+    {
+      "id": "cx4280g-1aac762f94b9",
+      "original_filename": "CX4280g-exploded-with-rack-ears.jpg",
+      "local_path": "illustrations/4u/CX4280g/CX4280g-exploded-with-rack-ears.jpg",
+      "width_px": 9000,
+      "height_px": 5082,
+      "format": "JPEG",
+      "size_bytes": 2319217,
+      "sha256": "1aac762f94b902fd3f5c33297fd5a52c0e6d0f3dd8efd06b91b5570ee676c036",
+      "selection_status": "candidate",
+      "note": "Solid Edge exploded assembly render with both rack ears and pull handles installed."
     }
   ]
 }

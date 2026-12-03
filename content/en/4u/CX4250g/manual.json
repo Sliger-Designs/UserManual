@@ -49,14 +49,17 @@
     },
     {
       "id": "exploded-view",
-      "title": "Exploded assembly",
+      "title": "Exploded assembly & part key",
       "section": "01 / PRODUCT INFORMATION",
       "source": "exploded-view.md",
       "images": [
-        "_CX4250g-Explode.jpg"
+        "CX4250g-exploded-with-rack-ears.jpg"
       ],
       "layout": "exploded",
-      "layout_variant": "exploded-side"
+      "layout_variant": "exploded-side",
+      "image_annotations": {
+        "CX4250g-exploded-with-rack-ears.jpg": "exploded-callouts.json"
+      }
     },
     {
       "id": "front-clearance",

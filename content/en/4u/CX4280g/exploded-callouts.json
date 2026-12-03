@@ -1,0 +1,101 @@
+{
+  "asset_key": "CX4280g-exploded-with-rack-ears.jpg",
+  "source_sha256": "1aac762f94b902fd3f5c33297fd5a52c0e6d0f3dd8efd06b91b5570ee676c036",
+  "coordinate_space": "uncropped_image",
+  "aspect_ratio": 1.7716535433070866,
+  "view_box": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "badge_radius_height_fraction": 0.024,
+  "font_size_height_fraction": 0.032,
+  "review_status": "Numbered callouts for the exploded assembly with rack ears and pull handles.",
+  "callouts": [
+    {
+      "number": 1,
+      "label": "Lid",
+      "target": [
+        0.52308,
+        0.23706
+      ],
+      "badge": [
+        0.44077,
+        0.10218
+      ]
+    },
+    {
+      "number": 2,
+      "label": "Faceplate and dust filter",
+      "target": [
+        0.17692,
+        0.65804
+      ],
+      "badge": [
+        0.04385,
+        0.69074
+      ]
+    },
+    {
+      "number": 3,
+      "label": "Front I/O assembly",
+      "target": [
+        0.41615,
+        0.75749
+      ],
+      "badge": [
+        0.39538,
+        0.95913
+      ]
+    },
+    {
+      "number": 4,
+      "label": "Rack ears and pull handles",
+      "target": [
+        0.44462,
+        0.75068
+      ],
+      "badge": [
+        0.45231,
+        0.95504
+      ]
+    },
+    {
+      "number": 5,
+      "label": "5.25-inch bay fillers",
+      "target": [
+        0.37308,
+        0.78065
+      ],
+      "badge": [
+        0.34692,
+        0.96049
+      ]
+    },
+    {
+      "number": 6,
+      "label": "Chassis wrap",
+      "target": [
+        0.72769,
+        0.62807
+      ],
+      "badge": [
+        0.74769,
+        0.87057
+      ]
+    },
+    {
+      "number": 7,
+      "label": "Motherboard tray",
+      "target": [
+        0.92923,
+        0.45368
+      ],
+      "badge": [
+        0.97538,
+        0.44278
+      ]
+    }
+  ]
+}
