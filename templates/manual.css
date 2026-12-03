@@ -166,6 +166,9 @@ h1 { font-weight:700; }
 .procedure.visual-left .page-body { grid-template-columns:1fr 1fr; gap:.4in; }
 .procedure.visual-left .left-column { display:flex; flex-direction:column; gap:.15in; min-height:0; }
 .procedure.visual-left .left-column .visuals { flex:1 1 0; height:auto; min-height:0; }
+.procedure.visual-left .right-column { display:flex; flex-direction:column; gap:.12in; min-height:0; }
+.right-illustration { margin-top:auto; }
+.right-illustration :is(img, .annotated-image) { display:block; width:100%; height:auto; max-height:1.6in; object-fit:contain; }
 #revision-history th:nth-child(2), #revision-history td:nth-child(2) { white-space:nowrap; }
 
 /* Front I/O follows the original manual: chassis left, connectors and legend right. */

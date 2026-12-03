@@ -706,6 +706,18 @@
       "sha256": "8781ec291d5a421665f7f4d1889e0bd4722c020c6b01b5b28ffd2c3e072cd9c5",
       "selection_status": "candidate",
       "note": "Solid Edge render of the CX4250n; installed fans and PSU, cable-routing area highlighted in the guide."
+    },
+    {
+      "id": "cx4250n-b1b10ce8ef0f",
+      "original_filename": "CX4250n_DRIVE BAY NUMBERING.jpg",
+      "local_path": "illustrations/4u/CX4250n/CX4250n_DRIVE BAY NUMBERING.jpg",
+      "width_px": 4000,
+      "height_px": 2283,
+      "format": "JPEG",
+      "size_bytes": 452635,
+      "sha256": "b1b10ce8ef0f45806ef954b6c9c1a009b9206ef35b0635437432f1c0d7fb098f",
+      "selection_status": "candidate",
+      "note": "Shared CX4250n Solid Edge front view with native colors, the magnetic faceplate removed, and one drive installed in bay 1."
     }
   ]
 }

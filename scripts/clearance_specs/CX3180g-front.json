@@ -1,0 +1,42 @@
+{
+  "image": "illustrations/3u/CX3180g/CX3180g_FRONT VIEW.jpg",
+  "annotation": "content/en/3u/CX3180g/front-view-dimensions.json",
+  "frame_px": [
+    1000,
+    571
+  ],
+  "view_box_px": [
+    22,
+    110,
+    955,
+    335
+  ],
+  "note_font_size_height_fraction": 0.016,
+  "review_status": "Draft callouts for the CX3180 front view with the common tray.",
+  "notes": [
+    {
+      "label": "MAXIMUM PCIe CARD HEIGHT",
+      "at": [
+        30,
+        222
+      ],
+      "leader": [
+        94,
+        263
+      ],
+      "wrap_chars": 20
+    },
+    {
+      "label": "MAXIMUM CPU COOLER HEIGHT",
+      "at": [
+        396,
+        140
+      ],
+      "leader": [
+        567,
+        190
+      ],
+      "wrap_chars": 30
+    }
+  ]
+}

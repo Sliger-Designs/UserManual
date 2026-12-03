@@ -1,0 +1,43 @@
+{
+  "asset_key": "CX3150g_FRONT VIEW.jpg",
+  "source_sha256": "7e8050c6c07e932c97c3982895dfcb65514ad148c1917a7bd35e78f1f578a073",
+  "coordinate_space": "uncropped_image",
+  "aspect_ratio": 1.7520805957074026,
+  "view_box": [
+    0.022,
+    0.19264448336252188,
+    0.955,
+    0.5866900175131349
+  ],
+  "note_font_size_height_fraction": 0.016,
+  "review_status": "Draft front-view callouts for the CX3150 series shared drawing.",
+  "notes": [
+    {
+      "label": "MAXIMUM PCIe CARD HEIGHT",
+      "at": [
+        0.03,
+        0.38879159369527144
+      ],
+      "anchor": "start",
+      "wrap_chars": 20,
+      "leader": [
+        0.094,
+        0.46409807355516636
+      ]
+    },
+    {
+      "label": "MAXIMUM CPU COOLER HEIGHT",
+      "at": [
+        0.303,
+        0.24518388791593695
+      ],
+      "anchor": "start",
+      "wrap_chars": 30,
+      "leader": [
+        0.452,
+        0.3345008756567426
+      ]
+    }
+  ],
+  "callouts": []
+}

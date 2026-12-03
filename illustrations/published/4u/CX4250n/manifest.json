@@ -793,5 +793,17 @@
     ],
     "transformation": "Fit within 1800x1400 without upscaling; no crop; JPEG quality 90, subsampling 0.",
     "status": "prototype_selection_needs_review"
+  },
+  "CX4250n_DRIVE BAY NUMBERING.jpg": {
+    "path": "illustrations/published/4u/CX4250n/cx4250n-b1b10ce8ef0f.jpg",
+    "source_path": "illustrations/4u/CX4250n/CX4250n_DRIVE BAY NUMBERING.jpg",
+    "source_sha256": "b1b10ce8ef0f45806ef954b6c9c1a009b9206ef35b0635437432f1c0d7fb098f",
+    "sha256": "d5cc17cbc1bca440286b1504661802ba3d1f6238e9d5717987bc681318e8e8e4",
+    "dimensions_px": [
+      1800,
+      1027
+    ],
+    "transformation": "EXIF orientation; fit within 1800x1400 without upscaling; no crop. PNG retains transparency; JPEG uses RGB, quality 90, subsampling 0.",
+    "status": "prototype_selection_needs_review"
   }
 }

@@ -2,8 +2,10 @@
   "model": "CX3180n",
   "language": "en",
   "language_label": "ENGLISH",
-  "revision": "Prototype 0.1",
-  "status": "Technical review draft",
+  "revision": "v1.0",
+  "status": "User guide",
+  "release_ready": true,
+  "release_date": "2026-12-02",
   "text_checks": {
     "required": [
       "431.8",
@@ -56,7 +58,7 @@
   "pages": [
     {
       "id": "cover",
-      "title": "CX3702",
+      "title": "CX3180n",
       "section": "USER GUIDE",
       "source": "cover.md",
       "images": [
@@ -92,9 +94,13 @@
       "section": "01 / PRODUCT INFORMATION",
       "source": "dimensions.md",
       "images": [
-        "_CX3702_ADVANCED_TOP VIEW.jpg"
+        "CX3180n_TOP VIEW.jpg"
       ],
-      "layout": "reference-drawing"
+      "layout": "reference-drawing",
+      "layout_variant": "notes-above",
+      "image_annotations": {
+        "CX3180n_TOP VIEW.jpg": "top-view-dimensions.json"
+      }
     },
     {
       "id": "front-clearance",
@@ -102,9 +108,12 @@
       "section": "01 / PRODUCT INFORMATION",
       "source": "front-clearance.md",
       "images": [
-        "_CX3702_ADVANCED_FRONT VIEW.jpg"
+        "CX3180n_FRONT VIEW.jpg"
       ],
-      "layout": "reference-drawing"
+      "layout": "reference-drawing",
+      "image_annotations": {
+        "CX3180n_FRONT VIEW.jpg": "front-view-dimensions.json"
+      }
     },
     {
       "id": "specifications",
@@ -453,14 +462,17 @@
       "section": "04 / REASSEMBLY",
       "source": "../../shared/rackmount/backplane-connections.md",
       "images": [
-        "12_CX3180n_BACKPLANE.jpg"
+        "12_CX3180n_BACKPLANE.jpg",
+        "CX3180n_DRIVE BAY NUMBERING.jpg"
       ],
       "layout": "procedure",
       "layout_variant": "visual-left",
       "split_before_heading": 2,
       "image_annotations": {
-        "12_CX3180n_BACKPLANE.jpg": "backplane-callouts.json"
-      }
+        "12_CX3180n_BACKPLANE.jpg": "backplane-callouts.json",
+        "CX3180n_DRIVE BAY NUMBERING.jpg": "drive-bay-numbering.json"
+      },
+      "right_illustration": "CX3180n_DRIVE BAY NUMBERING.jpg"
     },
     {
       "id": "backplane-power-cables",

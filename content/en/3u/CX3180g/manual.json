@@ -2,8 +2,10 @@
   "model": "CX3180g",
   "language": "en",
   "language_label": "ENGLISH",
-  "revision": "Prototype 0.1",
-  "status": "Technical review draft",
+  "revision": "v1.0",
+  "status": "User guide",
+  "release_ready": true,
+  "release_date": "2026-12-02",
   "text_checks": {
     "required": [
       "431.8",
@@ -48,17 +50,12 @@
     "6 × 5.25\" BAYS"
   ],
   "cover_format": "landscape",
-  "missing_assets": [
-    {
-      "id": "M02",
-      "needed": "CX3180g top-view clearance drawing with the six 5.25-inch bays. A grey placeholder marks it."
-    }
-  ],
+  "missing_assets": [],
   "no_standoffs": true,
   "pages": [
     {
       "id": "cover",
-      "title": "CX3702",
+      "title": "CX3180g",
       "section": "USER GUIDE",
       "source": "cover.md",
       "images": [
@@ -94,9 +91,13 @@
       "section": "01 / PRODUCT INFORMATION",
       "source": "dimensions.md",
       "images": [
-        "pending: CX3180g top-view clearance drawing with the six 5.25-inch bays"
+        "CX3180g_TOP VIEW.jpg"
       ],
-      "layout": "reference-drawing"
+      "layout": "reference-drawing",
+      "layout_variant": "notes-above",
+      "image_annotations": {
+        "CX3180g_TOP VIEW.jpg": "top-view-dimensions.json"
+      }
     },
     {
       "id": "front-clearance",
@@ -104,9 +105,12 @@
       "section": "01 / PRODUCT INFORMATION",
       "source": "front-clearance.md",
       "images": [
-        "_CX3702_ADVANCED_FRONT VIEW.jpg"
+        "CX3180g_FRONT VIEW.jpg"
       ],
-      "layout": "reference-drawing"
+      "layout": "reference-drawing",
+      "image_annotations": {
+        "CX3180g_FRONT VIEW.jpg": "front-view-dimensions.json"
+      }
     },
     {
       "id": "specifications",

@@ -182,6 +182,8 @@ def build(model, browser_path, public_preview=False, localizer=None, html_only=F
             headings = [match.start() for match in re.finditer('<h3', page['html'])]
             cut = headings[item['split_before_heading'] - 1]
             page['html'], page['html_right'] = page['html'][:cut], page['html'][cut:]
+        if item.get('right_illustration'):
+            assert item.get('layout_variant') == 'visual-left' and item['images'][-1] == item['right_illustration'], item['id']
         page['images'] = []
         page['side_notes'] = top_view_drawing(item)
         for name in item['images']:

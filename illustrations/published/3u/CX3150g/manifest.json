@@ -1,12 +1,12 @@
 {
   "10a_CX3150g_TRAY UNSCREW.jpg": {
-    "path": "illustrations/published/3u/CX3150g/cx3150g-c6c55b5668e7.jpg",
+    "path": "illustrations/published/3u/CX3150g/cx3150g-5d491a7fdf02.jpg",
     "source_path": "illustrations/3u/CX3150g/10a_CX3150g_TRAY UNSCREW.jpg",
-    "source_sha256": "c6c55b5668e79161313ab41d43057819c0fea8f5ca4e022aad03e363ab62d6e8",
-    "sha256": "7f8d7e769a3b846ec988a3f68150451038736d09bcbfc880e5d635bccc127b36",
+    "source_sha256": "5d491a7fdf0210544d7cff9be75c48190c4cf919a8129be58f3de49129f78796",
+    "sha256": "2950f8935a11c4025432085da21fbd5a1158d6344a27df8506776dae83ca3f2a",
     "dimensions_px": [
       1800,
-      1016
+      1027
     ],
     "transformation": "EXIF orientation; fit within 1800x1400 without upscaling; no crop. PNG retains transparency; JPEG uses RGB, quality 90, subsampling 0.",
     "status": "prototype_selection_needs_review"
@@ -60,13 +60,13 @@
     "status": "prototype_selection_needs_review"
   },
   "10f_CX3150g_TRAY INSTALL 3.jpg": {
-    "path": "illustrations/published/3u/CX3150g/cx3150g-5c8d405d5b7d.jpg",
+    "path": "illustrations/published/3u/CX3150g/cx3150g-a08e3e69573c.jpg",
     "source_path": "illustrations/3u/CX3150g/10f_CX3150g_TRAY INSTALL 3.jpg",
-    "source_sha256": "5c8d405d5b7d8fe9dc50fc6730a61c9fe9ff3aa9ed4b1405066b3b0442928e51",
-    "sha256": "be6f300d78f273f60b087912878962d2b0632eec185785a0fc6b26933f7d26a1",
+    "source_sha256": "a08e3e69573ca02cd7b98b514b79c853ecb65efd7cfd1d2f637cebbb0b246a84",
+    "sha256": "644e8fa537cc72b193bd3094c4a7fcf97e5be613f53e60e1df3a326cf2aef9e4",
     "dimensions_px": [
       1800,
-      1016
+      1027
     ],
     "transformation": "EXIF orientation; fit within 1800x1400 without upscaling; no crop. PNG retains transparency; JPEG uses RGB, quality 90, subsampling 0.",
     "status": "prototype_selection_needs_review"
@@ -120,13 +120,13 @@
     "status": "prototype_selection_needs_review"
   },
   "3a_CX3150g_SIDE FAN BRACKET UNSCREW.jpg": {
-    "path": "illustrations/published/3u/CX3150g/cx3150g-237ead2c41fb.jpg",
+    "path": "illustrations/published/3u/CX3150g/cx3150g-b9d719a83bd4.jpg",
     "source_path": "illustrations/3u/CX3150g/3a_CX3150g_SIDE FAN BRACKET UNSCREW.jpg",
-    "source_sha256": "237ead2c41fbfda4d637195b79e23d7e83bddd936972715cc3d0f536349f63c1",
-    "sha256": "5a10509ac32c33bddc92cfe138ddc93d910a2c840b9950aab606e7a23653be86",
+    "source_sha256": "b9d719a83bd43a02bd2036f247dd6b0d5f3db178ef9f3adbba48fea903f3b3ec",
+    "sha256": "83d0a439a0a1331fdb2426c21154ecead7c6425abaaf3ffb36561d7cd9450399",
     "dimensions_px": [
       1800,
-      1016
+      1027
     ],
     "transformation": "EXIF orientation; fit within 1800x1400 without upscaling; no crop. PNG retains transparency; JPEG uses RGB, quality 90, subsampling 0.",
     "status": "prototype_selection_needs_review"
@@ -144,13 +144,13 @@
     "status": "prototype_selection_needs_review"
   },
   "3d_CX3150g_SIDE FAN BRACKET INSTALL.jpg": {
-    "path": "illustrations/published/3u/CX3150g/cx3150g-d9d24a8cda68.jpg",
+    "path": "illustrations/published/3u/CX3150g/cx3150g-063d1247d2f5.jpg",
     "source_path": "illustrations/3u/CX3150g/3d_CX3150g_SIDE FAN BRACKET INSTALL.jpg",
-    "source_sha256": "d9d24a8cda686e4e56dfdebea84e793b4f6bef3966bbf1f3e254d7eed51e4163",
-    "sha256": "b9a2a31eda14e2ff87c827e0aa1d076a38493d91eb9e09fafc4b5fa9d38de4b1",
+    "source_sha256": "063d1247d2f53080a5f49f0ffd9e67676c52819d8e1318df3cd9f0e485f07a3e",
+    "sha256": "1f05395d7d7e0919d9e20af524ac1a3dcd33055f7828707f9aa2d29f3d58ff67",
     "dimensions_px": [
       1800,
-      1016
+      1027
     ],
     "transformation": "EXIF orientation; fit within 1800x1400 without upscaling; no crop. PNG retains transparency; JPEG uses RGB, quality 90, subsampling 0.",
     "status": "prototype_selection_needs_review"
@@ -392,5 +392,29 @@
       ],
       "full_resolution_sha256": "cd6b4d78d3850accb2500655fd57806853adbb225bfae338b9ba888f32846647"
     }
+  },
+  "CX3150g_TOP VIEW.jpg": {
+    "path": "illustrations/published/3u/CX3150g/cx3150g-072d30defcf5.jpg",
+    "source_path": "illustrations/3u/CX3150g/CX3150g_TOP VIEW.jpg",
+    "source_sha256": "072d30defcf55fa2d7ad832116cddf6fa665d2827a7e0732c270c780a79ff0fc",
+    "sha256": "c6900dab56be4806142130d842e1cffb6aaab2b6186e9e07ff17be4a63d5515f",
+    "dimensions_px": [
+      1800,
+      1027
+    ],
+    "transformation": "EXIF orientation; fit within 1800x1400 without upscaling; no crop. PNG retains transparency; JPEG uses RGB, quality 90, subsampling 0.",
+    "status": "prototype_selection_needs_review"
+  },
+  "CX3150g_FRONT VIEW.jpg": {
+    "path": "illustrations/published/3u/CX3150g/cx3150g-7e8050c6c07e.jpg",
+    "source_path": "illustrations/3u/CX3150g/CX3150g_FRONT VIEW.jpg",
+    "source_sha256": "7e8050c6c07e932c97c3982895dfcb65514ad148c1917a7bd35e78f1f578a073",
+    "sha256": "dba2cdd4c96c226506ac90af80076adf6eb554fdb2560a8923681d1b59bb49aa",
+    "dimensions_px": [
+      1800,
+      1027
+    ],
+    "transformation": "EXIF orientation; fit within 1800x1400 without upscaling; no crop. PNG retains transparency; JPEG uses RGB, quality 90, subsampling 0.",
+    "status": "prototype_selection_needs_review"
   }
 }

@@ -1,0 +1,161 @@
+{
+  "image": "illustrations/3u/CX3180g/CX3180g_TOP VIEW.jpg",
+  "annotation": "content/en/3u/CX3180g/top-view-dimensions.json",
+  "frame_px": [
+    850,
+    485
+  ],
+  "view_box_px": [
+    22,
+    8,
+    806,
+    471
+  ],
+  "note_font_size_height_fraction": 0.018,
+  "review_status": "Draft top-view callouts for review against the Solid Edge PMI.",
+  "notes": [
+    {
+      "label": "MAXIMUM MOTHERBOARD WIDTH WITHOUT SIDE FAN",
+      "at": [
+        100,
+        17
+      ],
+      "anchor": "start",
+      "leader": [
+        313,
+        46
+      ],
+      "wrap_chars": 34
+    },
+    {
+      "label": "MINI-ITX BOARD EDGE TO INSIDE CASE WALL",
+      "at": [
+        155,
+        113
+      ],
+      "anchor": "end",
+      "leader": [
+        252,
+        55
+      ],
+      "wrap_chars": 22
+    },
+    {
+      "label": "MAXIMUM PCIe CARD LENGTH",
+      "at": [
+        161,
+        159
+      ],
+      "anchor": "end",
+      "leader": [
+        213,
+        149
+      ],
+      "wrap_chars": 26
+    },
+    {
+      "label": "CLEARANCE FOR REAR FAN AND PSU CONNECTOR",
+      "at": [
+        689,
+        84
+      ],
+      "anchor": "start",
+      "leader": [
+        593,
+        92
+      ],
+      "wrap_chars": 24
+    },
+    {
+      "label": "MAXIMUM PSU LENGTH TO CLEAR MOUNTING SCREWS",
+      "at": [
+        690,
+        157
+      ],
+      "anchor": "start",
+      "leader": [
+        596,
+        161
+      ],
+      "wrap_chars": 24
+    },
+    {
+      "label": "DISTANCE FROM REAR OF CASE TO BACK OF RACK EARS",
+      "at": [
+        698,
+        221
+      ],
+      "anchor": "start",
+      "leader": [
+        650,
+        218
+      ],
+      "wrap_chars": 24
+    },
+    {
+      "label": "MAXIMUM BAY DEVICE LENGTH WITH MINI-ITX MOTHERBOARD",
+      "at": [
+        698,
+        301
+      ],
+      "anchor": "start",
+      "leader": [
+        627,
+        295
+      ],
+      "wrap_chars": 24
+    },
+    {
+      "label": "MAXIMUM BAY DEVICE LENGTH",
+      "at": [
+        690,
+        385
+      ],
+      "anchor": "start",
+      "leader": [
+        596,
+        361
+      ],
+      "wrap_chars": 22
+    },
+    {
+      "label": "TOTAL CASE WIDTH",
+      "at": [
+        649,
+        18
+      ],
+      "anchor": "start",
+      "leader": [
+        549,
+        30
+      ],
+      "wrap_chars": 26
+    },
+    {
+      "label": "HANDLE PROJECTION PAST RACK POST",
+      "at": [
+        150,
+        452
+      ],
+      "anchor": "end",
+      "leader": [
+        215,
+        427
+      ],
+      "wrap_chars": 24
+    },
+    {
+      "label": "TOTAL WIDTH WITH RACK EARS INSTALLED",
+      "at": [
+        615,
+        472
+      ],
+      "anchor": "start",
+      "leader": [
+        541,
+        455
+      ],
+      "wrap_chars": 42
+    }
+  ]
+}

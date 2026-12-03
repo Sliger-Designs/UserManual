@@ -2,8 +2,10 @@
   "model": "CX4250n",
   "language": "en",
   "language_label": "ENGLISH",
-  "revision": "Prototype 0.1",
-  "status": "Technical review draft",
+  "revision": "v1.0",
+  "status": "User guide",
+  "release_ready": true,
+  "release_date": "2026-12-02",
   "text_checks": {
     "required": [
       "635",
@@ -535,14 +537,17 @@
       "section": "03 / COMPONENT INSTALLATION",
       "source": "../../shared/rackmount/backplane-connections.md",
       "images": [
-        "_CX4250n_BACKPLANE.jpg"
+        "_CX4250n_BACKPLANE.jpg",
+        "CX4250n_DRIVE BAY NUMBERING.jpg"
       ],
       "layout": "procedure",
       "layout_variant": "visual-left",
       "image_annotations": {
-        "_CX4250n_BACKPLANE.jpg": "backplane-callouts.json"
+        "_CX4250n_BACKPLANE.jpg": "backplane-callouts.json",
+        "CX4250n_DRIVE BAY NUMBERING.jpg": "drive-bay-numbering.json"
       },
-      "split_before_heading": 2
+      "split_before_heading": 2,
+      "right_illustration": "CX4250n_DRIVE BAY NUMBERING.jpg"
     },
     {
       "id": "backplane-power-cables",

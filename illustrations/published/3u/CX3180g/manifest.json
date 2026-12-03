@@ -1,12 +1,12 @@
 {
   "10a_CX3180g_TRAY UNSCREW.jpg": {
-    "path": "illustrations/published/3u/CX3180g/cx3180g-944886fbe375.jpg",
+    "path": "illustrations/published/3u/CX3180g/cx3180g-4a0a98377670.jpg",
     "source_path": "illustrations/3u/CX3180g/10a_CX3180g_TRAY UNSCREW.jpg",
-    "source_sha256": "944886fbe375666fb93a37644046469782c76a2f222859fe2df46c41a92dad8b",
-    "sha256": "01b990d6f94b0e38fcf9682fe4e884b7a5b8dffcb62c6b10351916012cc29edd",
+    "source_sha256": "4a0a98377670a52e7b1ab7cb530de5700b296125dd8a82692703b03c763fbb33",
+    "sha256": "18b9158a168281b96702bcdbea70cf9cea0e07a79093fe8105028d2e856cf4eb",
     "dimensions_px": [
       1800,
-      1016
+      1027
     ],
     "transformation": "EXIF orientation; fit within 1800x1400 without upscaling; no crop. PNG retains transparency; JPEG uses RGB, quality 90, subsampling 0.",
     "status": "prototype_selection_needs_review"
@@ -60,13 +60,13 @@
     "status": "prototype_selection_needs_review"
   },
   "10f_CX3180g_TRAY INSTALL 3.jpg": {
-    "path": "illustrations/published/3u/CX3180g/cx3180g-c2b5a0481992.jpg",
+    "path": "illustrations/published/3u/CX3180g/cx3180g-bb656c038275.jpg",
     "source_path": "illustrations/3u/CX3180g/10f_CX3180g_TRAY INSTALL 3.jpg",
-    "source_sha256": "c2b5a0481992d1dd17bf69787cfd4ee5ad4b898ea9a8d567262479244276d3e8",
-    "sha256": "f73e6b380006f503e5a25b73c1bf8e1f9a7053ebdc384e64ba63f6e4bdb41524",
+    "source_sha256": "bb656c03827528fadc80267d9e55b3e515ceceddbdd0bbd0473910217f881956",
+    "sha256": "5dc4e216c79dc54f7365d95f084743763022567d7a2cca8180d5b19b6fc6fec0",
     "dimensions_px": [
       1800,
-      1016
+      1027
     ],
     "transformation": "EXIF orientation; fit within 1800x1400 without upscaling; no crop. PNG retains transparency; JPEG uses RGB, quality 90, subsampling 0.",
     "status": "prototype_selection_needs_review"
@@ -120,13 +120,13 @@
     "status": "prototype_selection_needs_review"
   },
   "3a_CX3180g_SIDE FAN BRACKET UNSCREW.jpg": {
-    "path": "illustrations/published/3u/CX3180g/cx3180g-7bfc2fccb997.jpg",
+    "path": "illustrations/published/3u/CX3180g/cx3180g-019d9a08aba6.jpg",
     "source_path": "illustrations/3u/CX3180g/3a_CX3180g_SIDE FAN BRACKET UNSCREW.jpg",
-    "source_sha256": "7bfc2fccb997bc4a69392d8bc7f526857d80f0ecf0d0e404a6881898f7519e19",
-    "sha256": "9f04558634213c9395976fd723627596ecf9e79b2cb1bbf50418c711371ec806",
+    "source_sha256": "019d9a08aba65cd7cf46d8b8b3e89d168135a3f44024c624832df158b77b524f",
+    "sha256": "420d889f1bd0724a2fc25d4717257d59c483469fe3217a2e6f5be86af135af9d",
     "dimensions_px": [
       1800,
-      1016
+      1027
     ],
     "transformation": "EXIF orientation; fit within 1800x1400 without upscaling; no crop. PNG retains transparency; JPEG uses RGB, quality 90, subsampling 0.",
     "status": "prototype_selection_needs_review"
@@ -144,13 +144,13 @@
     "status": "prototype_selection_needs_review"
   },
   "3d_CX3180g_SIDE FAN BRACKET INSTALL.jpg": {
-    "path": "illustrations/published/3u/CX3180g/cx3180g-11aa73a58a15.jpg",
+    "path": "illustrations/published/3u/CX3180g/cx3180g-5807e4796c57.jpg",
     "source_path": "illustrations/3u/CX3180g/3d_CX3180g_SIDE FAN BRACKET INSTALL.jpg",
-    "source_sha256": "11aa73a58a151ba6e11aec8e13ad7223bc20a9966e4f9f311046825d9ebffba3",
-    "sha256": "798807dc5d968f7ba9e5881605b268cbe8381fd8c4659aef171aa2c4e8e3ac2f",
+    "source_sha256": "5807e4796c577882ee14456ecb632cd9489e45c4659caa5999f10958777948af",
+    "sha256": "c5dbd8c9985330692f4ddda6fd3719983f314335110884d6211c9794c8b8f814",
     "dimensions_px": [
       1800,
-      1016
+      1027
     ],
     "transformation": "EXIF orientation; fit within 1800x1400 without upscaling; no crop. PNG retains transparency; JPEG uses RGB, quality 90, subsampling 0.",
     "status": "prototype_selection_needs_review"
@@ -428,5 +428,29 @@
       ],
       "full_resolution_sha256": "90565e6f72be5ee605ef54bad80eceb23430764e6451cb0bdc137ef5c7e954ac"
     }
+  },
+  "CX3180g_TOP VIEW.jpg": {
+    "path": "illustrations/published/3u/CX3180g/cx3180g-33617bbeae49.jpg",
+    "source_path": "illustrations/3u/CX3180g/CX3180g_TOP VIEW.jpg",
+    "source_sha256": "33617bbeae493ce73086cb4fd18cac5f63d523c9cc78b64700242b19bbbed106",
+    "sha256": "d57d8c0ce97b134e7cc0f6c7a44065384db6c662f88c0b16fe3ad472ec02d019",
+    "dimensions_px": [
+      1800,
+      1027
+    ],
+    "transformation": "EXIF orientation; fit within 1800x1400 without upscaling; no crop. PNG retains transparency; JPEG uses RGB, quality 90, subsampling 0.",
+    "status": "prototype_selection_needs_review"
+  },
+  "CX3180g_FRONT VIEW.jpg": {
+    "path": "illustrations/published/3u/CX3180g/cx3180g-0c4727a7f7f6.jpg",
+    "source_path": "illustrations/3u/CX3180g/CX3180g_FRONT VIEW.jpg",
+    "source_sha256": "0c4727a7f7f65dc5d65ed83b6a5a981a98ce73e3bf0c932facf0964d2bc78ebf",
+    "sha256": "76404dc3bf040ca9a8013ddab41c84521fd87eca53f8765b8c603086b406665a",
+    "dimensions_px": [
+      1800,
+      1027
+    ],
+    "transformation": "EXIF orientation; fit within 1800x1400 without upscaling; no crop. PNG retains transparency; JPEG uses RGB, quality 90, subsampling 0.",
+    "status": "prototype_selection_needs_review"
   }
 }

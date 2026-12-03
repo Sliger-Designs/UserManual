@@ -1,0 +1,134 @@
+{
+  "asset_key": "CX3180n_TOP VIEW.jpg",
+  "source_sha256": "0e4e1364de19e59b5d798d358f67946737af1a9dbda8fbda7b7e36ed9136e44f",
+  "coordinate_space": "uncropped_image",
+  "aspect_ratio": 1.7520805957074026,
+  "view_box": [
+    0.02588235294117647,
+    0.016494845360824743,
+    0.9482352941176471,
+    0.9711340206185567
+  ],
+  "note_font_size_height_fraction": 0.018,
+  "review_status": "Draft top-view callouts for review against the Solid Edge PMI.",
+  "notes": [
+    {
+      "label": "MAXIMUM MOTHERBOARD WIDTH WITHOUT SIDE FAN",
+      "at": [
+        0.11764705882352941,
+        0.03505154639175258
+      ],
+      "anchor": "start",
+      "wrap_chars": 34,
+      "leader": [
+        0.3847058823529412,
+        0.088659793814433
+      ]
+    },
+    {
+      "label": "MINI-ITX BOARD EDGE TO INSIDE CASE WALL",
+      "at": [
+        0.18235294117647058,
+        0.2329896907216495
+      ],
+      "anchor": "end",
+      "wrap_chars": 22,
+      "leader": [
+        0.3176470588235294,
+        0.11134020618556702
+      ]
+    },
+    {
+      "label": "MAXIMUM PCIe CARD LENGTH",
+      "at": [
+        0.20588235294117646,
+        0.3134020618556701
+      ],
+      "anchor": "end",
+      "wrap_chars": 26,
+      "leader": [
+        0.27058823529411763,
+        0.2865979381443299
+      ]
+    },
+    {
+      "label": "CLEARANCE FOR REAR FAN AND PSU CONNECTOR",
+      "at": [
+        0.8011764705882353,
+        0.16288659793814433
+      ],
+      "anchor": "start",
+      "wrap_chars": 24,
+      "leader": [
+        0.7223529411764706,
+        0.17525773195876287
+      ]
+    },
+    {
+      "label": "MAXIMUM PSU LENGTH TO CLEAR MOUNTING SCREWS",
+      "at": [
+        0.8035294117647059,
+        0.2948453608247423
+      ],
+      "anchor": "start",
+      "wrap_chars": 24,
+      "leader": [
+        0.7223529411764706,
+        0.311340206185567
+      ]
+    },
+    {
+      "label": "DISTANCE FROM REAR OF CASE TO BACK OF RACK EARS",
+      "at": [
+        0.8235294117647058,
+        0.44948453608247424
+      ],
+      "anchor": "start",
+      "wrap_chars": 24,
+      "leader": [
+        0.7576470588235295,
+        0.44536082474226807
+      ]
+    },
+    {
+      "label": "TOTAL CASE WIDTH",
+      "at": [
+        0.7635294117647059,
+        0.03711340206185567
+      ],
+      "anchor": "start",
+      "wrap_chars": 26,
+      "leader": [
+        0.6458823529411765,
+        0.061855670103092786
+      ]
+    },
+    {
+      "label": "HANDLE PROJECTION PAST RACK POST",
+      "at": [
+        0.17647058823529413,
+        0.931958762886598
+      ],
+      "anchor": "end",
+      "wrap_chars": 24,
+      "leader": [
+        0.2635294117647059,
+        0.8721649484536083
+      ]
+    },
+    {
+      "label": "TOTAL WIDTH WITH RACK EARS INSTALLED",
+      "at": [
+        0.7235294117647059,
+        0.9731958762886598
+      ],
+      "anchor": "start",
+      "wrap_chars": 42,
+      "leader": [
+        0.6364705882352941,
+        0.9381443298969072
+      ]
+    }
+  ],
+  "callouts": []
+}

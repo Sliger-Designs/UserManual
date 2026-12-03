@@ -168,16 +168,16 @@
       "note": "Solid Edge render of the CX3150n_INT-MIN model (scripts/solidedge, make_specs_3u_g15_int.py; calculated view, 2026-11-25); background (255, 255, 255)."
     },
     {
-      "id": "cx3150n-1b5d1b730f55",
+      "id": "cx3150n-3b49ab29ddbd",
       "original_filename": "3a_CX3150n_SIDE FAN BRACKET UNSCREW.jpg",
       "local_path": "illustrations/3u/CX3150n/3a_CX3150n_SIDE FAN BRACKET UNSCREW.jpg",
       "width_px": 9000,
-      "height_px": 5082,
+      "height_px": 5137,
       "format": "JPEG",
-      "size_bytes": 3366979,
-      "sha256": "1b5d1b730f550ba10a87f6192d32904c7540d1a02079468e5bffe062ed343bad",
+      "size_bytes": 3403720,
+      "sha256": "3b49ab29ddbdf1a2bb35addbde7b7d0ca7614f7991c9709aea3c91e64006ccb7",
       "selection_status": "candidate",
-      "note": "Solid Edge render of the CX3150n_INT-MIN model (scripts/solidedge, make_specs_3u_g15_int.py; calculated view, 2026-11-25); background (255, 255, 255)."
+      "note": "Solid Edge render of CX3150n_INT-MIN with green hardware E screws."
     },
     {
       "id": "cx3150n-509fa8ccc850",
@@ -192,16 +192,16 @@
       "note": "Solid Edge render of the CX3150n_INT-MIN model (scripts/solidedge, make_specs_3u_g15_int.py; calculated view, 2026-11-25); background (255, 255, 255)."
     },
     {
-      "id": "cx3150n-20e70b103bb3",
+      "id": "cx3150n-ba4304df6341",
       "original_filename": "3d_CX3150n_SIDE FAN BRACKET INSTALL.jpg",
       "local_path": "illustrations/3u/CX3150n/3d_CX3150n_SIDE FAN BRACKET INSTALL.jpg",
       "width_px": 9000,
-      "height_px": 5082,
+      "height_px": 5137,
       "format": "JPEG",
-      "size_bytes": 3527343,
-      "sha256": "20e70b103bb3c0548bca0f1f82086bf7a4b7d11913b1ffc24928067cdfd30fea",
+      "size_bytes": 3566618,
+      "sha256": "ba4304df63418710942d324fcd76552e521aed10a9c06ca7f8357ac1374c8650",
       "selection_status": "candidate",
-      "note": "Solid Edge render of the CX3150n_INT-MIN model (scripts/solidedge, make_specs_3u_g15_int.py; calculated view, 2026-11-25); background (255, 255, 255)."
+      "note": "Solid Edge render of CX3150n_INT-MIN with green hardware E screws."
     },
     {
       "id": "cx3150n-dae269161955",
@@ -288,16 +288,16 @@
       "note": "Solid Edge render of the CX3150n_INT-MIN model (scripts/solidedge, make_specs_3u_g15_int.py; calculated view, 2026-11-25); background (255, 255, 255)."
     },
     {
-      "id": "cx3150n-c09256ee28a4",
+      "id": "cx3150n-d0509a150c0d",
       "original_filename": "10a_CX3150n_TRAY UNSCREW.jpg",
       "local_path": "illustrations/3u/CX3150n/10a_CX3150n_TRAY UNSCREW.jpg",
       "width_px": 9000,
-      "height_px": 5082,
+      "height_px": 5137,
       "format": "JPEG",
-      "size_bytes": 2431264,
-      "sha256": "c09256ee28a4729192b426a4e7305785eee2d99c7c1d0969192b9c0de5b41424",
+      "size_bytes": 2462008,
+      "sha256": "d0509a150c0d1352fbd027036b32046a2898be21fc1c9ced838a3c2ba12cdc72",
       "selection_status": "candidate",
-      "note": "Solid Edge render of the CX3150n_INT-MIN model (scripts/solidedge, make_specs_3u_g15_int.py; calculated view, 2026-11-25); background (255, 255, 255)."
+      "note": "Solid Edge render of CX3150n_INT-MIN with green hardware E screws."
     },
     {
       "id": "cx3150n-694b3b3a1bb1",
@@ -348,16 +348,16 @@
       "note": "Solid Edge render of the CX3150n_INT-MIN model (scripts/solidedge, make_specs_3u_g15_int.py; calculated view, 2026-11-25); background (255, 255, 255)."
     },
     {
-      "id": "cx3150n-d15438071027",
+      "id": "cx3150n-6e3a5bc78ad7",
       "original_filename": "10f_CX3150n_TRAY INSTALL 3.jpg",
       "local_path": "illustrations/3u/CX3150n/10f_CX3150n_TRAY INSTALL 3.jpg",
       "width_px": 9000,
-      "height_px": 5082,
+      "height_px": 5137,
       "format": "JPEG",
-      "size_bytes": 2601625,
-      "sha256": "d15438071027ffa7069f15279c78e6f1ac70cce1ec2255b8954f4f2726c0a1ec",
+      "size_bytes": 2632751,
+      "sha256": "6e3a5bc78ad79d687dc8cc96abb67176ff2f4335c98dad67369a75b92d4d7cfb",
       "selection_status": "candidate",
-      "note": "Solid Edge render of the CX3150n_INT-MIN model (scripts/solidedge, make_specs_3u_g15_int.py; calculated view, 2026-11-25); background (255, 255, 255)."
+      "note": "Solid Edge render of CX3150n_INT-MIN with green hardware E screws."
     },
     {
       "id": "cx3150n-c8dc96b9c669",
@@ -418,6 +418,42 @@
       "sha256": "6cdfda9d001c0e7b66c9b3b3dcc31d5d2d4c7e49c730d8536398d67b68f9d5dd",
       "selection_status": "candidate",
       "note": "CX4250n render reused (same 3.5-inch drive and four shoulder screws; the 3U n model has two per drive so far, Sliger 2026-11-25)."
+    },
+    {
+      "id": "cx3150n-9ec099384cf3",
+      "original_filename": "CX3150n_TOP VIEW.jpg",
+      "local_path": "illustrations/3u/CX3150n/CX3150n_TOP VIEW.jpg",
+      "width_px": 4000,
+      "height_px": 2283,
+      "format": "JPEG",
+      "size_bytes": 656922,
+      "sha256": "9ec099384cf3a047d7a0888c6708dc7cbf41b083bbb330ddfa4da77f09e50ddf",
+      "selection_status": "candidate",
+      "note": "Solid Edge top view with CAD PMI. Fans use Red (dull), PSU is blue, bay devices and drives are yellow, and the PCIe card is purple."
+    },
+    {
+      "id": "cx3150n-7e8050c6c07e",
+      "original_filename": "CX3150n_FRONT VIEW.jpg",
+      "local_path": "illustrations/3u/CX3150n/CX3150n_FRONT VIEW.jpg",
+      "width_px": 4000,
+      "height_px": 2283,
+      "format": "JPEG",
+      "size_bytes": 739056,
+      "sha256": "7e8050c6c07e932c97c3982895dfcb65514ad148c1917a7bd35e78f1f578a073",
+      "selection_status": "candidate",
+      "note": "Orthographic Solid Edge front view. Fans use Red (dull), PSU is blue, and PCIe card is purple."
+    },
+    {
+      "id": "cx3150n-c010f3221937",
+      "original_filename": "CX3150n_DRIVE BAY NUMBERING.jpg",
+      "local_path": "illustrations/3u/CX3150n/CX3150n_DRIVE BAY NUMBERING.jpg",
+      "width_px": 4000,
+      "height_px": 2283,
+      "format": "JPEG",
+      "size_bytes": 495085,
+      "sha256": "c010f3221937a4043e6695d581e8ede0cab302332b5b254f35ef084adcdc2298",
+      "selection_status": "candidate",
+      "note": "Shared CX3150n Solid Edge front view with native colors, the magnetic faceplate removed, and one drive installed in bay 1."
     }
   ]
 }
