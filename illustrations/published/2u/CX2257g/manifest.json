@@ -286,10 +286,10 @@
     "status": "prototype_selection_needs_review"
   },
   "6b_CX2257g_MOTHERBOARD.jpg": {
-    "path": "illustrations/published/2u/CX2257g/cx2257g-ca2d08be894d.jpg",
+    "path": "illustrations/published/2u/CX2257g/cx2257g-2568f33f7f71.jpg",
     "source_path": "illustrations/2u/CX2257g/6b_CX2257g_MOTHERBOARD.jpg",
-    "source_sha256": "ca2d08be894dabd93717b848e20a57cd2785c1acd25672ba00b2a3fc462fe9d6",
-    "sha256": "e03c6a53273cdac02af04d1a0b717da7a7b152154d2231e369430fe4cf7d80c0",
+    "source_sha256": "2568f33f7f7187e1ef4d9d35de1d9258b33d7ab34483fe556cccc6ed3dd499e5",
+    "sha256": "73ae7e2f1f90fef809d2e08292fd085c60b6d3170dad4b54a40a042c8f5a7570",
     "dimensions_px": [
       1800,
       1027

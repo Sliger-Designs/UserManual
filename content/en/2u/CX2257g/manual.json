@@ -2,8 +2,10 @@
   "model": "CX2257g",
   "language": "en",
   "language_label": "ENGLISH",
-  "revision": "Prototype 0.1",
-  "status": "Technical review draft",
+  "revision": "v1.0",
+  "status": "User guide",
+  "release_ready": true,
+  "release_date": "2026-12-02",
   "text_checks": {
     "required": [
       "431.8",
@@ -48,7 +50,7 @@
   "pages": [
     {
       "id": "cover",
-      "title": "CX2177a",
+      "title": "CX2257g",
       "section": "USER GUIDE",
       "source": "cover.md",
       "images": [],
@@ -491,12 +493,7 @@
       "layout": "text"
     }
   ],
-  "missing_assets": [
-    {
-      "id": "M01",
-      "needed": "CX2257g top-view clearance drawing. A grey placeholder marks it (the front view reuses the CX2177a drawing)."
-    }
-  ],
+  "missing_assets": [],
   "cover_description": "25\" DEEP 2U CHASSIS",
   "cover_description_detail": [
     "4 × 5.25\" BAYS"

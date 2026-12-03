@@ -65,7 +65,10 @@ def content_inset(path, pad=0.03):
 def top_view_drawing(item):
     """Top-view clearance drawings are tall: their notes go in a left column and the drawing's
     empty margins are cropped so it fills the rest of the page."""
-    return item['layout'] == 'reference-drawing' and any('TOP VIEW' in name.upper() for name in item['images'] if not pending_image(name))
+    return item['layout'] == 'reference-drawing' and any(
+        'TOP VIEW' in name.upper() or item.get('layout_variant') in ('notes-above', 'notes-narrow')
+        for name in item['images'] if not pending_image(name)
+    )
 
 
 def load(model):

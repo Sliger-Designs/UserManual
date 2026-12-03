@@ -19,7 +19,7 @@ tools used to translate them.
 | CX2177a | 2U rackmount, 17-inch, four 80 mm fans | Released v1.1 (2026-11-25) | [PDF](releases/en/2u/CX2177a/v1.1/CX2177a-en-v1.1.pdf) |
 | CX2177c | 2U rackmount, 17-inch, two external 3.5" bays | Released v1.1 (2026-11-25) | [PDF](releases/en/2u/CX2177c/v1.1/CX2177c-en-v1.1.pdf) |
 | CX2177x | 2U rackmount, 17-inch, internal 3.5" drive cage | Released v1.1 (2026-11-25) | [PDF](releases/en/2u/CX2177x/v1.1/CX2177x-en-v1.1.pdf) |
-| CX2257g | 2U rackmount, 25-inch, four 5.25" bays, FlexATX | Review draft (Prototype 0.1) | built by CI and on the site |
+| CX2257g | 2U rackmount, 25-inch, four 5.25" bays, FlexATX | Released v1.0 (2026-12-02) | [PDF](releases/en/2u/CX2257g/v1.0/CX2257g-en-v1.0.pdf) |
 | CX3150a | 3U rackmount | Released v1.4 (2026-11-25) | [PDF](releases/en/3u/CX3150a/v1.4/CX3150a-en-v1.4.pdf) |
 | CX3150i | 3U rackmount, one 5.25" bay | Released v1.3 (2026-11-25) | [PDF](releases/en/3u/CX3150i/v1.3/CX3150i-en-v1.3.pdf) |
 | CX3150x | 3U rackmount, internal drive bracket | Released v1.3 (2026-11-25) | [PDF](releases/en/3u/CX3150x/v1.3/CX3150x-en-v1.3.pdf) |
@@ -43,9 +43,9 @@ tools used to translate them.
 | CX3180n | 3U NAS, 18-inch, MicroATX, 10 × 3.5" backplane hot-swap | Released v1.0 (2026-12-02) | [PDF](releases/en/3u/CX3180n/v1.0/CX3180n-en-v1.0.pdf) |
 | CX3150g | 3U rackmount, 15-inch, Mini-ITX, six 5.25" bays | Released v1.0 (2026-12-02) | [PDF](releases/en/3u/CX3150g/v1.0/CX3150g-en-v1.0.pdf) |
 | CX3180g | 3U rackmount, 18-inch, MicroATX, six 5.25" bays | Released v1.0 (2026-12-02) | [PDF](releases/en/3u/CX3180g/v1.0/CX3180g-en-v1.0.pdf) |
-| CX3250g | 3U rackmount, 25-inch, six 5.25" bays, SFX, eight slots | Review draft (Prototype 0.1) | built by CI and on the site |
-| CX3251g | 3U rackmount, 25-inch, six 5.25" bays, riser GPU | Review draft (Prototype 0.1) | built by CI and on the site |
-| CX3252g | 3U rackmount, 25-inch, six 5.25" bays, ATX PSU, five slots | Review draft (Prototype 0.1) | built by CI and on the site |
+| CX3250g | 3U rackmount, 25-inch, six 5.25" bays, SFX, eight slots | Released v1.0 (2026-12-02) | [PDF](releases/en/3u/CX3250g/v1.0/CX3250g-en-v1.0.pdf) |
+| CX3251g | 3U rackmount, 25-inch, six 5.25" bays, riser GPU | Released v1.0 (2026-12-02) | [PDF](releases/en/3u/CX3251g/v1.0/CX3251g-en-v1.0.pdf) |
+| CX3252g | 3U rackmount, 25-inch, six 5.25" bays, ATX PSU, five slots | Released v1.0 (2026-12-02) | [PDF](releases/en/3u/CX3252g/v1.0/CX3252g-en-v1.0.pdf) |
 | CX4150a | 4U rackmount | Released v1.2 (2026-11-25) | [PDF](releases/en/4u/CX4150a/v1.2/CX4150a-en-v1.2.pdf) |
 | CX4150e | 4U rackmount, two 5.25" bays | Released v1.2 (2026-11-25) | [PDF](releases/en/4u/CX4150e/v1.2/CX4150e-en-v1.2.pdf) |
 | CX4150i | 4U rackmount, one 5.25" bay | Released v1.2 (2026-11-25) | [PDF](releases/en/4u/CX4150i/v1.2/CX4150i-en-v1.2.pdf) |
@@ -60,8 +60,8 @@ tools used to translate them.
 | CX4713 | 4U NAS, 10 hot-swap + 2 × 5.25" bays | Released v1.1 (2026-11-25) | [PDF](releases/en/4u/CX4713/v1.1/CX4713-en-v1.1.pdf) |
 | CX4250n | 4U NAS, 25-inch, 10-bay backplane + 2 × 5.25" bays | Released v1.0 (2026-12-02) | [PDF](releases/en/4u/CX4250n/v1.0/CX4250n-en-v1.0.pdf) |
 | CX4280n | 4U NAS, 28-inch, 10-bay backplane + 2 × 5.25" bays | Released v1.0 (2026-12-02) | [PDF](releases/en/4u/CX4280n/v1.0/CX4280n-en-v1.0.pdf) |
-| CX4250g | 4U rackmount, 25-inch, eight 5.25" bays | Review draft (Prototype 0.1) | built by CI and on the site |
-| CX4280g | 4U rackmount, 28-inch, eight 5.25" bays | Review draft (Prototype 0.1) | built by CI and on the site |
+| CX4250g | 4U rackmount, 25-inch, eight 5.25" bays | Released v1.0 (2026-12-02) | [PDF](releases/en/4u/CX4250g/v1.0/CX4250g-en-v1.0.pdf) |
+| CX4280g | 4U rackmount, 28-inch, eight 5.25" bays | Released v1.0 (2026-12-02) | [PDF](releases/en/4u/CX4280g/v1.0/CX4280g-en-v1.0.pdf) |
 
 ## Repository layout
 

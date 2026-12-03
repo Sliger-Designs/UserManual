@@ -2,8 +2,10 @@
   "model": "CX4280g",
   "language": "en",
   "language_label": "ENGLISH",
-  "revision": "Prototype 0.1",
-  "status": "Technical review draft",
+  "revision": "v1.0",
+  "status": "User guide",
+  "release_ready": true,
+  "release_date": "2026-12-02",
   "text_checks": {
     "required": [
       "711.2",
@@ -518,7 +520,7 @@
     },
     {
       "id": "M04",
-      "needed": "Confirmed CX4280g compatibility limits. The draft uses the CX4280n limits provisionally."
+      "needed": "Confirmed CX4280g compatibility limits. The guide identifies the CX4280n limits as provisional for CX4280g."
     }
   ],
   "cover_description": "28\" DEEP 4U CHASSIS",

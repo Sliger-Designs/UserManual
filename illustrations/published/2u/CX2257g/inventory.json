@@ -219,16 +219,16 @@
       "note": "Solid Edge render of the CX2257g_INT model (scripts/solidedge, make_specs_2257g.py; cameras framed by Sliger 2026-11-23)."
     },
     {
-      "id": "cx2257g-ca2d08be894d",
+      "id": "cx2257g-2568f33f7f71",
       "original_filename": "6b_CX2257g_MOTHERBOARD.jpg",
       "local_path": "illustrations/2u/CX2257g/6b_CX2257g_MOTHERBOARD.jpg",
       "width_px": 9000,
       "height_px": 5137,
       "format": "JPEG",
-      "size_bytes": 3250012,
-      "sha256": "ca2d08be894dabd93717b848e20a57cd2785c1acd25672ba00b2a3fc462fe9d6",
+      "size_bytes": 3368865,
+      "sha256": "2568f33f7f7187e1ef4d9d35de1d9258b33d7ab34483fe556cccc6ed3dd499e5",
       "selection_status": "candidate",
-      "note": "Solid Edge render of the CX2257g_INT model (scripts/solidedge, make_specs_2257g.py; cameras framed by Sliger 2026-11-23)."
+      "note": "Solid Edge render of CX2257g_INT using the captured motherboard installation camera, with the motherboard I/O shield occurrence hidden."
     },
     {
       "id": "cx2257g-dd322f3610dc",

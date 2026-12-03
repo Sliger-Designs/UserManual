@@ -49,6 +49,8 @@ unchanged. Add language folders when translations are approved.
 | English (`en`) | 4U | CX4713 | v1.1 | 2026-11-25 | [PDF](en/4u/CX4713/v1.1/CX4713-en-v1.1.pdf) |
 | English (`en`) | 4U | CX4250n | v1.0 | 2026-12-02 | [PDF](en/4u/CX4250n/v1.0/CX4250n-en-v1.0.pdf) |
 | English (`en`) | 4U | CX4280n | v1.0 | 2026-12-02 | [PDF](en/4u/CX4280n/v1.0/CX4280n-en-v1.0.pdf) |
+| English (`en`) | 4U | CX4250g | v1.0 | 2026-12-02 | [PDF](en/4u/CX4250g/v1.0/CX4250g-en-v1.0.pdf) |
+| English (`en`) | 4U | CX4280g | v1.0 | 2026-12-02 | [PDF](en/4u/CX4280g/v1.0/CX4280g-en-v1.0.pdf) |
 | English (`en`) | 3U | CX3150a | v1.1 | 2026-11-10 | [PDF](en/3u/CX3150a/v1.1/CX3150a-en-v1.1.pdf) |
 | English (`en`) | 3U | CX3150a | v1.2 | 2026-11-11 | [PDF](en/3u/CX3150a/v1.2/CX3150a-en-v1.2.pdf) |
 | English (`en`) | 3U | CX3150a | v1.3 | 2026-11-13 | [PDF](en/3u/CX3150a/v1.3/CX3150a-en-v1.3.pdf) |
@@ -114,6 +116,9 @@ unchanged. Add language folders when translations are approved.
 | English (`en`) | 3U | CX3180n | v1.0 | 2026-12-02 | [PDF](en/3u/CX3180n/v1.0/CX3180n-en-v1.0.pdf) |
 | English (`en`) | 3U | CX3150g | v1.0 | 2026-12-02 | [PDF](en/3u/CX3150g/v1.0/CX3150g-en-v1.0.pdf) |
 | English (`en`) | 3U | CX3180g | v1.0 | 2026-12-02 | [PDF](en/3u/CX3180g/v1.0/CX3180g-en-v1.0.pdf) |
+| English (`en`) | 3U | CX3250g | v1.0 | 2026-12-02 | [PDF](en/3u/CX3250g/v1.0/CX3250g-en-v1.0.pdf) |
+| English (`en`) | 3U | CX3251g | v1.0 | 2026-12-02 | [PDF](en/3u/CX3251g/v1.0/CX3251g-en-v1.0.pdf) |
+| English (`en`) | 3U | CX3252g | v1.0 | 2026-12-02 | [PDF](en/3u/CX3252g/v1.0/CX3252g-en-v1.0.pdf) |
 | English (`en`) | 2U | CX2177a | v1.0 | 2026-11-13 | [PDF](en/2u/CX2177a/v1.0/CX2177a-en-v1.0.pdf) |
 | English (`en`) | 2U | CX2177a | v1.1 | 2026-11-25 | [PDF](en/2u/CX2177a/v1.1/CX2177a-en-v1.1.pdf) |
 | English (`en`) | 2U | CX2177c | v1.0 | 2026-11-13 | [PDF](en/2u/CX2177c/v1.0/CX2177c-en-v1.0.pdf) |
@@ -136,6 +141,7 @@ unchanged. Add language folders when translations are approved.
 | English (`en`) | 2U | CX2130c | v1.1 | 2026-11-25 | [PDF](en/2u/CX2130c/v1.1/CX2130c-en-v1.1.pdf) |
 | English (`en`) | 2U | CX2130x | v1.0 | 2026-11-13 | [PDF](en/2u/CX2130x/v1.0/CX2130x-en-v1.0.pdf) |
 | English (`en`) | 2U | CX2130x | v1.1 | 2026-11-25 | [PDF](en/2u/CX2130x/v1.1/CX2130x-en-v1.1.pdf) |
+| English (`en`) | 2U | CX2257g | v1.0 | 2026-12-02 | [PDF](en/2u/CX2257g/v1.0/CX2257g-en-v1.0.pdf) |
 | German (`de`) | 2U | CX2130a | v1.0 | 2026-11-20 | [PDF](de/2u/CX2130a/v1.0/CX2130a-de-v1.0.pdf) |
 | German (`de`) | 2U | CX2130c | v1.0 | 2026-11-20 | [PDF](de/2u/CX2130c/v1.0/CX2130c-de-v1.0.pdf) |
 | German (`de`) | 2U | CX2130x | v1.0 | 2026-11-20 | [PDF](de/2u/CX2130x/v1.0/CX2130x-de-v1.0.pdf) |

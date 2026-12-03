@@ -2,8 +2,10 @@
   "model": "CX3252g",
   "language": "en",
   "language_label": "ENGLISH",
-  "revision": "Prototype 0.1",
-  "status": "Technical review draft",
+  "revision": "v1.0",
+  "status": "User guide",
+  "release_ready": true,
+  "release_date": "2026-12-02",
   "text_checks": {
     "required": [
       "431.8",
@@ -42,7 +44,7 @@
   "pages": [
     {
       "id": "cover",
-      "title": "CX3152a",
+      "title": "CX3252g",
       "section": "USER GUIDE",
       "source": "cover.md",
       "images": [
@@ -80,7 +82,8 @@
       "images": [
         "CX3252g-TOP_DIMS.jpg"
       ],
-      "layout": "reference-drawing"
+      "layout": "reference-drawing",
+      "layout_variant": "notes-narrow"
     },
     {
       "id": "front-clearance",
