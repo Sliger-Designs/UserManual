@@ -605,5 +605,17 @@
     ],
     "transformation": "Fit within 1800x1400 without upscaling; no crop; JPEG quality 90, subsampling 0.",
     "status": "prototype_selection_needs_review"
+  },
+  "CX4280g-exploded-with-rack-ears.jpg": {
+    "path": "illustrations/published/4u/CX4280g/cx4280g-1aac762f94b9.jpg",
+    "source_path": "illustrations/4u/CX4280g/CX4280g-exploded-with-rack-ears.jpg",
+    "source_sha256": "1aac762f94b902fd3f5c33297fd5a52c0e6d0f3dd8efd06b91b5570ee676c036",
+    "sha256": "e26696fbc67171782f1c072b820f81eaab1201e2bafa6aab3acc4a9f014f3027",
+    "dimensions_px": [
+      1800,
+      1016
+    ],
+    "transformation": "EXIF orientation; fit within 1800x1400 without upscaling; no crop. PNG retains transparency; JPEG uses RGB, quality 90, subsampling 0.",
+    "status": "prototype_selection_needs_review"
   }
 }

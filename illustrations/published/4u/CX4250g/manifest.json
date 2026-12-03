@@ -605,5 +605,17 @@
     ],
     "transformation": "Fit within 1800x1400 without upscaling; no crop; JPEG quality 90, subsampling 0.",
     "status": "prototype_selection_needs_review"
+  },
+  "CX4250g-exploded-with-rack-ears.jpg": {
+    "path": "illustrations/published/4u/CX4250g/cx4250g-41cc80fabe90.jpg",
+    "source_path": "illustrations/4u/CX4250g/CX4250g-exploded-with-rack-ears.jpg",
+    "source_sha256": "41cc80fabe90ea525629d92fb2a8568a95c7ac311a91a0c36444ea77e4e5e5ce",
+    "sha256": "e0f17aef43e2fee19dacee5012a5a923d66bed671507723e6739817da3c9ae41",
+    "dimensions_px": [
+      1800,
+      1016
+    ],
+    "transformation": "EXIF orientation; fit within 1800x1400 without upscaling; no crop. PNG retains transparency; JPEG uses RGB, quality 90, subsampling 0.",
+    "status": "prototype_selection_needs_review"
   }
 }
