@@ -442,6 +442,35 @@ function fillStrings(text, mode) {
 // Images and fonts are shared files on the site (relative to this page), cached by the browser.
 const assetUrl = index => new URL(DATA.assets[index], location.href).href;
 
+// Match the wrapping and white backing used by image_callouts.py for PDF notes.
+function renderDiagramNote(node, label) {
+  const maxChars = Number(node.dataset.wrapChars);
+  const font = Number(node.getAttribute('font-size'));
+  const anchor = node.getAttribute('text-anchor');
+  const length = text => [...text].length;
+  const lines = [''];
+  for (const word of label.trim().split(/\s+/u)) {
+    const last = lines.length - 1;
+    if (!lines[last] || length(lines[last]) + length(word) < maxChars) lines[last] += ' ' + word;
+    else lines.push(word);
+  }
+  for (let i = 0; i < lines.length; i++) lines[i] = lines[i].trim();
+  const width = Math.max(...lines.map(length)) * font * .52 + font * .4;
+  const left = {start: -font * .2, middle: -width / 2, end: -width + font * .2}[anchor];
+  const halfHeight = lines.length * font * .6 + font * .1;
+  const svg = (tag, attrs) => {
+    const part = node.ownerDocument.createElementNS(node.namespaceURI, tag);
+    for (const [name, value] of Object.entries(attrs)) part.setAttribute(name, value);
+    return part;
+  };
+  const backing = svg('rect', {x: left, y: -halfHeight, width, height: 2 * halfHeight, fill: 'white'});
+  node.replaceChildren(backing, ...lines.map((line, i) => {
+    const text = svg('text', {y: (i - (lines.length - 1) / 2) * font * 1.2, dy: '.35em'});
+    text.textContent = line;
+    return text;
+  }));
+}
+
 class Preview {
   constructor(model) {
     this.model = model;
@@ -466,6 +495,8 @@ class Preview {
   }
   bind() {
     this.texts = []; this.attrs = []; this.blocks = [];
+    this.notes = Array.from(this.doc.querySelectorAll('[data-note-label]'),
+      node => ({node, template: node.dataset.noteLabel}));
     const walker = this.doc.createTreeWalker(this.doc, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT | NodeFilter.SHOW_COMMENT);
     const open = [];
     for (let node = walker.nextNode(); node; node = walker.nextNode()) {
@@ -474,9 +505,11 @@ class Preview {
         if (m) open.push({start: node, index: Number(m[1]), part: m[2]});
         else if (node.data === '/md') this.blocks.push({...open.pop(), end: node});
       } else if (node.nodeType === Node.TEXT_NODE) {
-        if (node.data.includes('@@')) this.texts.push({node, template: node.data});
+        if (node.data.includes('@@') && !node.parentElement?.closest('[data-note-label]'))
+          this.texts.push({node, template: node.data});
       } else for (const attribute of node.attributes)
-        if (attribute.value.includes('@@')) this.attrs.push({node, name: attribute.name, template: attribute.value});
+        if (attribute.name !== 'data-note-label' && attribute.value.includes('@@'))
+          this.attrs.push({node, name: attribute.name, template: attribute.value});
     }
   }
   render(mode) {
@@ -495,6 +528,7 @@ class Preview {
     });
     for (const item of this.texts) item.node.data = fill(item.template);
     for (const item of this.attrs) item.node.setAttribute(item.name, fill(item.template));
+    for (const note of this.notes) renderDiagramNote(note.node, fill(note.template));
     for (const block of this.blocks) {
       const html = md(block.index, block.part);
       if (block.html === html) continue;

@@ -76,9 +76,11 @@ def with_callouts(image, annotation_path, asset, image_fragments=None, label=lam
         nx, ny = note['at'][0] * width, note['at'][1] * height
         anchor = note.get('anchor', 'start')
         assert anchor in ('start', 'middle', 'end')
-        words, lines = label(note['label']).split(), ['']
+        localized_label = label(note['label'])
+        wrap_chars = note.get('wrap_chars', 22)
+        words, lines = localized_label.split(), ['']
         for word in words:
-            lines[-1:] = [lines[-1] + ' ' + word] if len(lines[-1]) + len(word) < note.get('wrap_chars', 22) or not lines[-1] else [lines[-1], word]
+            lines[-1:] = [lines[-1] + ' ' + word] if len(lines[-1]) + len(word) < wrap_chars or not lines[-1] else [lines[-1], word]
         lines = [line.strip() for line in lines]
         rotate = note.get('rotate', 0)
         assert rotate in (0, -90)
@@ -87,7 +89,10 @@ def with_callouts(image, annotation_path, asset, image_fragments=None, label=lam
             tx, ty = note['leader'][0] * width, note['leader'][1] * height
             sx = nx + {'start': -.3, 'middle': 0, 'end': .3}[anchor] * note_font
             group.append(f'<line x1="{sx}" y1="{ny}" x2="{tx}" y2="{ty}" stroke="#1F5FA8" stroke-width="1" vector-effect="non-scaling-stroke"/>')
-        group.append(f'<g transform="translate({nx} {ny}) rotate({rotate})" font-family="Arial, sans-serif" font-size="{note_font}" fill="#1F5FA8" text-anchor="{anchor}">')
+        editor_note = ''
+        if localized_label.startswith('@@S-') and localized_label.endswith('@@'):
+            editor_note = f' data-note-label="{escape(localized_label, quote=True)}" data-wrap-chars="{wrap_chars}"'
+        group.append(f'<g transform="translate({nx} {ny}) rotate({rotate})" font-family="Arial, sans-serif" font-size="{note_font}" fill="#1F5FA8" text-anchor="{anchor}"{editor_note}>')
         # A white backing keeps a note readable where it sits on a dimension line.
         text_w = max(len(line) for line in lines) * note_font * .52 + note_font * .4
         left = {'start': -note_font * .2, 'middle': -text_w / 2, 'end': -text_w + note_font * .2}[anchor]

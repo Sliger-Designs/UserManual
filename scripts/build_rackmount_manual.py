@@ -163,8 +163,9 @@ def build(model, browser_path, public_preview=False, localizer=None, html_only=F
         if item['layout'] == 'cover':
             sources = []  # The cover template shows no Markdown; it is not a translation source.
         sections = []
+        markdown_layout = 'visual-left' if item.get('layout_variant') == 'visual-left' else item['layout']
         for source_index, source_path in enumerate(sources):
-            source = read_markdown(content_directory(model) / source_path, item['layout'], number)
+            source = read_markdown(content_directory(model) / source_path, markdown_layout, number)
             if source_index == 0:
                 for rule in compatibility_rules:
                     if height_u == rule['scope']['height_u'] and item['id'] in rule['scope']['page_ids']:
