@@ -261,7 +261,8 @@ def site(output, browser=None, reuse=None):
                                'version': manifest['source_version']}
 
     released = {}
-    for pdf in sorted((ROOT / 'releases').rglob('*.pdf')):
+    # Channel-specific copies below a version folder are not separate releases.
+    for pdf in sorted((ROOT / 'releases').glob('*/*/*/*/*.pdf')):
         relative = pdf.relative_to(ROOT / 'releases')
         language, _, model, revision = relative.parts[:4]
         target = output / 'manuals/released' / relative
