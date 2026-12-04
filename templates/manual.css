@@ -68,6 +68,10 @@ tr:nth-child(even) td { background:#f5f7f8; }
 .cover h1.cover-title-long { margin-left:-.75in; }
 .cover-copy p { font-size:15pt; color:black; margin:0; line-height:1.2; }
 .cover-copy .cover-detail { display:block; padding-left:.25in; }
+.cover-copy.cover-copy-compact { left:.85in; bottom:1in; }
+.cover .cover-copy-compact h1 { font-size:21pt; letter-spacing:0; margin-left:0; }
+.cover-copy-compact p { font-size:11pt; }
+.cover-copy-compact .cover-detail { padding-left:0; }
 .language-tag { position:absolute; right:0; bottom:1.2in; width:.4in; height:.94in; background:var(--accent); color:white; font-size:9pt; display:flex; justify-content:center; align-items:center; writing-mode:vertical-rl; transform:rotate(180deg); z-index:2; }
 /* The cover is unnumbered: page 1 is "In this guide". The footer stays (hidden) for the layout check. */
 .cover footer { visibility:hidden; }
@@ -157,8 +161,11 @@ h1 { font-weight:700; }
 .key-large .key-entry:not(.key-entry-details) .key-copy { padding-right:2.7in; }
 .key-large .key-entry .key-gallery-large { width:2.6in; height:1.2in; }
 .key-large .key-entry .key-gallery-large .key-color-view { width:2.5in; height:1.15in; }
+.key-large .key-entry .key-gallery-wide { width:100%; height:1.55in; }
+.key-large .key-entry .key-gallery-wide .key-color-view { width:100%; height:100%; }
 .procedure.stacked .page-body { grid-template-columns:1fr; grid-template-rows:auto minmax(0,1fr); gap:.2in; }
 .procedure.stacked article { order:-1; column-count:2; column-gap:.4in; }
+.procedure.stacked.single-column-copy article { column-count:1; }
 .procedure.stacked article h3 { break-after:avoid; }
 .procedure.stacked .visuals { height:auto; min-height:0; }
 .procedure.stacked .visuals.count-2 { grid-template-rows:1fr; grid-template-columns:1fr 1fr; }

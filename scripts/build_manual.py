@@ -10,12 +10,12 @@ import shutil
 import tempfile
 
 import manual_build
-from manual_paths import MODEL_CATEGORIES
+from manual_paths import ACCESSORY_SKUS, MODEL_CATEGORIES, content_directory
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split('\n\n')[0])
-    parser.add_argument('--model', default='CX3150a', choices=sorted(MODEL_CATEGORIES))
+    parser.add_argument('--model', default='CX3150a', choices=sorted(MODEL_CATEGORIES.keys() | ACCESSORY_SKUS))
     parser.add_argument('--browser', default=shutil.which('chromium') or shutil.which('google-chrome'),
                         help="Chromium executable (default: one on PATH, else Playwright's bundled Chromium)")
     parser.add_argument('--public-preview', action='store_true', help='Build customer-facing SFF PDFs without marking them released')
@@ -28,6 +28,10 @@ def main():
                         help='With --language: print missing text in English instead of stopping')
     args = parser.parse_args()
     model = args.model
+    if model in ACCESSORY_SKUS:
+        manifest = content_directory(model) / 'manual.json'
+        if not manifest.is_file():
+            parser.error(f'Accessory draft manifest is missing: {manifest}')
     if args.public_preview and manual_build.family(model) != 'sff':
         parser.error('--public-preview currently supports SFF manuals (S630, S640)')
     options = {'public_preview': args.public_preview}

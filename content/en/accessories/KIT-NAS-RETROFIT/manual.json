@@ -1,0 +1,444 @@
+{
+  "model": "KIT-NAS-RETROFIT",
+  "language_label": "ENGLISH",
+  "revision": "v1.0",
+  "status": "Installation guide",
+  "cover_description": "Front-load NAS backplane retrofit",
+  "cover_description_detail": "CX3701 / CX3702 / CX4712 / CX4713",
+  "text_checks": {
+    "required": [
+      "KIT-NAS-RETROFIT",
+      "CX3702",
+      "CX4713",
+      "5.25-inch",
+      "July 2022",
+      "SFF-8643",
+      "bay 3",
+      "bay 9",
+      "Warranty & support",
+      "orders@sliger.com",
+      "Manual revision history",
+      "What's included",
+      "Backplane power cables",
+      "500 mm",
+      "Backplane and mounting bracket",
+      "6-32 \u00d7 0.25-inch hex screws",
+      "6-32 \u00d7 0.25-inch flat-head screws",
+      "Backplane power cables"
+    ]
+  },
+  "assets": {
+    "CX3702 top cover.jpg": {
+      "path": "illustrations/published/3u/CX3702/cx3702-0110abacfdc8.jpg",
+      "sha256": "3d09cd127fac6c06def694c9600a8661528430e6959836a8cdaa2cda72421a54"
+    },
+    "CX4712 fan mounting bracket.jpg": {
+      "path": "illustrations/published/4u/CX4712/cx4712-604219370853.jpg",
+      "sha256": "a20469d5afcc80a493c6fd272602cff186b951d391036d1169d61909081e663b"
+    },
+    "CX3702 motherboard tray screws.jpg": {
+      "path": "illustrations/published/3u/CX3702/cx3702-85824f584076.jpg",
+      "sha256": "92817012c07b7981331727050724596a638272f4ad6bfe7cd0826671680f202f"
+    },
+    "CX3702 motherboard tray slides back.jpg": {
+      "path": "illustrations/published/3u/CX3702/cx3702-2f0a497f3947.jpg",
+      "sha256": "59fc109b3ab37007b24353a5eb9dbd7e528f412fbfce7ccf183ad8100f91d6ed"
+    },
+    "Retrofit kit power cables.png": {
+      "path": "illustrations/published/accessories/KIT-NAS-RETROFIT/included-power-cables.png",
+      "sha256": "c7b44ef63c4160ad2a7d45be08b85377f80f7b73106e0759cc16a0e5039a3b27"
+    },
+    "CX4712 5.25-inch bay bracket removal.jpg": {
+      "path": "illustrations/published/4u/CX4712/cx4712-ac7717952f7f.jpg",
+      "sha256": "4378fa0ca5eb2b5590d7b11d497fb80799ab1fab8566fbc0e3ffa7a8c11f10bc"
+    },
+    "CX3702 drives pulled forward.jpg": {
+      "path": "illustrations/published/accessories/KIT-NAS-RETROFIT/cx3702-drives-disengaged.jpg",
+      "sha256": "d8d20a29e16f9307e86cb0096a7f7b58b9d4fc81faeddf490e87fe1a7f73f3d6"
+    },
+    "CX4713 underside fan brace screw locations.jpg": {
+      "path": "illustrations/published/accessories/KIT-NAS-RETROFIT/_CX4713_fanBrace_Screws.jpg",
+      "sha256": "f7a5ff285ba530bd1e2cb70ba07b44b4d39f95d848c48eaa3ae78cc736c6a0de"
+    },
+    "CX3702 motherboard-side plate screws.jpg": {
+      "path": "illustrations/published/accessories/KIT-NAS-RETROFIT/_CX3702_cage_remove_01.jpg",
+      "sha256": "cda89acd29af3851d21bef75cd119b6879932f9f8dc53f61af1fda70f47dba3c"
+    },
+    "CX3702 passthrough connectors exposed.jpg": {
+      "path": "illustrations/published/accessories/KIT-NAS-RETROFIT/_CX3702_cage_remove_02.jpg",
+      "sha256": "ea9d4c494c5b289652083116080a4b366a05fefa57844573c3f214f4072ea3bf"
+    },
+    "CX3702 drive-side plate screws.jpg": {
+      "path": "illustrations/published/accessories/KIT-NAS-RETROFIT/_CX3702_cage_remove_03.jpg",
+      "sha256": "fbc49ae6e5cd485eb4db015fe84e95097a0e6f700bed6c168a5b111c9be22479"
+    },
+    "CX3702 drive cage with drive-side plate removed.jpg": {
+      "path": "illustrations/published/accessories/KIT-NAS-RETROFIT/_CX3702_cage_remove_04.jpg",
+      "sha256": "3927ae71b655cecf54fc036f36972e06ed14f4ae99a70b61ddba5ceaaf7aebd4"
+    },
+    "Retrofit PCB and bracket mounting screws.jpg": {
+      "path": "illustrations/published/accessories/KIT-NAS-RETROFIT/retrofit_backplane_install.jpg",
+      "sha256": "bb28e7bd965b799313a4f8c9f4a6379d6546a2d014e6045e8342d29c860c6877"
+    },
+    "CX3702 retrofit backplane installed.jpg": {
+      "path": "illustrations/published/accessories/KIT-NAS-RETROFIT/_CX3702_bracket_install_05.jpg",
+      "sha256": "223be0031abe21be288e8bf38e457ea41ec855490495f6740683ce5fc518e4c7"
+    },
+    "CX3702 switch and lock assembly fasteners.jpg": {
+      "path": "illustrations/published/accessories/KIT-NAS-RETROFIT/_CX3702_drive_align_06a.jpg",
+      "sha256": "f6cc165d2275b881d8f8b21b9f35e3f105baee2b767cc3f67ea2ca0760034d7c"
+    },
+    "CX3702 backplane alignment with two drives seated.jpg": {
+      "path": "illustrations/published/accessories/KIT-NAS-RETROFIT/_CX3702_drive_align_06b.jpg",
+      "sha256": "7e3a5ce7e4b91617a48111fdc4a926ef25f0f85d96ca6b7151e5e1da581405f0"
+    },
+    "Retrofit backplane connector guide.png": {
+      "path": "illustrations/published/accessories/KIT-NAS-RETROFIT/backplane-connector-guide.png",
+      "sha256": "b0e9cb49a10e90a509b0c64ff834ae35db4523e6f70820103417c055c51577b1"
+    },
+    "CX3150n_DRIVE BAY NUMBERING.jpg": {
+      "path": "illustrations/published/3u/CX3150n/cx3150n-c010f3221937.jpg",
+      "source_path": "illustrations/3u/CX3150n/CX3150n_DRIVE BAY NUMBERING.jpg",
+      "source_sha256": "c010f3221937a4043e6695d581e8ede0cab302332b5b254f35ef084adcdc2298",
+      "sha256": "d5b26b4f402d801860faaf69c905f6e9743a4acf6d95479f50c897b1d211b351",
+      "dimensions_px": [
+        1800,
+        1027
+      ],
+      "transformation": "EXIF orientation; fit within 1800x1400 without upscaling; no crop. PNG retains transparency; JPEG uses RGB, quality 90, subsampling 0.",
+      "status": "prototype_selection_needs_review"
+    },
+    "Retrofit backplane assembly.jpg": {
+      "path": "illustrations/published/accessories/KIT-NAS-RETROFIT/retrofit-backplane-cover.jpg",
+      "sha256": "81766b641c83a2a63ea2cbf7ebf24425ec05767e78663d6abf1dc5a64324b6c0"
+    },
+    "1a_CX3702_LID UNSCREW.jpg": {
+      "path": "illustrations/published/3u/CX3702/cx3702-25f96326d1fe.jpg",
+      "source_path": "illustrations/3u/CX3702/1a_CX3702_LID UNSCREW.jpg",
+      "source_sha256": "c41b2f3f774887c39b16502fde0d098eba59f6f9c3b68cfce6641526b722cfc5",
+      "sha256": "8da0034626e508d56aeed74455c44845363075effd45a1d35375a5ad6e29b638",
+      "dimensions_px": [
+        1800,
+        1286
+      ],
+      "transformation": "EXIF orientation; flat gray background replaced with white before resizing; fit within 1800x1400 without upscaling; no crop; RGB JPEG quality 90, subsampling 0. Full-resolution cleaned copy saved separately; original unchanged.",
+      "status": "prototype_selection_needs_review",
+      "background_cleanup": {
+        "reference_rgb": [
+          250,
+          252,
+          251
+        ],
+        "tolerance_per_channel": 4,
+        "background_pixels_replaced": 14306311,
+        "total_pixels": 24169635,
+        "method": "Replace only pixels within the specified distance of the flat background with RGB white; preserve all other source pixels exactly.",
+        "full_resolution_path": "_build/cleaned-renders/CX3702/1a_CX3702_LID UNSCREW-white.png",
+        "full_resolution_dimensions_px": [
+          5817,
+          4155
+        ],
+        "full_resolution_sha256": "8fc2320d47b0832d02faecf22a5812330064b30596b660c87beff4ffcab50c4f"
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "cover",
+      "title": "KIT-NAS-RETROFIT",
+      "section": "INSTALLATION GUIDE",
+      "source": [],
+      "layout": "cover",
+      "images": [
+        "Retrofit backplane assembly.jpg"
+      ]
+    },
+    {
+      "id": "before-installation",
+      "title": "Before installation",
+      "section": "GETTING STARTED",
+      "source": "before-installation.md",
+      "layout": "reference",
+      "images": []
+    },
+    {
+      "id": "hardware",
+      "title": "What's included",
+      "section": "GETTING STARTED",
+      "source": "kit-contents.md",
+      "layout": "hardware-key",
+      "images": [
+        "common/hardware/YELLOW PATCHED SCREWS.jpg",
+        "common/hardware/MS PPH 632 x .250 FLANGE HEX BLK (217-499)_top.jpg",
+        "common/hardware/MS PPH 632 x .250 FLANGE HEX BLK (217-499)_side.jpg",
+        "common/hardware/GREEN PATCHED SCREWS.jpg",
+        "common/hardware/MS PFH 632 x.250 BLK (217-019)_top.jpg",
+        "common/hardware/MS PFH 632 x.250 BLK (217-019)_side.jpg",
+        "Retrofit backplane assembly.jpg",
+        "common/hardware/Backplane power cables (CX-NAS-HWKIT L).jpg"
+      ],
+      "hardware_rows": 2,
+      "layout_variant": "key-large"
+    },
+    {
+      "id": "open-chassis",
+      "title": "Open the chassis",
+      "section": "CHASSIS ACCESS",
+      "source": "open-chassis.md",
+      "layout": "procedure",
+      "images": [
+        "1a_CX3702_LID UNSCREW.jpg",
+        "CX3702 top cover.jpg"
+      ],
+      "hardware_callouts": [
+        [
+          "A"
+        ],
+        []
+      ]
+    },
+    {
+      "id": "clear-tray-access",
+      "title": "Clear access to the connectors",
+      "section": "CHASSIS ACCESS",
+      "source": "clear-tray-access.md",
+      "layout": "procedure",
+      "images": [
+        "CX3702 motherboard tray screws.jpg",
+        "CX3702 motherboard tray slides back.jpg"
+      ],
+      "hardware_callouts": [
+        [
+          "B"
+        ],
+        []
+      ]
+    },
+    {
+      "id": "clear-4u-access",
+      "title": "Clear access on CX4712 and CX4713",
+      "section": "CHASSIS ACCESS",
+      "source": "clear-4u-access.md",
+      "layout": "procedure",
+      "images": [
+        "CX4712 5.25-inch bay bracket removal.jpg",
+        "CX4712 fan mounting bracket.jpg",
+        "CX4713 underside fan brace screw locations.jpg"
+      ],
+      "hardware_callouts": [
+        [],
+        [],
+        [
+          "B"
+        ]
+      ]
+    },
+    {
+      "id": "disengage-drives",
+      "title": "Disengage the drives",
+      "section": "REMOVE THE ORIGINAL CONNECTORS",
+      "source": "disengage-drives.md",
+      "layout": "procedure",
+      "images": [
+        "CX3702 drives pulled forward.jpg"
+      ]
+    },
+    {
+      "id": "remove-motherboard-side-plate",
+      "title": "Remove the motherboard-side plate",
+      "section": "REMOVE THE ORIGINAL CONNECTORS",
+      "source": "remove-motherboard-side-plate.md",
+      "layout": "procedure",
+      "images": [
+        "CX3702 motherboard-side plate screws.jpg",
+        "CX3702 passthrough connectors exposed.jpg"
+      ],
+      "hardware_callouts": [
+        [
+          "A",
+          "B"
+        ],
+        []
+      ],
+      "layout_variant": "stacked single-column-copy"
+    },
+    {
+      "id": "remove-drive-side-plate",
+      "title": "Remove the drive-side plate",
+      "section": "REMOVE THE ORIGINAL CONNECTORS",
+      "source": "remove-drive-side-plate.md",
+      "layout": "procedure",
+      "images": [
+        "CX3702 drive-side plate screws.jpg",
+        "CX3702 drive cage with drive-side plate removed.jpg"
+      ],
+      "hardware_callouts": [
+        [
+          "A",
+          "B"
+        ],
+        []
+      ],
+      "layout_variant": "stacked single-column-copy"
+    },
+    {
+      "id": "install-backplane",
+      "title": "Install the retrofit bracket and backplane",
+      "section": "INSTALL THE BACKPLANE",
+      "source": "install-backplane.md",
+      "layout": "procedure",
+      "images": [
+        "Retrofit PCB and bracket mounting screws.jpg",
+        "CX3702 retrofit backplane installed.jpg"
+      ],
+      "hardware_callouts": [
+        [
+          "A"
+        ],
+        [
+          "A",
+          "B"
+        ]
+      ],
+      "layout_variant": "stacked single-column-copy"
+    },
+    {
+      "id": "align-backplane",
+      "title": "Align the backplane",
+      "section": "INSTALL THE BACKPLANE",
+      "source": "align-backplane.md",
+      "layout": "procedure",
+      "images": [
+        "CX3702 switch and lock assembly fasteners.jpg",
+        "CX3702 backplane alignment with two drives seated.jpg"
+      ],
+      "hardware_callouts": [
+        [
+          "B"
+        ],
+        [
+          "A"
+        ]
+      ]
+    },
+    {
+      "id": "connect-backplane",
+      "title": "Connect the backplane",
+      "section": "FINISH INSTALLATION",
+      "source": "connect-backplane.md",
+      "layout": "procedure",
+      "images": [
+        "Retrofit backplane connector guide.png",
+        "CX3150n_DRIVE BAY NUMBERING.jpg"
+      ],
+      "layout_variant": "visual-left",
+      "split_before_heading": 2,
+      "right_illustration": "CX3150n_DRIVE BAY NUMBERING.jpg",
+      "image_annotations": {
+        "CX3150n_DRIVE BAY NUMBERING.jpg": "../../3u/CX3150n/drive-bay-numbering.json"
+      }
+    },
+    {
+      "id": "backplane-power-cables",
+      "title": "Backplane power cables",
+      "section": "FINISH INSTALLATION",
+      "source": "backplane-power-cables.md",
+      "images": [
+        "Retrofit kit power cables.png"
+      ],
+      "layout": "procedure",
+      "keep_margins": true
+    },
+    {
+      "id": "reassemble",
+      "title": "Reassemble and check drive detection",
+      "section": "FINISH INSTALLATION",
+      "source": "reassemble.md",
+      "layout": "procedure",
+      "images": [
+        "CX4712 fan mounting bracket.jpg",
+        "CX4712 5.25-inch bay bracket removal.jpg",
+        "CX3702 motherboard tray screws.jpg"
+      ],
+      "hardware_callouts": [
+        [],
+        [],
+        [
+          "B"
+        ]
+      ]
+    },
+    {
+      "id": "support",
+      "title": "Warranty & support",
+      "section": "REFERENCE",
+      "source": [
+        "../../shared/warranty.md",
+        "../../shared/support.md"
+      ],
+      "images": [],
+      "layout": "reference-columns",
+      "reference_sections": [
+        "4.1",
+        "4.2"
+      ]
+    },
+    {
+      "id": "revision-history",
+      "title": "Manual revision history",
+      "section": "REFERENCE",
+      "source": "revision-history.md",
+      "images": [],
+      "layout": "text"
+    }
+  ],
+  "cover_copy": "compact",
+  "hardware_items": [
+    {
+      "letter": "A",
+      "name": "6-32 \u00d7 0.25-inch hex screws",
+      "color": "yellow",
+      "reference": "yellow-patched 6-32 screws",
+      "image": "common/hardware/YELLOW PATCHED SCREWS.jpg",
+      "detail_images": [
+        "common/hardware/MS PPH 632 x .250 FLANGE HEX BLK (217-499)_top.jpg",
+        "common/hardware/MS PPH 632 x .250 FLANGE HEX BLK (217-499)_side.jpg"
+      ],
+      "quantity": "4",
+      "description": "Secure the bracket at the upper drive guide."
+    },
+    {
+      "letter": "B",
+      "name": "6-32 \u00d7 0.25-inch flat-head screws",
+      "color": "green",
+      "reference": "green-patched 6-32 screws",
+      "image": "common/hardware/GREEN PATCHED SCREWS.jpg",
+      "detail_images": [
+        "common/hardware/MS PFH 632 x.250 BLK (217-019)_top.jpg",
+        "common/hardware/MS PFH 632 x.250 BLK (217-019)_side.jpg"
+      ],
+      "quantity": "4",
+      "description": "Secure the bracket at the lower drive guide."
+    },
+    {
+      "letter": "C",
+      "name": "Backplane and mounting bracket",
+      "quantity": "1",
+      "reference": "backplane and mounting bracket",
+      "description": "Replaces the original drive connector assembly.",
+      "image": "Retrofit backplane assembly.jpg",
+      "wide_image": true
+    },
+    {
+      "letter": "D",
+      "name": "Backplane power cables",
+      "quantity": "3",
+      "reference": "backplane power cables",
+      "description": "One EPS/CPU Y-cable and two 6-pin PCIe adapters.",
+      "image": "common/hardware/Backplane power cables (CX-NAS-HWKIT L).jpg",
+      "large_image": true
+    }
+  ],
+  "release_ready": true,
+  "release_date": "2026-12-04"
+}

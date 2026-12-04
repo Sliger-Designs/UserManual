@@ -1,0 +1,1 @@
+Remove the magnetic faceplate, then unlock and slide back the drive retention tray. Pull each drive forward just far enough to unplug it from the passthrough connector. You can also remove the drives completely.

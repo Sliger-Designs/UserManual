@@ -2,6 +2,7 @@
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+ACCESSORY_SKUS = {'KIT-NAS-RETROFIT'}
 MODEL_CATEGORIES = {
     'CX2130a': '2u',
     'CX2130c': '2u',
@@ -80,6 +81,11 @@ def originals_directory(model):
 
 
 def content_directory(model, language='en'):
+    if model in ACCESSORY_SKUS:
+        draft = ROOT / '_build' / 'unpublished' / 'accessories' / model
+        if (draft / 'manual.json').is_file():
+            return draft
+        return ROOT / 'content' / language / 'accessories' / model
     return ROOT / 'content' / language / MODEL_CATEGORIES[model] / model
 
 
@@ -88,7 +94,10 @@ PUBLISHED = ROOT / 'illustrations' / 'published'
 
 def published_directory(model):
     """Publication copies, manifest.json and inventory.json: published/<category>/<model>/ ('common' for shared assets)."""
-    return PUBLISHED / 'common' if model == 'common' else PUBLISHED / MODEL_CATEGORIES[model] / model
+    if model == 'common':
+        return PUBLISHED / 'common'
+    category = 'accessories' if model in ACCESSORY_SKUS else MODEL_CATEGORIES[model]
+    return PUBLISHED / category / model
 
 
 def inventory_path(model):

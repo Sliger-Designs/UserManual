@@ -1,0 +1,727 @@
+{
+  "s_89a34e118c3ab436": {
+    "source": "6-32 × 0.25-inch hex screws",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware A: name",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 3
+      }
+    ]
+  },
+  "s_cbc64a9edf1ae126": {
+    "source": "Secure the bracket at the upper drive guide.",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware A: description",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 3
+      }
+    ]
+  },
+  "s_a4d54c0d1d2bfd74": {
+    "source": "6-32 × 0.25-inch flat-head screws",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware B: name",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 3
+      }
+    ]
+  },
+  "s_4a1b1505e600a22a": {
+    "source": "Secure the bracket at the lower drive guide.",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware B: description",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 3
+      }
+    ]
+  },
+  "s_6fcecb4328d5cb9b": {
+    "source": "Backplane and mounting bracket",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware C: name",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 3
+      }
+    ]
+  },
+  "s_0ea8c234ebf5f174": {
+    "source": "Replaces the original drive connector assembly.",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware C: description",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 3
+      }
+    ]
+  },
+  "s_c32aeee5e730959e": {
+    "source": "Backplane power cables",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware D: name",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 13
+      }
+    ]
+  },
+  "s_25c4b830e5e0d959": {
+    "source": "One EPS/CPU Y-cable and two 6-pin PCIe adapters.",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware D: description",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 3
+      }
+    ]
+  },
+  "s_762766ccf55ec70e": {
+    "source": "Front-load NAS backplane retrofit",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cover_description",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 1
+      }
+    ]
+  },
+  "s_d4a45bc8ee300098": {
+    "source": "CX3701 / CX3702 / CX4712 / CX4713",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cover_description_detail",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 1
+      }
+    ]
+  },
+  "s_d334745b85acdbfc": {
+    "source": "Installation guide",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "status",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 1
+      }
+    ]
+  },
+  "s_ee56c51f554915fb": {
+    "source": "ENGLISH",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "language_label",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 1
+      }
+    ]
+  },
+  "s_a30f9b261ef3a28d": {
+    "source": "Before installation",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 2
+      }
+    ]
+  },
+  "s_7184a5edf42e6fc9": {
+    "source": "GETTING STARTED",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "section",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 2
+      },
+      {
+        "use": "section",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 3
+      }
+    ]
+  },
+  "s_9f05cde557b18609": {
+    "source": "What's included",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 3
+      }
+    ]
+  },
+  "s_2d9ecebbce94a93d": {
+    "source": "Connect the backplane",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cross-reference link text",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 12
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 13
+      }
+    ]
+  },
+  "s_3660315a9af3df25": {
+    "source": "page",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 3
+      },
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 13
+      }
+    ]
+  },
+  "s_66a4d408d17ac396": {
+    "source": "Open the chassis",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 4
+      }
+    ]
+  },
+  "s_b6a4c417933e2e85": {
+    "source": "CHASSIS ACCESS",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "section",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 4
+      },
+      {
+        "use": "section",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 5
+      },
+      {
+        "use": "section",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 6
+      }
+    ]
+  },
+  "s_9fa7647b2f38c999": {
+    "source": "yellow-patched 6-32 screws",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 4
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 8
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 9
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 10
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 11
+      }
+    ]
+  },
+  "s_09b6b750ef66662d": {
+    "source": "Clear access to the connectors",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 5
+      }
+    ]
+  },
+  "s_bfb87917a043599e": {
+    "source": "green-patched 6-32 screws",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware B: reference in instructions",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 5
+      },
+      {
+        "use": "hardware B: reference in instructions",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 6
+      },
+      {
+        "use": "hardware B: reference in instructions",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 8
+      },
+      {
+        "use": "hardware B: reference in instructions",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 9
+      },
+      {
+        "use": "hardware B: reference in instructions",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 10
+      },
+      {
+        "use": "hardware B: reference in instructions",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 11
+      },
+      {
+        "use": "hardware B: reference in instructions",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 14
+      }
+    ]
+  },
+  "s_f9a0dfbe8e024d84": {
+    "source": "Clear access on CX4712 and CX4713",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 6
+      }
+    ]
+  },
+  "s_b3f8ad5d234624ce": {
+    "source": "Disengage the drives",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 7
+      }
+    ]
+  },
+  "s_43f8c863e4e66548": {
+    "source": "REMOVE THE ORIGINAL CONNECTORS",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "section",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 7
+      },
+      {
+        "use": "section",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 8
+      },
+      {
+        "use": "section",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 9
+      }
+    ]
+  },
+  "s_2adf060900a47073": {
+    "source": "Remove the motherboard-side plate",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 8
+      }
+    ]
+  },
+  "s_ab6f89600fb2bf62": {
+    "source": "Remove the drive-side plate",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 9
+      }
+    ]
+  },
+  "s_2be5be7493552e4b": {
+    "source": "Install the retrofit bracket and backplane",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 10
+      }
+    ]
+  },
+  "s_5b3fc9530895db65": {
+    "source": "INSTALL THE BACKPLANE",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "section",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 10
+      },
+      {
+        "use": "section",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 11
+      }
+    ]
+  },
+  "s_f105b5f798f907f3": {
+    "source": "Align the backplane",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 11
+      }
+    ]
+  },
+  "s_e5950a193e7de4f5": {
+    "source": "FINISH INSTALLATION",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "section",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 12
+      },
+      {
+        "use": "section",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 13
+      },
+      {
+        "use": "section",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 14
+      }
+    ]
+  },
+  "s_685dd8318ac7d145": {
+    "source": "Drive bay 1 with drive installed",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 12
+      }
+    ]
+  },
+  "s_8414727822b03fb3": {
+    "source": "Drive bay 2",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 12
+      }
+    ]
+  },
+  "s_e58290a44e926522": {
+    "source": "Drive bay 3",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 12
+      }
+    ]
+  },
+  "s_a517d934c2adf3c6": {
+    "source": "Drive bay 4",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 12
+      }
+    ]
+  },
+  "s_efff135a9b7f3f2d": {
+    "source": "Drive bay 5",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 12
+      }
+    ]
+  },
+  "s_772598c7f7b0a0ab": {
+    "source": "Drive bay 6",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 12
+      }
+    ]
+  },
+  "s_b32cde4033884f79": {
+    "source": "Drive bay 7",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 12
+      }
+    ]
+  },
+  "s_d5d4ec61fd06cf3c": {
+    "source": "Drive bay 8",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 12
+      }
+    ]
+  },
+  "s_a6387c584c6b95c5": {
+    "source": "Drive bay 9",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 12
+      }
+    ]
+  },
+  "s_964dd292b305e431": {
+    "source": "Drive bay 10",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 12
+      }
+    ]
+  },
+  "s_5e10254d9c841015": {
+    "source": "Reassemble and check drive detection",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 14
+      }
+    ]
+  },
+  "s_7404495b2f8f6933": {
+    "source": "Warranty & support",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 15
+      }
+    ]
+  },
+  "s_ae679b833e58538e": {
+    "source": "REFERENCE",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "section",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 15
+      },
+      {
+        "use": "section",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 16
+      }
+    ]
+  },
+  "s_86ec1bdcc59bb75e": {
+    "source": "Manual revision history",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 16
+      }
+    ]
+  },
+  "s_86a2a9ba70bc0260": {
+    "source": "User guide",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "browser document title",
+        "model": "KIT-NAS-RETROFIT"
+      }
+    ]
+  },
+  "s_4fc36010f284b7ec": {
+    "source": "Yellow-marked",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware key patch-color label",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 3
+      }
+    ]
+  },
+  "s_9c0211c51d04574f": {
+    "source": "detail",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware image accessibility suffix",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 3
+      }
+    ]
+  },
+  "s_6018cdad03073975": {
+    "source": "Green-marked",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware key patch-color label",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 3
+      }
+    ]
+  },
+  "s_19dd83f117525b93": {
+    "source": "Yellow",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 4
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 8
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 9
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 10
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 11
+      }
+    ]
+  },
+  "s_d486dfbd5fb57834": {
+    "source": "Green",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 5
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 6
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 8
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 9
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 10
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 11
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "KIT-NAS-RETROFIT",
+        "page": 14
+      }
+    ]
+  }
+}

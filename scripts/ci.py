@@ -26,7 +26,9 @@ import urllib.request
 import manual_build
 from manual_localization import RecordingLocalizer
 from manual_assets import released_versions
-from manual_paths import MODEL_CATEGORIES, ROOT, content_directory, published_directory
+from manual_paths import ACCESSORY_SKUS, MODEL_CATEGORIES, ROOT, content_directory, published_directory
+
+MANUAL_CATEGORIES = MODEL_CATEGORIES | dict.fromkeys(ACCESSORY_SKUS, 'accessories')
 
 # Changes here can affect every manual (and every translation package's editor).
 GLOBAL_PREFIXES = ('scripts/', 'templates/', 'glossary/', 'products/shared/', 'illustrations/published/common/',
@@ -52,7 +54,7 @@ def imported_models(language):
         manifest = ROOT / 'translation-packages' / json.loads(record.read_text(encoding='utf-8'))['package'] / 'manifest.json'
         if manifest.is_file():
             models |= set(json.loads(manifest.read_text(encoding='utf-8'))['models'])
-    return sorted(models & set(MODEL_CATEGORIES))
+    return sorted(models & set(MANUAL_CATEGORIES))
 
 
 def required_translation(item, model):
@@ -73,26 +75,26 @@ def model_inputs(model):
     recorder.model = model
     manual_build.build(model, None, localizer=recorder, render_only=True)
     folders = (content_directory(model).relative_to(ROOT).as_posix() + '/', f'products/{model}.json',
-               published_directory(model).relative_to(ROOT).as_posix() + '/', f'releases/en/{MODEL_CATEGORIES[model]}/{model}/')
+               published_directory(model).relative_to(ROOT).as_posix() + '/', f'releases/en/{MANUAL_CATEGORIES[model]}/{model}/')
     return set(recorder.markdown_files), folders
 
 
 def plan(changed=None):
     """What to build. `changed=None` means everything (pushes to main, manual runs)."""
     if changed is None:
-        return {'models': sorted(MODEL_CATEGORIES), 'languages': {lang: {'models': sorted(MODEL_CATEGORIES), 'required': False}
+        return {'models': sorted(MANUAL_CATEGORIES), 'languages': {lang: {'models': sorted(MANUAL_CATEGORIES), 'required': False}
                                                                    for lang in languages()}, 'packages': packages()}
     changed = [path.replace('\\', '/') for path in changed if path.strip()]
     everything = any(path.startswith(GLOBAL_PREFIXES) for path in changed)
     models = set()
-    for model in MODEL_CATEGORIES:
+    for model in MANUAL_CATEGORIES:
         markdown, folders = model_inputs(model)
         if everything or any(path in markdown or path.startswith(folders) for path in changed):
             models.add(model)
     result_languages = {}
     for lang in languages():
         touched = any(path.startswith(f'translations/{lang}/') for path in changed)
-        targets = sorted(MODEL_CATEGORIES) if touched else sorted(models)
+        targets = sorted(MANUAL_CATEGORIES) if touched else sorted(models)
         if targets:
             # Every model is built when a memory changes, but only the models of packages imported into it
             # have to pass; the rest just report how much text the language still lacks.
@@ -226,7 +228,8 @@ def check(the_plan, output, browser=None):
     return not results.failed
 
 
-FORM_FACTORS = {'desktop': 'Desktop', '2u': '2U rackmount', '3u': '3U rackmount', '4u': '4U rackmount'}
+FORM_FACTORS = {'desktop': 'Desktop', '2u': '2U rackmount', '3u': '3U rackmount', '4u': '4U rackmount',
+                'accessories': 'Accessories'}
 LANGUAGE_CODES = ['bg', 'cs', 'da', 'de', 'el', 'es', 'et', 'fi', 'fr', 'ga', 'hr', 'hu', 'it', 'lt', 'lv', 'mt', 'nl',
                   'no', 'pl', 'pt', 'ro', 'sk', 'sl', 'sv', 'tr', 'uk']
 
@@ -267,7 +270,7 @@ def site(output, browser=None, reuse=None):
         released.setdefault(model, []).append((language, revision, f'manuals/released/{relative.as_posix()}'))
 
     order = list(FORM_FACTORS)
-    models = sorted(MODEL_CATEGORIES, key=lambda sku: (order.index(MODEL_CATEGORIES[sku]), sku))
+    models = sorted(MANUAL_CATEGORIES, key=lambda sku: (order.index(MANUAL_CATEGORIES[sku]), sku))
     checked = json.loads((reuse / 'plan.json').read_text(encoding='utf-8')) if reuse and (reuse / 'plan.json').is_file() else None
     attempted = set()
     if checked:
@@ -295,7 +298,7 @@ def site(output, browser=None, reuse=None):
         pdfs = [{'label': f'{language} · {revision}', 'note': 'Released', 'href': href}
                 for language, revision, href in sorted(released.get(model, []))]
         # A released manual lists its English preview only while main has unreleased changes.
-        releases_of_model = released_versions(model, MODEL_CATEGORIES[model])
+        releases_of_model = released_versions(model, MANUAL_CATEGORIES[model])
         latest = releases_of_model[-1] if releases_of_model else None
         if latest and (model, 'en') in previews:
             report = previews[model, 'en'][1]
@@ -322,7 +325,7 @@ def site(output, browser=None, reuse=None):
             model_languages[language] = {'name': Memory(language).language_name, 'done': done, 'total': total,
                                          'preview': preview_links.get(language)}
         manuals.append({'model': model, 'display_name': manual.get('display_name', model), 'revision': manual['revision'], 'released': bool(manual.get('release_ready')),
-                        'description': ' · '.join(filter(None, [manual.get('cover_description', ''), *([manual['cover_description_detail']] if isinstance(manual.get('cover_description_detail'), str) else manual.get('cover_description_detail', []))])), 'form_factor': FORM_FACTORS.get(MODEL_CATEGORIES[model], ''),
+                        'description': ' · '.join(filter(None, [manual.get('cover_description', ''), *([manual['cover_description_detail']] if isinstance(manual.get('cover_description_detail'), str) else manual.get('cover_description_detail', []))])), 'form_factor': FORM_FACTORS.get(MANUAL_CATEGORIES[model], ''),
                         'pdfs': pdfs, 'package': candidates[-1] if candidates else None, 'languages': model_languages})
 
     data = {'manuals': manuals, 'packages': site_packages, 'language_codes': LANGUAGE_CODES,

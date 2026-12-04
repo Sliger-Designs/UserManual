@@ -6,6 +6,7 @@ import json
 import re
 from pathlib import Path
 import markdown
+from manual_paths import MODEL_CATEGORIES
 
 ROOT = Path(__file__).resolve().parents[1]
 # Shared by both builds and the translation editor's live preview; returns [{page, message}].
@@ -31,15 +32,16 @@ def quantity_display(quantity, localizer, use, page):
 
 BUILD_GUIDE = ('# Build outputs\n\n'
                '- `releases/chassis/<model>/<revision>/`: builds of released (reviewed and approved) manuals.\n'
-               '- `unpublished/chassis/<model>/`: English drafts still awaiting review, and translated builds\n'
+               '- `unpublished/chassis/<form-factor>/<model>/`: English drafts still awaiting review, and translated builds\n'
                '  (`<language>/`). Building a released manual removes its leftover English draft here,\n'
                '  so the models listed under `unpublished/chassis/` with an English PDF are the ones still to review.\n'
+               '- `unpublished/accessories/<sku>/`: accessory drafts and review files.\n'
                '- `translation-editor/<package>/`: browser translation editors (`templates/<model>/`: their page templates).\n\n'
                'Build outputs are local and excluded from Git. See the repository README for details.\n')
 
 
 def build_directory(model, draft=True):
-    directory = ROOT / '_build' / 'unpublished' / 'chassis' / model
+    directory = ROOT / '_build' / 'unpublished' / 'chassis' / MODEL_CATEGORIES[model] / model
     if draft:
         directory.mkdir(parents=True, exist_ok=True)
     guide = ROOT / '_build/README.md'
@@ -118,10 +120,9 @@ def front_io_content(rendered, images, location_pending=False):
                   for index, image in enumerate(connectors)]}
 
 
-def validate_template(page, cover_alt='primary product photograph'):
-    """Check the shared visual conventions requested for all chassis manuals.
-    `cover_alt` is the (localized) ending of the website cover photograph's alt text."""
-    errors = page.evaluate('''(coverAlt) => {
+def validate_template(page, cover_alt='primary product photograph', chassis=True):
+    """Check shared visual conventions and the required layouts for chassis manuals."""
+    errors = page.evaluate('''({coverAlt, chassis}) => {
         const errors = [];
         const cover = document.querySelector('.cover');
         if (cover) {
@@ -136,18 +137,18 @@ def validate_template(page, cover_alt='primary product photograph'):
             if (!photo || !photo.alt.endsWith(coverAlt)) errors.push('Cover must use website photograph');
         }
         const key = document.querySelector('#hardware .key-grid');
-        if (!key || getComputedStyle(key).gridTemplateColumns.split(' ').length !== 2) errors.push('Hardware kit must use two-column illustrated key');
+        if ((chassis || key) && (!key || getComputedStyle(key).gridTemplateColumns.split(' ').length !== 2)) errors.push('Hardware kit must use two-column illustrated key');
         const motherboard = document.querySelector('.page#motherboard-installation');
         const gpu = document.querySelector('.page#gpu-installation');
-        if (!motherboard || !gpu || motherboard === gpu) errors.push('Motherboard and GPU/PCIe installation require separate dedicated pages');
+        if (chassis && (!motherboard || !gpu || motherboard === gpu)) errors.push('Motherboard and GPU/PCIe installation require separate dedicated pages');
         for (const step of document.querySelectorAll('.paired-step'))
             if (!step.querySelector('article') || !step.querySelector('.paired-images')) errors.push('Unpaired instruction/reference');
         const io = document.querySelector('.page#front-ports, .page#ports');
         const connectors = io ? io.querySelectorAll('.io-connector img').length : 0;  // 2U front panels: two
-        if (!io || !io.classList.contains('front-io') || connectors < 2 || connectors > 3 || io.querySelectorAll('.io-legend tbody tr').length !== connectors)
+        if (chassis && (!io || !io.classList.contains('front-io') || connectors < 2 || connectors > 3 || io.querySelectorAll('.io-legend tbody tr').length !== connectors))
             errors.push('Front I/O requires location image, a drawing per connector and numbered legend');
         return errors;
-    }''', cover_alt)
+    }''', {'coverAlt': cover_alt, 'chassis': chassis})
     assert not errors, '\n'.join(errors)
 
 

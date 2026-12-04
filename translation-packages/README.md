@@ -15,8 +15,11 @@
 | [3U-CX315-CX317-en-20261125](3U-CX315-CX317-en-20261125/README.md) | CX3150a v1.4; CX3150i, CX3150x, CX3151a, CX3151i, CX3151x v1.3; CX3152a, CX3152i, CX3170a, CX3171a, CX3172a, CX3170a XL, CX3170i XL, CX3171a XL, CX3171i XL, CX3172a XL, CX3172i XL v1.2 | 2026-11-25 |
 | [2U-CX2130-CX2137-CX2151-CX2177-v1.1-en](2U-CX2130-CX2137-CX2151-CX2177-v1.1-en/README.md) | CX2130a, CX2130c, CX2130x, CX2137a, CX2137b, CX2151a, CX2151c, CX2151x, CX2177a, CX2177c, CX2177x v1.1 | 2026-11-25 |
 | [NAS-CX3701-CX3702-CX4712-CX4713-v1.1-en](NAS-CX3701-CX3702-CX4712-CX4713-v1.1-en/README.md) | CX3701, CX3702, CX4712, CX4713 v1.1 | 2026-11-25 |
-| [3U-4U-NG-v1.0-en](3U-4U-NG-v1.0-en/README.md) | CX3150n, CX3150g, CX3180n, CX3180g, CX4250n, CX4280n v1.0 | 2026-12-02 |
-| [2U-3U-4U-G-v1.0-en](2U-3U-4U-G-v1.0-en/README.md) | CX2257g, CX3250g, CX3251g, CX3252g, CX4250g, CX4280g v1.0 | 2026-12-02 |
+| [3U-4U-NG-v1.0-en](3U-4U-NG-v1.0-en/README.md) | CX3150n, CX3150g, CX3180n, CX3180g, CX4250n, CX4280n v1.0 (superseded by 3U-4U-NG-v1.0-en-20261204) | 2026-12-02 |
+| [3U-4U-NG-v1.0-en-20261204](3U-4U-NG-v1.0-en-20261204/README.md) | CX3150n, CX3150g, CX3180n, CX3180g, CX4250n, CX4280n v1.0 | 2026-12-04 |
+| [2U-3U-4U-G-v1.0-en](2U-3U-4U-G-v1.0-en/README.md) | Six G-series v1.0 guides (superseded after CX4250g and CX4280g corrections) | 2026-12-02 |
+| [2U-3U-4U-G-v1.0-en-20261204](2U-3U-4U-G-v1.0-en-20261204/README.md) | CX2257g, CX3250g, CX3251g, CX3252g, CX4250g, CX4280g v1.0 | 2026-12-04 |
+| [KIT-NAS-RETROFIT-v1.0-en](KIT-NAS-RETROFIT-v1.0-en/README.md) | KIT-NAS-RETROFIT v1.0 installation guide | 2026-12-04 |
 
 A package is the English snapshot of released manuals that are translated together:
 their Markdown and display/accessibility strings (shared text and identical labels once),
@@ -114,7 +117,7 @@ Older editor ZIPs and package folders are still accepted by the same commands. T
 **Open file…** reads a translation file from any package: pairs are keyed by English text, so
 a file from one package fills in every text another package shares with it.
 
-Output goes to `_build/unpublished/chassis/<model>/<language>/` with the usual layout,
+Output goes to `_build/unpublished/chassis/<form-factor>/<model>/<language>/` with the usual layout,
 overflow and link checks. Translated builds are never marked released. Review every page
 for meaning and layout, approve the language, then archive its PDFs under
 `releases/<language>/<category>/<model>/<revision>/` as a separate release step.
