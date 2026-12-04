@@ -14,7 +14,7 @@ import re
 import tempfile
 
 from manual_localization import Localizer
-from manual_paths import MODEL_CATEGORIES, ROOT, content_directory
+from manual_paths import ACCESSORY_SKUS, MODEL_CATEGORIES, ROOT, content_directory
 from translation_package import open_returned, protected, protected_terms, read_json, validate, write_json
 from translation_segments import assemble, needs_translation, segment_markdown, segments
 
@@ -24,7 +24,9 @@ EDITOR_MEMORY = 'translation/translation-memory.json'
 
 def current_protected():
     """Protected text for memory checks: all models with hardware data."""
-    return protected_terms([model for model in MODEL_CATEGORIES if (content_directory(model) / 'hardware.json').is_file()])
+    chassis = [model for model in MODEL_CATEGORIES if (content_directory(model) / 'hardware.json').is_file()]
+    accessories = [sku for sku in ACCESSORY_SKUS if (content_directory(sku) / 'manual.json').is_file()]
+    return protected_terms(chassis + accessories)
 
 
 class Memory:
@@ -189,7 +191,7 @@ def main():
     importer.add_argument('package', type=Path)
     check = sub.add_parser('status', help='Report which manuals a language memory can build')
     check.add_argument('language')
-    check.add_argument('--models', nargs='+', required=True, choices=sorted(MODEL_CATEGORIES))
+    check.add_argument('--models', nargs='+', required=True, choices=sorted(MODEL_CATEGORIES.keys() | ACCESSORY_SKUS))
     args = parser.parse_args()
     if args.command == 'import':
         import_package(args.package)

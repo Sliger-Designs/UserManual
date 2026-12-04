@@ -1,0 +1,131 @@
+{
+  "KIT-NAS-RETROFIT": [
+    {
+      "page": 1,
+      "id": "cover",
+      "title": "KIT-NAS-RETROFIT",
+      "markdown": []
+    },
+    {
+      "page": 2,
+      "id": "before-installation",
+      "title": "Before installation",
+      "markdown": [
+        "content/en/accessories/KIT-NAS-RETROFIT/before-installation.md"
+      ]
+    },
+    {
+      "page": 3,
+      "id": "hardware",
+      "title": "What's included",
+      "markdown": [
+        "content/en/accessories/KIT-NAS-RETROFIT/kit-contents.md"
+      ]
+    },
+    {
+      "page": 4,
+      "id": "open-chassis",
+      "title": "Open the chassis",
+      "markdown": [
+        "content/en/accessories/KIT-NAS-RETROFIT/open-chassis.md"
+      ]
+    },
+    {
+      "page": 5,
+      "id": "clear-tray-access",
+      "title": "Clear access to the connectors",
+      "markdown": [
+        "content/en/accessories/KIT-NAS-RETROFIT/clear-tray-access.md"
+      ]
+    },
+    {
+      "page": 6,
+      "id": "clear-4u-access",
+      "title": "Clear access on CX4712 and CX4713",
+      "markdown": [
+        "content/en/accessories/KIT-NAS-RETROFIT/clear-4u-access.md"
+      ]
+    },
+    {
+      "page": 7,
+      "id": "disengage-drives",
+      "title": "Disengage the drives",
+      "markdown": [
+        "content/en/accessories/KIT-NAS-RETROFIT/disengage-drives.md"
+      ]
+    },
+    {
+      "page": 8,
+      "id": "remove-motherboard-side-plate",
+      "title": "Remove the motherboard-side plate",
+      "markdown": [
+        "content/en/accessories/KIT-NAS-RETROFIT/remove-motherboard-side-plate.md"
+      ]
+    },
+    {
+      "page": 9,
+      "id": "remove-drive-side-plate",
+      "title": "Remove the drive-side plate",
+      "markdown": [
+        "content/en/accessories/KIT-NAS-RETROFIT/remove-drive-side-plate.md"
+      ]
+    },
+    {
+      "page": 10,
+      "id": "install-backplane",
+      "title": "Install the retrofit bracket and backplane",
+      "markdown": [
+        "content/en/accessories/KIT-NAS-RETROFIT/install-backplane.md"
+      ]
+    },
+    {
+      "page": 11,
+      "id": "align-backplane",
+      "title": "Align the backplane",
+      "markdown": [
+        "content/en/accessories/KIT-NAS-RETROFIT/align-backplane.md"
+      ]
+    },
+    {
+      "page": 12,
+      "id": "connect-backplane",
+      "title": "Connect the backplane",
+      "markdown": [
+        "content/en/accessories/KIT-NAS-RETROFIT/connect-backplane.md"
+      ]
+    },
+    {
+      "page": 13,
+      "id": "backplane-power-cables",
+      "title": "Backplane power cables",
+      "markdown": [
+        "content/en/accessories/KIT-NAS-RETROFIT/backplane-power-cables.md"
+      ]
+    },
+    {
+      "page": 14,
+      "id": "reassemble",
+      "title": "Reassemble and check drive detection",
+      "markdown": [
+        "content/en/accessories/KIT-NAS-RETROFIT/reassemble.md"
+      ]
+    },
+    {
+      "page": 15,
+      "id": "support",
+      "title": "Warranty & support",
+      "markdown": [
+        "content/en/shared/warranty.md",
+        "content/en/shared/support.md"
+      ]
+    },
+    {
+      "page": 16,
+      "id": "revision-history",
+      "title": "Manual revision history",
+      "markdown": [
+        "content/en/accessories/KIT-NAS-RETROFIT/revision-history.md"
+      ]
+    }
+  ]
+}

@@ -18,7 +18,7 @@ import tempfile
 import zipfile
 
 from manual_localization import RecordingLocalizer
-from manual_paths import MODEL_CATEGORIES, ROOT, content_directory
+from manual_paths import ACCESSORY_SKUS, MODEL_CATEGORIES, ROOT, content_directory
 
 # The editor's download: English -> translation pairs plus job details (see editor.js).
 TRANSLATION_FORMAT = 'sliger-manual-translation'
@@ -52,11 +52,16 @@ def digest(path):
 def protected_terms(models):
     """Protected text for a package: glossary terms, all model SKUs and the models' hardware letters."""
     glossary = read_json(ROOT / 'glossary/protected-terms.json')
-    letters = {item['letter'] for model in models
-               for item in read_json(content_directory(model) / 'hardware.json')['items']}
+    def hardware_items(model):
+        directory = content_directory(model)
+        if model in ACCESSORY_SKUS:
+            return read_json(directory / 'manual.json').get('hardware_items', [])
+        return read_json(directory / 'hardware.json')['items']
+
+    letters = {item['letter'] for model in models for item in hardware_items(model)}
     assert all(re.fullmatch('[A-Z]', letter) for letter in letters), letters
     return {'hardware_letters': ''.join(sorted(letters)),
-            'terms': sorted(set(MODEL_CATEGORIES) | set(glossary['terms']) | set(glossary['part_numbers'])),
+            'terms': sorted(MODEL_CATEGORIES.keys() | ACCESSORY_SKUS | set(glossary['terms']) | set(glossary['part_numbers'])),
             'patterns': glossary['patterns']}
 
 
@@ -135,7 +140,7 @@ def export(destination, models, include_drafts=False):
             print(f'Note: {model} is a draft; it has no approved English PDF')
             continue
         revision = revisions[model]
-        pdf = ROOT / 'releases/en' / MODEL_CATEGORIES[model] / model / revision / f'{model}-en-{revision}.pdf'
+        pdf = ROOT / 'releases/en' / MODEL_CATEGORIES.get(model, 'accessories') / model / revision / f'{model}-en-{revision}.pdf'
         reference['reference/' + pdf.relative_to(ROOT / 'releases').as_posix()] = digest(pdf)
     protected = protected_terms(models)
     write_json(destination / 'source/strings.json', catalog)
@@ -340,7 +345,7 @@ def main():
     sub = parser.add_subparsers(dest='command', required=True)
     export_parser = sub.add_parser('export', help='Export a handoff for released manuals that share a revision')
     export_parser.add_argument('directory', type=Path)
-    export_parser.add_argument('--models', nargs='+', required=True, choices=sorted(MODEL_CATEGORIES),
+    export_parser.add_argument('--models', nargs='+', required=True, choices=sorted(MODEL_CATEGORIES.keys() | ACCESSORY_SKUS),
                                help='Manuals translated together; shared text appears once')
     export_parser.add_argument('--include-drafts', action='store_true',
                                help='Allow unreleased manuals (trial packages; their English may still change)')

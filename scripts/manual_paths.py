@@ -94,7 +94,10 @@ PUBLISHED = ROOT / 'illustrations' / 'published'
 
 def published_directory(model):
     """Publication copies, manifest.json and inventory.json: published/<category>/<model>/ ('common' for shared assets)."""
-    return PUBLISHED / 'common' if model == 'common' else PUBLISHED / MODEL_CATEGORIES[model] / model
+    if model == 'common':
+        return PUBLISHED / 'common'
+    category = 'accessories' if model in ACCESSORY_SKUS else MODEL_CATEGORIES[model]
+    return PUBLISHED / category / model
 
 
 def inventory_path(model):

@@ -17,6 +17,7 @@
 | [NAS-CX3701-CX3702-CX4712-CX4713-v1.1-en](NAS-CX3701-CX3702-CX4712-CX4713-v1.1-en/README.md) | CX3701, CX3702, CX4712, CX4713 v1.1 | 2026-11-25 |
 | [3U-4U-NG-v1.0-en](3U-4U-NG-v1.0-en/README.md) | CX3150n, CX3150g, CX3180n, CX3180g, CX4250n, CX4280n v1.0 | 2026-12-02 |
 | [2U-3U-4U-G-v1.0-en](2U-3U-4U-G-v1.0-en/README.md) | CX2257g, CX3250g, CX3251g, CX3252g, CX4250g, CX4280g v1.0 | 2026-12-02 |
+| [KIT-NAS-RETROFIT-v1.0-en](KIT-NAS-RETROFIT-v1.0-en/README.md) | KIT-NAS-RETROFIT v1.0 installation guide | 2026-12-04 |
 
 A package is the English snapshot of released manuals that are translated together:
 their Markdown and display/accessibility strings (shared text and identical labels once),

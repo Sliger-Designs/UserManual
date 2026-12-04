@@ -1,0 +1,1 @@
+Unplug the power and data cables from the existing passthrough connectors. If you need more room, undo the four rear motherboard tray {{ hw("B") }}, two per side, and slide the tray back or take it out. Disconnect cables that would be strained by moving the tray.

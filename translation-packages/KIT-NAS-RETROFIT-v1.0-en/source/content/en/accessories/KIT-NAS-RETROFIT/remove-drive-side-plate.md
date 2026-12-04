@@ -1,0 +1,1 @@
+Remove the four {{ hw("A") }} along the top of the drive-side plate. They face the motherboard and fasten into the upper drive guide. Remove the four silver {{ hw("B") }} that fasten downward into the lower drive guide, then lift out the plate.
