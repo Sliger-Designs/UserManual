@@ -6,11 +6,12 @@ with a clone or pull. Temporary builds, HTML and previews remain in the ignored
 
 Use `releases/<language>/<form-factor>/<model>/<version>/`, matching the content
 hierarchy. Language codes use lowercase (`en`); form-factor categories use the
-existing lowercase names (`desktop`, `2u`, `3u`, `4u`). Keep model/SKU casing
+existing lowercase names (`desktop`, `2u`, `3u`, `4u`, `accessories`). Keep model/SKU casing
 unchanged. Add language folders when translations are approved.
 
 | Language | Form factor | Model | Version | Release date | Manual |
 |---|---|---|---|---|---|
+| English (`en`) | Accessories | KIT-NAS-RETROFIT | v1.0 | 2026-12-04 | [PDF](en/accessories/KIT-NAS-RETROFIT/v1.0/KIT-NAS-RETROFIT-en-v1.0.pdf) |
 | English (`en`) | Desktop | S630 | v1.0 | 2026-11-02 | [PDF](en/desktop/S630/v1.0/S630-en-v1.0.pdf) |
 | English (`en`) | Desktop | S640 | v1.0 | 2026-11-02 | [PDF](en/desktop/S640/v1.0/S640-en-v1.0.pdf) |
 | English (`en`) | 4U | CX4150a | v1.0 | 2026-11-09 | [PDF](en/4u/CX4150a/v1.0/CX4150a-en-v1.0.pdf) |
@@ -166,6 +167,8 @@ images (styling excluded).
    `_build/releases/chassis/<model>/<version>/<model>-en-<version>.pdf` here and writes the
    record. It never replaces an archived version.
 3. Add the row to the table above and to the repository README, and commit.
+
+Accessory release builds use `_build/releases/accessories/<sku>/<version>/`.
 
 ## Changing a released manual
 

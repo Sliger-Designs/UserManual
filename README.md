@@ -63,6 +63,10 @@ tools used to translate them.
 | CX4250g | 4U rackmount, 25-inch, eight 5.25" bays | Released v1.0 (2026-12-02) | [PDF](releases/en/4u/CX4250g/v1.0/CX4250g-en-v1.0.pdf) |
 | CX4280g | 4U rackmount, 28-inch, eight 5.25" bays | Released v1.0 (2026-12-02) | [PDF](releases/en/4u/CX4280g/v1.0/CX4280g-en-v1.0.pdf) |
 
+| Accessory | Status | English PDF |
+| --- | --- | --- |
+| KIT-NAS-RETROFIT | Released v1.0 (2026-12-04) | [PDF](releases/en/accessories/KIT-NAS-RETROFIT/v1.0/KIT-NAS-RETROFIT-en-v1.0.pdf) |
+
 ## Repository layout
 
 - `content/en/<category>/<model>/`: each manual's Markdown and `manual.json`, which sets
@@ -104,7 +108,9 @@ Every model builds the same way (`--model S640`, `CX2130a`, `CX2130c`, `CX2130x`
 standalone HTML, a landscape Letter PDF, a page overview and a validation report under
 `_build/`, and fails if text overflows a page, a link breaks, an image is missing, or
 approved values or wording differ. Released manuals (`release_ready` with a `release_date`) build into
-`_build/releases/chassis/<model>/<revision>/`; drafts into `_build/unpublished/chassis/<model>/`.
+`_build/releases/chassis/<model>/<revision>/`; chassis drafts into
+`_build/unpublished/chassis/<form-factor>/<model>/`. Accessory drafts belong in
+`_build/unpublished/accessories/<sku>/`.
 In English rackmount drafts, a render borrowed from another model (inventory note "Copied from
 illustrations/…") carries a review-only dot in its corner: blue when it comes from the same
 family (e.g. the CX3170a for the CX3171a), magenta from a different family or size (e.g. a

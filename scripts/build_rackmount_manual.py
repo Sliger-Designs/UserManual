@@ -26,7 +26,7 @@ def language_neutral(value):
     Mini-ITX, SBAG-HWKIT): no part is an ordinary word (letters, lowercase after the first)."""
     return not any(re.fullmatch(r'[A-Za-z][a-z]*', part) and part not in NEUTRAL_WORDS
                    for part in re.findall(r'[^\s()\-]+', value))
-from manual_paths import MODEL_CATEGORIES, ROOT, content_directory, published_directory
+from manual_paths import ACCESSORY_SKUS, MODEL_CATEGORIES, ROOT, content_directory, published_directory
 from review_marks import borrowed_sources, colour, marked_data_uri
 
 
@@ -73,6 +73,8 @@ def top_view_drawing(item):
 
 def load(model):
     manual = json.loads((content_directory(model) / 'manual.json').read_text(encoding='utf-8'))
+    if model in ACCESSORY_SKUS:
+        return manual, {}, {}, {'items': manual.get('hardware_items', [])}, {}
     product = json.loads((ROOT / f'products/{model}.json').read_text(encoding='utf-8'))
     facts = {key: value['value'] for key, value in product['facts'].items()}
     hardware = json.loads((content_directory(model) / 'hardware.json').read_text(encoding='utf-8'))
@@ -108,7 +110,7 @@ def markdown_environment(model, localizer=None, state=None):
     env = Environment(undefined=StrictUndefined, autoescape=False)
     env.filters['zfill'] = lambda value, width: str(value).zfill(width)
     env.globals.update(hw=hw, ref=ref, revision=manual['revision'], manual=manual, t=L.text)
-    return env, {'facts': facts, 'outer': facts['outer_dimensions_mm']}
+    return env, {'facts': facts, 'outer': facts.get('outer_dimensions_mm')}
 
 
 def build(model, browser_path, public_preview=False, localizer=None, html_only=False, render_only=False):
@@ -119,16 +121,19 @@ def build(model, browser_path, public_preview=False, localizer=None, html_only=F
     L = localizer or Localizer()
     english = L.is_source
     manual, product, facts, hardware, screwbag = load(model)
-    assets = json.loads((published_directory(model) / 'manifest.json').read_text(encoding='utf-8'))
+    chassis = model not in ACCESSORY_SKUS
+    assets = (json.loads((published_directory(model) / 'manifest.json').read_text(encoding='utf-8'))
+              if chassis else dict(manual['assets']))
     assets.update(json.loads((published_directory('common') / 'manifest.json').read_text(encoding='utf-8')))
     if model == 'CX3150a':
         assert facts['aio_360_six_fan_push_pull_supported'] is False
     hardware_by_letter = {entry['letter']: entry for entry in hardware['items']}
-    kit_letters = {item['letter'] for path in hardware.get('additional_kits', [])
-                   for item in json.loads((ROOT / path).read_text(encoding='utf-8'))['items']}
-    assert set(hardware_by_letter) == set('ABCDEFGHI') | kit_letters  # J (packing paper) removed 2026-11-04
-    assert {item['letter']: int(item['quantity']) for item in screwbag['items']} == {
-        'A': 45, 'B': 10, 'C': 20, 'D': 16, 'E': 10, 'F': 7}
+    if chassis:
+        kit_letters = {item['letter'] for path in hardware.get('additional_kits', [])
+                       for item in json.loads((ROOT / path).read_text(encoding='utf-8'))['items']}
+        assert set(hardware_by_letter) == set('ABCDEFGHI') | kit_letters  # J (packing paper) removed 2026-11-04
+        assert {item['letter']: int(item['quantity']) for item in screwbag['items']} == {
+            'A': 45, 'B': 10, 'C': 20, 'D': 16, 'E': 10, 'F': 7}
     page_numbers = {entry['id']: index + 1 for index, entry in enumerate(manual['pages'])}
     hardware_page = page_numbers.get('hardware')
     for entry in hardware['items']:
@@ -154,7 +159,7 @@ def build(model, browser_path, public_preview=False, localizer=None, html_only=F
     height_u = int(height_match.group(1)) if height_match else None
     applied_rules = []
     # English drafts mark renders borrowed from other models (review only; never in a release build).
-    borrowed = borrowed_sources(model) if english and not manual.get('release_ready') else {}
+    borrowed = borrowed_sources(model) if chassis and english and not manual.get('release_ready') else {}
     pages = []
     for number, item in enumerate(manual['pages'], 1):
         L.begin_page(number, item)
@@ -206,7 +211,7 @@ def build(model, browser_path, public_preview=False, localizer=None, html_only=F
             if name in item.get('image_annotations', {}):
                 page['images'][-1] = with_callouts(page['images'][-1], content_directory(model) / item['image_annotations'][name], asset,
                                                    label=lambda text: L.text(text, 'diagram accessibility label', number))
-        if item['layout'] == 'cover':
+        if chassis and item['layout'] == 'cover':
             page['images'] = [{**cover_photo(model), 'alt': model + ' ' + L.text('primary product photograph', 'cover image accessibility suffix', number)}]
         if item['layout'] == 'front-io':
             page.update(front_io_content(rendered, page['images'], item.get('port_diagram_pending', False)))
@@ -221,7 +226,7 @@ def build(model, browser_path, public_preview=False, localizer=None, html_only=F
                               'html': markdown.markdown('### ' + parts[1 + i * 2] + '\n' + parts[2 + i * 2])}
                              for i, image in enumerate(card_images)]
         if item['layout'] == 'hardware-key':
-            images_by_key = {image['key']: image for image in page['images']}
+            images_by_key = {image['key']: image for image in page['images'] if not image.get('pending')}
             letters = item.get('hardware_letters')
             page['hardware_items'] = [{**entry, 'illustration': images_by_key.get(entry['image']),
                                        'details': [images_by_key[name] for name in entry.get('detail_images', [])]}
@@ -238,7 +243,7 @@ def build(model, browser_path, public_preview=False, localizer=None, html_only=F
         css = css.replace(marker, base64.b64encode((ROOT / 'templates/fonts' / filename).read_bytes()).decode())
     logo_src = 'data:image/svg+xml;base64,' + base64.b64encode((ROOT / 'templates/brand/sliger-logo.svg').read_bytes()).decode()
     html = env.from_string((ROOT / 'templates/manual.html.j2').read_text(encoding='utf-8')).render(
-        manual=manual, pages=pages, css=css, logo_src=logo_src, outer=facts['outer_dimensions_mm'])
+        manual=manual, pages=pages, css=css, logo_src=logo_src, outer=facts.get('outer_dimensions_mm'))
     if render_only or html_only:
         return html  # Rackmount pages need no browser normalization.
 
@@ -247,16 +252,20 @@ def build(model, browser_path, public_preview=False, localizer=None, html_only=F
     released = english and bool(manual.get('release_ready'))
     fingerprint = content_fingerprint(html)
     if english:
-        check_release(model, MODEL_CATEGORIES[model], manual['revision'], fingerprint)
+        check_release(model, MODEL_CATEGORIES[model] if chassis else 'accessories', manual['revision'], fingerprint)
     if released:
         assert not any(pending_image(name) is not None for item in manual['pages'] for name in item['images']), 'A release cannot contain pending-illustration placeholders'
         assert manual.get('release_date') and re.fullmatch(r'v\d+\.\d+', manual['revision']), 'A release needs release_date and a vN.N revision'
-        out = ROOT / '_build/releases/chassis' / model / manual['revision']
-        retire_english_draft(model)
+        out = ROOT / '_build/releases' / ('chassis' if chassis else 'accessories') / model / manual['revision']
+        if chassis:
+            retire_english_draft(model)
     else:
-        out = build_directory(model) / ('' if english else L.language)
+        draft_directory = (build_directory(model) if chassis else ROOT / '_build/unpublished/accessories' / model)
+        out = draft_directory / ('' if english else L.language)
     out.mkdir(parents=True, exist_ok=True)
-    prefix = f'{model}-{L.language}-{manual["revision"] if released else "prototype"}'
+    versioned_review = not chassis and re.fullmatch(r'v\d+\.\d+', manual['revision'])
+    suffix = manual['revision'] if released or versioned_review else 'prototype'
+    prefix = f'{model}-{L.language}-{suffix}'
     html_path, pdf_path = out / f'{prefix}.html', out / f'{prefix}.pdf'
     html_path.write_text(html, encoding='utf-8')
     with sync_playwright() as playwright:
@@ -267,7 +276,9 @@ def build(model, browser_path, public_preview=False, localizer=None, html_only=F
         page.emulate_media(media='print')
         errors = page.evaluate(LAYOUT_CHECK)
         assert not errors, '\n'.join(error['message'] for error in errors)
-        validate_template(page, model + ' ' + L.text('primary product photograph', 'cover image accessibility suffix', 1))
+        cover_alt = (model + ' ' + L.text('primary product photograph', 'cover image accessibility suffix', 1)
+                     if chassis else pages[0]['images'][0]['alt'])
+        validate_template(page, cover_alt, chassis=chassis)
         page.pdf(path=str(pdf_path), print_background=True, prefer_css_page_size=True, display_header_footer=False)
         browser.close()
     number_pdf_pages(pdf_path, pages, manual.get('display_name', model))
@@ -285,64 +296,71 @@ def build(model, browser_path, public_preview=False, localizer=None, html_only=F
         assert normalize(required) in normalize(text), ('Approved value missing from PDF', required)
     for forbidden in filter(applies, checks.get('forbidden', [])):
         assert normalize(forbidden) not in normalize(text), ('Superseded or unsupported value in PDF', forbidden)
-    assert 'SBAG-HWKIT' in text
     for i, spec in enumerate(pages):
         title = manual.get('display_name', model) if i == 0 else spec['title']
         assert normalize(title) in normalize(pdf[i].get_text()), (i, title)
         assert pdf[i].rect.width == 792 and pdf[i].rect.height == 612
-    appendix_text = normalize(' '.join(pdf[index].get_text() for index, item in enumerate(pages) if item.get('reference_sections')))
-    if english:  # The English reference wording is checked against the original manual.
-        reference = pymupdf.open(ROOT / 'sources/original/cx3150a-reference.pdf')
-        for index in (18, 19, 20):
-            for block in reference[index].get_text('blocks'):
-                words = block[4].strip()
-                if words.isdigit() or words.startswith(('4.1 ', '4.2 ', '4.3 ', 'Website:', 'sliger.com')):
-                    continue
-                assert normalize(words) in appendix_text, ('Reference wording differs', index + 1, words)
-        contact_labels = [re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', line).strip() for line in (ROOT / 'content/en/shared/support.md').read_text(encoding='utf-8').splitlines()
-                          if line.startswith(('Website:', 'Support Email:', 'Phone Number:', 'Hours of Operation:'))]
-        assert len(contact_labels) == 4, 'Expected four shared contact fields'
-        for label in contact_labels:
-            assert appendix_text.count(label) == 1, ('Contact wording differs', label)
-    for rule in applied_rules:
-        rule_text = normalize(rule['text'].replace('> ', '').replace('**', ''))
-        assert rule_text in normalize(pdf[page_numbers[rule['page_id']] - 1].get_text()), rule['id']
-    key_page = ' '.join(pdf[index].get_text() for index, item in enumerate(pages) if item['layout'] == 'hardware-key')
-    for entry in hardware['items']:
-        compact = lambda value: ''.join(value.split())  # names may wrap at hyphens, e.g. "217-735"
-        assert compact(entry['name']) in compact(key_page), entry['letter']
-    standoffs = [] if manual.get('no_standoffs') else ['(C)']  # e.g. CX3701/CX3702 boards mount without standoffs
-    for identifier, expected in {
-            'lid-removal': ['(A)'], 'tray-removal': ['(E)'], 'rack-ears': ['(F)', '(H)', '(I)'],
-            'motherboard-preparation': standoffs, 'motherboard-installation': ['(A)'] + standoffs,
-            'psu-installation': ['(A)'], 'gpu-installation': ['(A)', '(G)'],
-            'ssd-installation': ['(B)', '5 mm long'], 'tray-installation': ['(E)']}.items():
-        if identifier not in page_numbers:
-            assert identifier in manual.get('omitted_pages', []), ('Required page missing', identifier)
-            continue
-        content = normalize(pdf[page_numbers[identifier] - 1].get_text())
-        for required in expected:
-            if english or required.startswith('('):
-                assert required in content, (identifier, required)
-    if model == 'CX4170a':
-        gallery = next(item for item in manual['pages'] if item['id'] == 'drive-cage-layouts-1')
-        gallery_text = normalize(pdf[page_numbers['drive-cage-layouts-1'] - 1].get_text())
-        assert '8 × 7 mm' in gallery_text and '9 × 7 mm' in gallery_text
-        assert len(gallery['images']) == 5
-        assert not gallery.get('image_reviews')
-        if english:
-            assert 'Three HDDs + one SSD' in gallery_text
-            assert 'Corrected eight-drive illustration pending' not in gallery_text
-    assert all(letter in hardware_by_letter for item in manual['pages'] for group in item.get('hardware_callouts', []) for letter in group)
-    assert len(next(item for item in manual['pages'] if item['id'] == 'regulations')['images']) == 4
+    if chassis:
+        assert 'SBAG-HWKIT' in text
+        appendix_text = normalize(' '.join(pdf[index].get_text() for index, item in enumerate(pages) if item.get('reference_sections')))
+        if english:  # The English reference wording is checked against the original manual.
+            reference = pymupdf.open(ROOT / 'sources/original/cx3150a-reference.pdf')
+            for index in (18, 19, 20):
+                for block in reference[index].get_text('blocks'):
+                    words = block[4].strip()
+                    if words.isdigit() or words.startswith(('4.1 ', '4.2 ', '4.3 ', 'Website:', 'sliger.com')):
+                        continue
+                    assert normalize(words) in appendix_text, ('Reference wording differs', index + 1, words)
+            contact_labels = [re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', line).strip() for line in (ROOT / 'content/en/shared/support.md').read_text(encoding='utf-8').splitlines()
+                              if line.startswith(('Website:', 'Support Email:', 'Phone Number:', 'Hours of Operation:'))]
+            assert len(contact_labels) == 4, 'Expected four shared contact fields'
+            for label in contact_labels:
+                assert appendix_text.count(label) == 1, ('Contact wording differs', label)
+        for rule in applied_rules:
+            rule_text = normalize(rule['text'].replace('> ', '').replace('**', ''))
+            assert rule_text in normalize(pdf[page_numbers[rule['page_id']] - 1].get_text()), rule['id']
+        key_page = ' '.join(pdf[index].get_text() for index, item in enumerate(pages) if item['layout'] == 'hardware-key')
+        for entry in hardware['items']:
+            compact = lambda value: ''.join(value.split())  # names may wrap at hyphens, e.g. "217-735"
+            assert compact(entry['name']) in compact(key_page), entry['letter']
+        standoffs = [] if manual.get('no_standoffs') else ['(C)']  # e.g. CX3701/CX3702 boards mount without standoffs
+        for identifier, expected in {
+                'lid-removal': ['(A)'], 'tray-removal': ['(E)'], 'rack-ears': ['(F)', '(H)', '(I)'],
+                'motherboard-preparation': standoffs, 'motherboard-installation': ['(A)'] + standoffs,
+                'psu-installation': ['(A)'], 'gpu-installation': ['(A)', '(G)'],
+                'ssd-installation': ['(B)', '5 mm long'], 'tray-installation': ['(E)']}.items():
+            if identifier not in page_numbers:
+                assert identifier in manual.get('omitted_pages', []), ('Required page missing', identifier)
+                continue
+            content = normalize(pdf[page_numbers[identifier] - 1].get_text())
+            for required in expected:
+                if english or required.startswith('('):
+                    assert required in content, (identifier, required)
+        if model == 'CX4170a':
+            gallery = next(item for item in manual['pages'] if item['id'] == 'drive-cage-layouts-1')
+            gallery_text = normalize(pdf[page_numbers['drive-cage-layouts-1'] - 1].get_text())
+            assert '8 × 7 mm' in gallery_text and '9 × 7 mm' in gallery_text
+            assert len(gallery['images']) == 5
+            assert not gallery.get('image_reviews')
+            if english:
+                assert 'Three HDDs + one SSD' in gallery_text
+                assert 'Corrected eight-drive illustration pending' not in gallery_text
+        assert all(letter in hardware_by_letter for item in manual['pages'] for group in item.get('hardware_callouts', []) for letter in group)
+        assert len(next(item for item in manual['pages'] if item['id'] == 'regulations')['images']) == 4
     report = {'model': manual['model'], 'revision': manual['revision'], 'pages': len(pdf), 'language': L.language,
               'selected_images': len({name for item in manual['pages'] for name in item['images'] if pending_image(name) is None}),
               'pending_images': sorted({pending_image(name) for item in manual['pages'] for name in item['images'] if pending_image(name) is not None}),
-              'checks': ['image hashes and loading', 'hardware A–I key and procedure references', 'internal links and generated page references', 'all four source regulatory images included', 'no page overflow or footer collisions', 'expected PDF page count and titles', 'landscape Letter page size', 'approved values present (text_checks.required)', 'superseded or unsupported values absent (text_checks.forbidden)',
-                         'reference sections 4.1–4.3 body wording and repeated contact details match verbatim (whitespace normalized)' if english else 'translated text from ' + L.describe()],
+              'checks': ['image hashes and loading', 'internal links and generated page references',
+                         'no page overflow or footer collisions', 'expected PDF page count and titles',
+                         'landscape Letter page size', 'approved values present (text_checks.required)',
+                         'superseded or unsupported values absent (text_checks.forbidden)',
+                         *(['hardware A–I key and procedure references', 'all four source regulatory images included'] if chassis else []),
+                         *(['reference sections 4.1–4.3 body wording and repeated contact details match verbatim (whitespace normalized)']
+                           if chassis and english else []),
+                         *(['translated text from ' + L.describe()] if not english else [])],
               'applied_compatibility_rules': [{'id': rule['id'], 'page_id': rule['page_id']} for rule in applied_rules],
-              'screwbag': screwbag['part_number'],
-              'hardware_key': 'A–I; B corrected to red M3 × 0.5, 5 mm long',
+              'screwbag': screwbag.get('part_number'),
+              'hardware_key': 'A–I; B corrected to red M3 × 0.5, 5 mm long' if chassis else None,
               'missing_assets': manual.get('missing_assets', []),
               'review_marks': {name: source for name, source in sorted(borrowed.items())
                                if any(name in item['images'] for item in manual['pages'])},

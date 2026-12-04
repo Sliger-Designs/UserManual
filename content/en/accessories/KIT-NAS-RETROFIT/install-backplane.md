@@ -1,0 +1,1 @@
+If the PCB and bracket came as separate parts, fasten them together with the eight PCB mounting {{ hw("A") }}. Set the assembly in the drive cage. Fasten it at the original drive-side plate mounting points using the kit’s four {{ hw("A") }} at the upper drive guide and four {{ hw("B") }} at the lower drive guide.

@@ -26,7 +26,7 @@ import urllib.request
 import manual_build
 from manual_localization import RecordingLocalizer
 from manual_assets import released_versions
-from manual_paths import MODEL_CATEGORIES, ROOT, content_directory, published_directory
+from manual_paths import ACCESSORY_SKUS, MODEL_CATEGORIES, ROOT, content_directory, published_directory
 
 # Changes here can affect every manual (and every translation package's editor).
 GLOBAL_PREFIXES = ('scripts/', 'templates/', 'glossary/', 'products/shared/', 'illustrations/published/common/',
@@ -324,6 +324,16 @@ def site(output, browser=None, reuse=None):
         manuals.append({'model': model, 'display_name': manual.get('display_name', model), 'revision': manual['revision'], 'released': bool(manual.get('release_ready')),
                         'description': ' · '.join(filter(None, [manual.get('cover_description', ''), *([manual['cover_description_detail']] if isinstance(manual.get('cover_description_detail'), str) else manual.get('cover_description_detail', []))])), 'form_factor': FORM_FACTORS.get(MODEL_CATEGORIES[model], ''),
                         'pdfs': pdfs, 'package': candidates[-1] if candidates else None, 'languages': model_languages})
+
+    for model in sorted(ACCESSORY_SKUS & released.keys()):
+        manual = manual_build.manual(model)
+        manuals.append({
+            'model': model, 'revision': manual['revision'], 'released': True,
+            'description': manual['cover_description'], 'form_factor': 'Accessories',
+            'pdfs': [{'label': f'{language} · {revision}', 'note': 'Released', 'href': href}
+                     for language, revision, href in sorted(released[model])],
+            'package': None, 'languages': {},
+        })
 
     data = {'manuals': manuals, 'packages': site_packages, 'language_codes': LANGUAGE_CODES,
             'built': datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M UTC'),

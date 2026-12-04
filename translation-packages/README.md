@@ -114,7 +114,7 @@ Older editor ZIPs and package folders are still accepted by the same commands. T
 **Open file…** reads a translation file from any package: pairs are keyed by English text, so
 a file from one package fills in every text another package shares with it.
 
-Output goes to `_build/unpublished/chassis/<model>/<language>/` with the usual layout,
+Output goes to `_build/unpublished/chassis/<form-factor>/<model>/<language>/` with the usual layout,
 overflow and link checks. Translated builds are never marked released. Review every page
 for meaning and layout, approve the language, then archive its PDFs under
 `releases/<language>/<category>/<model>/<revision>/` as a separate release step.

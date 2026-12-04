@@ -1,0 +1,1 @@
+Shut down the server, unplug the power cord, and disconnect the external cables. Remove the server from the rack and remove the two {{ hw("A") }} along the upper rear edge. Slide the top cover back, then lift it off. The illustrations show the CX3702.

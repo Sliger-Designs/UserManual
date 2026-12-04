@@ -22,11 +22,12 @@ import sys
 
 import manual_build
 from manual_assets import release_record_path
-from manual_paths import MODEL_CATEGORIES, ROOT
+from manual_paths import ACCESSORY_SKUS, MODEL_CATEGORIES, ROOT
 
 
 def archive(model, record_only=False, note=None, language='en', release_date=None):
     manual = manual_build.manual(model)
+    category = MODEL_CATEGORIES.get(model, 'accessories')
     revision = manual['revision']
     if not manual.get('release_ready') or not manual.get('release_date'):
         raise SystemExit(f'{model}: set "release_ready": true and "release_date" before archiving')
@@ -34,7 +35,7 @@ def archive(model, record_only=False, note=None, language='en', release_date=Non
         built = manual_build.build(model, None)
         release_date = manual['release_date']
     else:
-        if not release_record_path(model, MODEL_CATEGORIES[model], revision).is_file():
+        if not release_record_path(model, category, revision).is_file():
             raise SystemExit(f'{model}: English {revision} is not released; a translation releases a released revision')
         from translation_memory import MemoryLocalizer
         dry = MemoryLocalizer(language)
@@ -44,7 +45,7 @@ def archive(model, record_only=False, note=None, language='en', release_date=Non
         built = manual_build.build(model, None, localizer=MemoryLocalizer(language))
         release_date = release_date or date.today().isoformat()
     report = json.loads(built['report'].read_text(encoding='utf-8'))
-    record_path = release_record_path(model, MODEL_CATEGORIES[model], revision, language)
+    record_path = release_record_path(model, category, revision, language)
     target = record_path.with_suffix('.pdf')
     if record_path.exists():
         raise SystemExit(f'{model} {revision} already has a release record: {record_path.relative_to(ROOT)}')
@@ -67,7 +68,7 @@ def archive(model, record_only=False, note=None, language='en', release_date=Non
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split('\n\n')[0])
-    parser.add_argument('--models', nargs='+', required=True, choices=sorted(MODEL_CATEGORIES))
+    parser.add_argument('--models', nargs='+', required=True, choices=sorted(MODEL_CATEGORIES.keys() | ACCESSORY_SKUS))
     parser.add_argument('--record-only', action='store_true', help='Only write the record for an already archived PDF')
     parser.add_argument('--note', help='Note stored in the record')
     parser.add_argument('--language', default='en', help='Archive an approved translation (e.g. de) instead of English')
