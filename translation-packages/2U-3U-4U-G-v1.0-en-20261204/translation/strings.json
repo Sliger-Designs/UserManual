@@ -1,0 +1,5399 @@
+{
+  "s_89a34e118c3ab436": {
+    "source": "6-32 × 0.25-inch hex screws",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware A: name",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware A: name",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware A: name",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware A: name",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware A: name",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware A: name",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_f1db07ed98d96709": {
+    "source": "Motherboard, PSU, HDDs, and PCIe accessories.",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware A: description",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware A: description",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware A: description",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware A: description",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware A: description",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware A: description",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_30ee81ea7337c3cb": {
+    "source": "M3 × 0.5 screws, 5 mm long",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware B: name",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware B: name",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware B: name",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware B: name",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware B: name",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware B: name",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_107d80e480200c06": {
+    "source": "2.5-inch SSDs and some 3.5-inch accessories.",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware B: description",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware D: description",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware B: description",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware D: description",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware B: description",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware D: description",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware B: description",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware D: description",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware B: description",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware D: description",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware B: description",
+        "model": "CX4280g",
+        "page": 6
+      },
+      {
+        "use": "hardware D: description",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_0b478a085dd2b078": {
+    "source": "6-32 hex standoffs",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware C: name",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware C: name",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware C: name",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware C: name",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware C: name",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware C: name",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_abae46bf22f30a65": {
+    "source": "0.125-inch and 0.25-inch lengths. Install in the motherboard tray.",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware C: description",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware C: description",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware C: description",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware C: description",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware C: description",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware C: description",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_b797502d0754d598": {
+    "source": "Teal in drawings; black, unpatched hardware",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware C: color_label",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware C: color_label",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware C: color_label",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware C: color_label",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware C: color_label",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware C: color_label",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_9b67db9d758a0fb4": {
+    "source": "M3 screws (5 mm thread)",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware D: name",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware D: name",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware D: name",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware D: name",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware D: name",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware D: name",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_a4d54c0d1d2bfd74": {
+    "source": "6-32 × 0.25-inch flat-head screws",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware E: name",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware E: name",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware E: name",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware E: name",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware E: name",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware E: name",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_314e1d363dec87e2": {
+    "source": "Motherboard tray, subfront, internal brackets, and front I/O bracket.",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware E: description",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware E: description",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware E: description",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware E: description",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware E: description",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware E: description",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_86f9fb96bfe3748e": {
+    "source": "M4 × 7 mm screws",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware F: name",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware F: name",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware F: name",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware F: name",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware F: name",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware F: name",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_fb1b0ca15358060c": {
+    "source": "Rack ears and pull handles.",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware F: description",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware F: description",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware F: description",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware F: description",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware F: description",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware F: description",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_ffa0a85f71f3ae48": {
+    "source": "Slot covers",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware G: name",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware G: name",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware G: name",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware G: name",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware G: name",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware G: name",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_bcd7c361bb51ef92": {
+    "source": "Cover unused PCIe slots (half-height, vented).",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware G: description",
+        "model": "CX2257g",
+        "page": 7
+      }
+    ]
+  },
+  "s_a4c12d67ddf2e0a8": {
+    "source": "Rack ears",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware H: name",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware H: name",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware H: name",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware H: name",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware H: name",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware H: name",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_a5f3d845252d308a": {
+    "source": "Secure the chassis to the rack.",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware H: description",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware H: description",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware H: description",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware H: description",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware H: description",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware H: description",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_c89b0850fb314b8f": {
+    "source": "1 pair",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware H: quantity",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware I: quantity",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware H: quantity",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware I: quantity",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware H: quantity",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware I: quantity",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware H: quantity",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware I: quantity",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware H: quantity",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware I: quantity",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware H: quantity",
+        "model": "CX4280g",
+        "page": 6
+      },
+      {
+        "use": "hardware I: quantity",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_614dc4bb22cda885": {
+    "source": "Pull handles",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware I: name",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware I: name",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware I: name",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware I: name",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware I: name",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware I: name",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_a1efcd357e071acf": {
+    "source": "Optional handles make pulling the chassis from the rack easier.",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware I: description",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware I: description",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware I: description",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware I: description",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware I: description",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware I: description",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_79cb31a2676d4ea8": {
+    "source": "25\" DEEP 2U CHASSIS",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cover_description",
+        "model": "CX2257g",
+        "page": 1
+      }
+    ]
+  },
+  "s_71e8419d7ad06263": {
+    "source": "4 × 5.25\" BAYS",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cover_description_detail",
+        "model": "CX2257g",
+        "page": 1
+      }
+    ]
+  },
+  "s_86a2a9ba70bc0260": {
+    "source": "User guide",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "status",
+        "model": "CX2257g",
+        "page": 1
+      },
+      {
+        "use": "browser document title",
+        "model": "CX2257g"
+      },
+      {
+        "use": "status",
+        "model": "CX3250g",
+        "page": 1
+      },
+      {
+        "use": "browser document title",
+        "model": "CX3250g"
+      },
+      {
+        "use": "status",
+        "model": "CX3251g",
+        "page": 1
+      },
+      {
+        "use": "browser document title",
+        "model": "CX3251g"
+      },
+      {
+        "use": "status",
+        "model": "CX3252g",
+        "page": 1
+      },
+      {
+        "use": "browser document title",
+        "model": "CX3252g"
+      },
+      {
+        "use": "status",
+        "model": "CX4250g",
+        "page": 1
+      },
+      {
+        "use": "browser document title",
+        "model": "CX4250g"
+      },
+      {
+        "use": "status",
+        "model": "CX4280g",
+        "page": 1
+      },
+      {
+        "use": "browser document title",
+        "model": "CX4280g"
+      }
+    ]
+  },
+  "s_ee56c51f554915fb": {
+    "source": "ENGLISH",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "language_label",
+        "model": "CX2257g",
+        "page": 1
+      },
+      {
+        "use": "language_label",
+        "model": "CX3250g",
+        "page": 1
+      },
+      {
+        "use": "language_label",
+        "model": "CX3251g",
+        "page": 1
+      },
+      {
+        "use": "language_label",
+        "model": "CX3252g",
+        "page": 1
+      },
+      {
+        "use": "language_label",
+        "model": "CX4250g",
+        "page": 1
+      },
+      {
+        "use": "language_label",
+        "model": "CX4280g",
+        "page": 1
+      }
+    ]
+  },
+  "s_e904f136de1d752b": {
+    "source": "primary product photograph",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cover image accessibility suffix",
+        "model": "CX2257g",
+        "page": 1
+      },
+      {
+        "use": "cover image accessibility suffix",
+        "model": "CX3250g",
+        "page": 1
+      },
+      {
+        "use": "cover image accessibility suffix",
+        "model": "CX3251g",
+        "page": 1
+      },
+      {
+        "use": "cover image accessibility suffix",
+        "model": "CX3252g",
+        "page": 1
+      },
+      {
+        "use": "cover image accessibility suffix",
+        "model": "CX4250g",
+        "page": 1
+      },
+      {
+        "use": "cover image accessibility suffix",
+        "model": "CX4280g",
+        "page": 1
+      }
+    ]
+  },
+  "s_f16ac1eadb15d486": {
+    "source": "In this guide",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 2
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 2
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 2
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 2
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 2
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 2
+      }
+    ]
+  },
+  "s_e44a4595fc68902e": {
+    "source": "START HERE",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 2
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 2
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 2
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 2
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 2
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 2
+      }
+    ]
+  },
+  "s_6ec7c29724cdac1c": {
+    "source": "Exploded assembly & part key",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 3
+      }
+    ]
+  },
+  "s_03691eb5070d6dea": {
+    "source": "01 / PRODUCT INFORMATION",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 3
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 4
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 5
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 6
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 8
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 3
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 4
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 5
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 6
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 8
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 3
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 4
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 5
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 6
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 8
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 9
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 3
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 4
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 5
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 6
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 8
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 3
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 4
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 5
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 7
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 3
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 4
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 5
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 6
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 7
+      }
+    ]
+  },
+  "s_eed575c189308b34": {
+    "source": "Remove the lid",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cross-reference link text",
+        "model": "CX2257g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 9
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3250g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 9
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3251g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 10
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3252g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 9
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX4250g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 8
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX4280g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 8
+      }
+    ]
+  },
+  "s_3660315a9af3df25": {
+    "source": "page",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "CX2257g",
+        "page": 3
+      },
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "CX2257g",
+        "page": 22
+      },
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "CX3250g",
+        "page": 3
+      },
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "CX3250g",
+        "page": 23
+      },
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "CX3251g",
+        "page": 3
+      },
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "CX3251g",
+        "page": 23
+      },
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "CX3252g",
+        "page": 3
+      },
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "CX3252g",
+        "page": 20
+      },
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "CX3252g",
+        "page": 23
+      },
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "CX4250g",
+        "page": 3
+      },
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "CX4250g",
+        "page": 19
+      },
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "CX4250g",
+        "page": 24
+      },
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "CX4280g",
+        "page": 3
+      },
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "CX4280g",
+        "page": 19
+      },
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "CX4280g",
+        "page": 24
+      }
+    ]
+  },
+  "s_fc045c84d68e584a": {
+    "source": "Remove the faceplate & filter",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cross-reference link text",
+        "model": "CX2257g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 10
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3250g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 10
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3251g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 11
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3252g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 10
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX4250g",
+        "page": 3
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX4280g",
+        "page": 3
+      }
+    ]
+  },
+  "s_c4484902bf9f0441": {
+    "source": "Front ports & connections",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cross-reference link text",
+        "model": "CX2257g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 8
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3250g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 8
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3251g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 9
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3252g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 8
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX4250g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 7
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX4280g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 7
+      }
+    ]
+  },
+  "s_33e6dae3b9288adf": {
+    "source": "Install rack ears & handles",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cross-reference link text",
+        "model": "CX2257g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 11
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3250g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 12
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3251g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 13
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3252g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 12
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX4250g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 11
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX4280g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 11
+      }
+    ]
+  },
+  "s_9ad9ba564eff3ae5": {
+    "source": "Fit 5.25-inch devices or filler blanks",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cross-reference link text",
+        "model": "CX2257g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 22
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3250g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 23
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3251g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 23
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3252g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 23
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX4250g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 24
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX4280g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 24
+      }
+    ]
+  },
+  "s_fd78e63fb5c9e1a7": {
+    "source": "Remove the fan bracket",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cross-reference link text",
+        "model": "CX2257g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 12
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 13
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 14
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 13
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 12
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 12
+      }
+    ]
+  },
+  "s_a3212631ead938f9": {
+    "source": "Remove the drive bracket",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cross-reference link text",
+        "model": "CX2257g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 16
+      }
+    ]
+  },
+  "s_eea3f22e5366b453": {
+    "source": "Lid",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3250g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3251g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3252g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4250g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4280g",
+        "page": 3
+      }
+    ]
+  },
+  "s_fc1f77352e9af38f": {
+    "source": "Faceplate and dust filter",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3250g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3251g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3252g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4250g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4280g",
+        "page": 3
+      }
+    ]
+  },
+  "s_7cbdcf025f91877c": {
+    "source": "Front I/O assembly",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3250g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3251g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3252g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4250g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4280g",
+        "page": 3
+      }
+    ]
+  },
+  "s_53d417103df0eb74": {
+    "source": "Rack ear & pull handle",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3250g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3251g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3252g",
+        "page": 3
+      }
+    ]
+  },
+  "s_0f8befa183dd6f67": {
+    "source": "5.25-inch bay fillers",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3250g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3251g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3252g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4250g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4280g",
+        "page": 3
+      }
+    ]
+  },
+  "s_16a7728c15ca5f8c": {
+    "source": "Chassis wrap",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3250g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3251g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3252g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4250g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4280g",
+        "page": 3
+      }
+    ]
+  },
+  "s_4fb34afd9c222834": {
+    "source": "Clearance drawing — top view",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 4
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 4
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 4
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 4
+      }
+    ]
+  },
+  "s_3164137cae00b5a1": {
+    "source": "INSIDE DEPTH OF CASE; NOT INCLUDING FANS",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 4
+      }
+    ]
+  },
+  "s_eaf4ac9b9d53b4f6": {
+    "source": "MAXIMUM GPU LENGTH WITH 25mm FANS",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 4
+      }
+    ]
+  },
+  "s_5dfbcd9f46baec4e": {
+    "source": "MAXIMUM GPU LENGTH WITH 38mm FANS",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 4
+      }
+    ]
+  },
+  "s_5806be704b64a9e4": {
+    "source": "MAXIMUM GPU LENGTH WITH DYNATRON L34 AIO",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 4
+      }
+    ]
+  },
+  "s_610f4c79cbfdbc56": {
+    "source": "TOTAL CASE WIDTH",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 4
+      }
+    ]
+  },
+  "s_6513a7b84ac05a61": {
+    "source": "MAXIMUM MOTHERBOARD WIDTH",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 4
+      }
+    ]
+  },
+  "s_3ac4faa2bed1ec2c": {
+    "source": "SPACE BETWEEN STANDARD 13in EATX MOTHERBOARD AND INSIDE WALL OF CASE",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 4
+      }
+    ]
+  },
+  "s_f649110b9ea296fb": {
+    "source": "MAXIMUM PSU LENGTH",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 4
+      }
+    ]
+  },
+  "s_730a99fbe01b8861": {
+    "source": "DISTANCE FROM REAR OF CASE TO BACK OF RACK EARS",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 4
+      }
+    ]
+  },
+  "s_a25dbfbb826c4412": {
+    "source": "DISTANCE FROM REAR OF DRIVE CAGE TO FAN BRACKET",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 4
+      }
+    ]
+  },
+  "s_13c5e4e32987f50d": {
+    "source": "MAXIMUM BAY DEVICE LENGTH",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 4
+      }
+    ]
+  },
+  "s_5430357d0662bc7a": {
+    "source": "PULL HANDLE PROJECTION",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 4
+      }
+    ]
+  },
+  "s_d844c5cc93685e93": {
+    "source": "TOTAL WIDTH WITH RACK EARS INSTALLED",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 4
+      }
+    ]
+  },
+  "s_2269850583debe12": {
+    "source": "Front-view component clearances",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 5
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 5
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 5
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 5
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 4
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 4
+      }
+    ]
+  },
+  "s_baf35b8ebd2f9f6b": {
+    "source": "MAXIMUM PCIe CARD HEIGHT",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 5
+      }
+    ]
+  },
+  "s_ffb239880fa866e0": {
+    "source": "MAXIMUM CPU COOLER HEIGHT",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 5
+      }
+    ]
+  },
+  "s_93f78c6771549a03": {
+    "source": "Dimensions & compatibility",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 6
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 6
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 6
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 6
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 5
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 5
+      }
+    ]
+  },
+  "s_3c7efbcc01be9a87": {
+    "source": "Hardware kit",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_588eeecbbeedd0aa": {
+    "source": "Power switch and status light",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 8
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3250g",
+        "page": 8
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3251g",
+        "page": 9
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3252g",
+        "page": 8
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4250g",
+        "page": 7
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4280g",
+        "page": 7
+      }
+    ]
+  },
+  "s_0d2709ef1cda8fa2": {
+    "source": "USB Type-A ports",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX2257g",
+        "page": 8
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3250g",
+        "page": 8
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3251g",
+        "page": 9
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3252g",
+        "page": 8
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4250g",
+        "page": 7
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4280g",
+        "page": 7
+      }
+    ]
+  },
+  "s_29093f53e9952726": {
+    "source": "02 / CHASSIS ACCESS",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 9
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 10
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 11
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 9
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 10
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 11
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 12
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 10
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 11
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 12
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 13
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 9
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 10
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 11
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 12
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 8
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 9
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 10
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 11
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 8
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 9
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 10
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 11
+      }
+    ]
+  },
+  "s_9fa7647b2f38c999": {
+    "source": "yellow-patched 6-32 screws",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX2257g",
+        "page": 9
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX2257g",
+        "page": 16
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX2257g",
+        "page": 18
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX2257g",
+        "page": 19
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX2257g",
+        "page": 20
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX2257g",
+        "page": 21
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX2257g",
+        "page": 22
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX2257g",
+        "page": 24
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX2257g",
+        "page": 25
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX2257g",
+        "page": 26
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3250g",
+        "page": 9
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3250g",
+        "page": 18
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3250g",
+        "page": 19
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3250g",
+        "page": 20
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3250g",
+        "page": 22
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3250g",
+        "page": 23
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3250g",
+        "page": 26
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3251g",
+        "page": 10
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3251g",
+        "page": 19
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3251g",
+        "page": 20
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3251g",
+        "page": 22
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3251g",
+        "page": 23
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3251g",
+        "page": 26
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3251g",
+        "page": 27
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3251g",
+        "page": 28
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3251g",
+        "page": 29
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3252g",
+        "page": 9
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3252g",
+        "page": 18
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3252g",
+        "page": 20
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3252g",
+        "page": 21
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3252g",
+        "page": 22
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3252g",
+        "page": 23
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX3252g",
+        "page": 26
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX4250g",
+        "page": 8
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX4250g",
+        "page": 18
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX4250g",
+        "page": 19
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX4250g",
+        "page": 20
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX4250g",
+        "page": 23
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX4250g",
+        "page": 24
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX4250g",
+        "page": 27
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX4280g",
+        "page": 8
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX4280g",
+        "page": 18
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX4280g",
+        "page": 19
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX4280g",
+        "page": 20
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX4280g",
+        "page": 23
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX4280g",
+        "page": 24
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX4280g",
+        "page": 27
+      }
+    ]
+  },
+  "s_661bb458a9292d16": {
+    "source": "rack ears",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware H: reference in instructions",
+        "model": "CX2257g",
+        "page": 11
+      },
+      {
+        "use": "hardware H: reference in instructions",
+        "model": "CX3250g",
+        "page": 12
+      },
+      {
+        "use": "hardware H: reference in instructions",
+        "model": "CX3251g",
+        "page": 13
+      },
+      {
+        "use": "hardware H: reference in instructions",
+        "model": "CX3252g",
+        "page": 12
+      },
+      {
+        "use": "hardware H: reference in instructions",
+        "model": "CX4250g",
+        "page": 11
+      },
+      {
+        "use": "hardware H: reference in instructions",
+        "model": "CX4280g",
+        "page": 11
+      }
+    ]
+  },
+  "s_c9090d7fb4d87048": {
+    "source": "pull handles",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware I: reference in instructions",
+        "model": "CX2257g",
+        "page": 11
+      },
+      {
+        "use": "hardware I: reference in instructions",
+        "model": "CX3250g",
+        "page": 12
+      },
+      {
+        "use": "hardware I: reference in instructions",
+        "model": "CX3251g",
+        "page": 13
+      },
+      {
+        "use": "hardware I: reference in instructions",
+        "model": "CX3252g",
+        "page": 12
+      },
+      {
+        "use": "hardware I: reference in instructions",
+        "model": "CX4250g",
+        "page": 11
+      },
+      {
+        "use": "hardware I: reference in instructions",
+        "model": "CX4280g",
+        "page": 11
+      }
+    ]
+  },
+  "s_68ea3393e6cc68de": {
+    "source": "pink-marked M4 × 7 mm screws",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware F: reference in instructions",
+        "model": "CX2257g",
+        "page": 11
+      },
+      {
+        "use": "hardware F: reference in instructions",
+        "model": "CX3250g",
+        "page": 12
+      },
+      {
+        "use": "hardware F: reference in instructions",
+        "model": "CX3251g",
+        "page": 13
+      },
+      {
+        "use": "hardware F: reference in instructions",
+        "model": "CX3252g",
+        "page": 12
+      },
+      {
+        "use": "hardware F: reference in instructions",
+        "model": "CX4250g",
+        "page": 11
+      },
+      {
+        "use": "hardware F: reference in instructions",
+        "model": "CX4280g",
+        "page": 11
+      }
+    ]
+  },
+  "s_d70de792f0ca61cf": {
+    "source": "03 / COMPONENT INSTALLATION",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 12
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 13
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 14
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 15
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 16
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 17
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 18
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 19
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 20
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 21
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 22
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 23
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 24
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 25
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 26
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 13
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 14
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 15
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 16
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 17
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 18
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 19
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 20
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 21
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 14
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 15
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 16
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 17
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 18
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 19
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 20
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 21
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 22
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 23
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 24
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 25
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 26
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 27
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 28
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 13
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 14
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 15
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 16
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 17
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 18
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 19
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 20
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 21
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 12
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 13
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 14
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 15
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 16
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 17
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 18
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 19
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 20
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 21
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 22
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 23
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 24
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 25
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 12
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 13
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 14
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 15
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 16
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 17
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 18
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 19
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 20
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 21
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 22
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 23
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 24
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 25
+      }
+    ]
+  },
+  "s_cb05e96bec819f4b": {
+    "source": "Install fans",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 13
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 14
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 15
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 14
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 13
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 13
+      }
+    ]
+  },
+  "s_c082e78e211fe02f": {
+    "source": "Install an AIO cooler",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 14
+      }
+    ]
+  },
+  "s_b0667bfece2a45c5": {
+    "source": "Reinstall the fan bracket",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 15
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 16
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 17
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 16
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 16
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 16
+      }
+    ]
+  },
+  "s_bfb87917a043599e": {
+    "source": "green-patched 6-32 screws",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX2257g",
+        "page": 16
+      },
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX2257g",
+        "page": 23
+      },
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX2257g",
+        "page": 25
+      },
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX3250g",
+        "page": 11
+      },
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX3250g",
+        "page": 24
+      },
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX3250g",
+        "page": 25
+      },
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX3251g",
+        "page": 12
+      },
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX3251g",
+        "page": 24
+      },
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX3251g",
+        "page": 25
+      },
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX3252g",
+        "page": 11
+      },
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX3252g",
+        "page": 24
+      },
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX3252g",
+        "page": 25
+      },
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX4250g",
+        "page": 10
+      },
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX4250g",
+        "page": 25
+      },
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX4250g",
+        "page": 26
+      },
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX4280g",
+        "page": 10
+      },
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX4280g",
+        "page": 25
+      },
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX4280g",
+        "page": 26
+      }
+    ]
+  },
+  "s_3759cbfdc18a2ad5": {
+    "source": "Prepare the motherboard area",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 17
+      }
+    ]
+  },
+  "s_d476155e7e374d99": {
+    "source": "black hex standoffs",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware C: reference in instructions",
+        "model": "CX2257g",
+        "page": 17
+      },
+      {
+        "use": "hardware C: reference in instructions",
+        "model": "CX2257g",
+        "page": 18
+      },
+      {
+        "use": "hardware C: reference in instructions",
+        "model": "CX3250g",
+        "page": 17
+      },
+      {
+        "use": "hardware C: reference in instructions",
+        "model": "CX3250g",
+        "page": 18
+      },
+      {
+        "use": "hardware C: reference in instructions",
+        "model": "CX3251g",
+        "page": 18
+      },
+      {
+        "use": "hardware C: reference in instructions",
+        "model": "CX3251g",
+        "page": 19
+      },
+      {
+        "use": "hardware C: reference in instructions",
+        "model": "CX3252g",
+        "page": 17
+      },
+      {
+        "use": "hardware C: reference in instructions",
+        "model": "CX3252g",
+        "page": 18
+      },
+      {
+        "use": "hardware C: reference in instructions",
+        "model": "CX4250g",
+        "page": 17
+      },
+      {
+        "use": "hardware C: reference in instructions",
+        "model": "CX4250g",
+        "page": 18
+      },
+      {
+        "use": "hardware C: reference in instructions",
+        "model": "CX4280g",
+        "page": 17
+      },
+      {
+        "use": "hardware C: reference in instructions",
+        "model": "CX4280g",
+        "page": 18
+      }
+    ]
+  },
+  "s_f998e83ce73b70e9": {
+    "source": "Install the motherboard",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 18
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 18
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 19
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 18
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 18
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 18
+      }
+    ]
+  },
+  "s_315554c170db4502": {
+    "source": "Install the power supply",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 19
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 19
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 20
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 20
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 19
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 19
+      }
+    ]
+  },
+  "s_173b507a77a2c6ef": {
+    "source": "Install a GPU or PCIe card",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 20
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 20
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 21
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 20
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 20
+      }
+    ]
+  },
+  "s_bc256b79ce34fecc": {
+    "source": "slot covers",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware G: reference in instructions",
+        "model": "CX2257g",
+        "page": 20
+      },
+      {
+        "use": "hardware G: reference in instructions",
+        "model": "CX3250g",
+        "page": 20
+      },
+      {
+        "use": "hardware G: reference in instructions",
+        "model": "CX3251g",
+        "page": 28
+      },
+      {
+        "use": "hardware G: reference in instructions",
+        "model": "CX3252g",
+        "page": 21
+      },
+      {
+        "use": "hardware G: reference in instructions",
+        "model": "CX4250g",
+        "page": 20
+      },
+      {
+        "use": "hardware G: reference in instructions",
+        "model": "CX4280g",
+        "page": 20
+      }
+    ]
+  },
+  "s_d637535e5b2283b8": {
+    "source": "Remove a 5.25-inch bay bank",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 21
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 22
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 22
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 22
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 23
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 23
+      }
+    ]
+  },
+  "s_a83dcae2948e3a53": {
+    "source": "blue-patched M3 screws",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware D: reference in instructions",
+        "model": "CX2257g",
+        "page": 22
+      },
+      {
+        "use": "hardware D: reference in instructions",
+        "model": "CX2257g",
+        "page": 24
+      },
+      {
+        "use": "hardware D: reference in instructions",
+        "model": "CX3250g",
+        "page": 23
+      },
+      {
+        "use": "hardware D: reference in instructions",
+        "model": "CX3251g",
+        "page": 23
+      },
+      {
+        "use": "hardware D: reference in instructions",
+        "model": "CX3252g",
+        "page": 23
+      },
+      {
+        "use": "hardware D: reference in instructions",
+        "model": "CX4250g",
+        "page": 24
+      },
+      {
+        "use": "hardware D: reference in instructions",
+        "model": "CX4280g",
+        "page": 24
+      }
+    ]
+  },
+  "s_0060ad3109aabd68": {
+    "source": "Mount drives on a filler blank",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cross-reference link text",
+        "model": "CX2257g",
+        "page": 22
+      },
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 23
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3250g",
+        "page": 23
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 24
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3251g",
+        "page": 23
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 24
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3252g",
+        "page": 23
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 24
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX4250g",
+        "page": 24
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 25
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX4280g",
+        "page": 24
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 25
+      }
+    ]
+  },
+  "s_c66ff09f61cf88b2": {
+    "source": "red-patched M3 × 0.5 screws, 5 mm long",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware B: reference in instructions",
+        "model": "CX2257g",
+        "page": 23
+      },
+      {
+        "use": "hardware B: reference in instructions",
+        "model": "CX3250g",
+        "page": 21
+      },
+      {
+        "use": "hardware B: reference in instructions",
+        "model": "CX3250g",
+        "page": 24
+      },
+      {
+        "use": "hardware B: reference in instructions",
+        "model": "CX3251g",
+        "page": 21
+      },
+      {
+        "use": "hardware B: reference in instructions",
+        "model": "CX3251g",
+        "page": 24
+      },
+      {
+        "use": "hardware B: reference in instructions",
+        "model": "CX3252g",
+        "page": 19
+      },
+      {
+        "use": "hardware B: reference in instructions",
+        "model": "CX3252g",
+        "page": 24
+      },
+      {
+        "use": "hardware B: reference in instructions",
+        "model": "CX4250g",
+        "page": 21
+      },
+      {
+        "use": "hardware B: reference in instructions",
+        "model": "CX4250g",
+        "page": 25
+      },
+      {
+        "use": "hardware B: reference in instructions",
+        "model": "CX4280g",
+        "page": 21
+      },
+      {
+        "use": "hardware B: reference in instructions",
+        "model": "CX4280g",
+        "page": 25
+      }
+    ]
+  },
+  "s_dd14ecaccf7d4a0c": {
+    "source": "Mount drives in the drive bracket",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 24
+      }
+    ]
+  },
+  "s_d20c7561dac5366e": {
+    "source": "Reinstall the drive bracket",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 25
+      }
+    ]
+  },
+  "s_d4466914ec50d2c5": {
+    "source": "Route cables & close the chassis",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 26
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 26
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 29
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 26
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 27
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 27
+      }
+    ]
+  },
+  "s_7404495b2f8f6933": {
+    "source": "Warranty & support",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 27
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 27
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 30
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 27
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 28
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 28
+      }
+    ]
+  },
+  "s_5d03a2c1d42b1c83": {
+    "source": "04 / SUPPORT & COMPLIANCE",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 27
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 28
+      },
+      {
+        "use": "section",
+        "model": "CX2257g",
+        "page": 29
+      }
+    ]
+  },
+  "s_d985e3d3a2c4923a": {
+    "source": "Regulations",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 28
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 28
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 31
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 28
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 29
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 29
+      }
+    ]
+  },
+  "s_86ec1bdcc59bb75e": {
+    "source": "Manual revision history",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2257g",
+        "page": 29
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 29
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 32
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 29
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 30
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 30
+      }
+    ]
+  },
+  "s_e331da0741fb6d05": {
+    "source": "Table of contents",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "contents accessibility label",
+        "model": "CX2257g",
+        "page": 2
+      },
+      {
+        "use": "contents accessibility label",
+        "model": "CX3250g",
+        "page": 2
+      },
+      {
+        "use": "contents accessibility label",
+        "model": "CX3251g",
+        "page": 2
+      },
+      {
+        "use": "contents accessibility label",
+        "model": "CX3252g",
+        "page": 2
+      },
+      {
+        "use": "contents accessibility label",
+        "model": "CX4250g",
+        "page": 2
+      },
+      {
+        "use": "contents accessibility label",
+        "model": "CX4280g",
+        "page": 2
+      }
+    ]
+  },
+  "s_4fc36010f284b7ec": {
+    "source": "Yellow-marked",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_9c0211c51d04574f": {
+    "source": "detail",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware image accessibility suffix",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware image accessibility suffix",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware image accessibility suffix",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware image accessibility suffix",
+        "model": "CX3251g",
+        "page": 8
+      },
+      {
+        "use": "hardware image accessibility suffix",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware image accessibility suffix",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware image accessibility suffix",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_29486d69890122f7": {
+    "source": "Red-marked",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_f625e504b578039e": {
+    "source": "Blue-marked",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_6018cdad03073975": {
+    "source": "Green-marked",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_8e342f5682eca65c": {
+    "source": "Pink-marked",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX2257g",
+        "page": 7
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware key patch-color label",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_38178a20b470cfd1": {
+    "source": "No.",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "front I/O table heading",
+        "model": "CX2257g",
+        "page": 8
+      },
+      {
+        "use": "front I/O table heading",
+        "model": "CX3250g",
+        "page": 8
+      },
+      {
+        "use": "front I/O table heading",
+        "model": "CX3251g",
+        "page": 9
+      },
+      {
+        "use": "front I/O table heading",
+        "model": "CX3252g",
+        "page": 8
+      },
+      {
+        "use": "front I/O table heading",
+        "model": "CX4250g",
+        "page": 7
+      },
+      {
+        "use": "front I/O table heading",
+        "model": "CX4280g",
+        "page": 7
+      }
+    ]
+  },
+  "s_e9198f30c63cc481": {
+    "source": "Port / connection",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "front I/O table heading",
+        "model": "CX2257g",
+        "page": 8
+      },
+      {
+        "use": "front I/O table heading",
+        "model": "CX3250g",
+        "page": 8
+      },
+      {
+        "use": "front I/O table heading",
+        "model": "CX3251g",
+        "page": 9
+      },
+      {
+        "use": "front I/O table heading",
+        "model": "CX3252g",
+        "page": 8
+      },
+      {
+        "use": "front I/O table heading",
+        "model": "CX4250g",
+        "page": 7
+      },
+      {
+        "use": "front I/O table heading",
+        "model": "CX4280g",
+        "page": 7
+      }
+    ]
+  },
+  "s_19dd83f117525b93": {
+    "source": "Yellow",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX2257g",
+        "page": 9
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX2257g",
+        "page": 16
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX2257g",
+        "page": 18
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX2257g",
+        "page": 19
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX2257g",
+        "page": 20
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX2257g",
+        "page": 21
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX2257g",
+        "page": 24
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX2257g",
+        "page": 25
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3250g",
+        "page": 9
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3250g",
+        "page": 18
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3250g",
+        "page": 19
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3250g",
+        "page": 20
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3250g",
+        "page": 22
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3251g",
+        "page": 10
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3251g",
+        "page": 19
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3251g",
+        "page": 20
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3251g",
+        "page": 22
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3251g",
+        "page": 26
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3251g",
+        "page": 27
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3251g",
+        "page": 28
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3252g",
+        "page": 9
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3252g",
+        "page": 18
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3252g",
+        "page": 20
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3252g",
+        "page": 21
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3252g",
+        "page": 22
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4250g",
+        "page": 8
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4250g",
+        "page": 18
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4250g",
+        "page": 19
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4250g",
+        "page": 20
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4250g",
+        "page": 23
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4280g",
+        "page": 8
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4280g",
+        "page": 18
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4280g",
+        "page": 19
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4280g",
+        "page": 20
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4280g",
+        "page": 23
+      }
+    ]
+  },
+  "s_bd38ed7732402b1a": {
+    "source": "Pink",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX2257g",
+        "page": 11
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3250g",
+        "page": 12
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3251g",
+        "page": 13
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3252g",
+        "page": 12
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4250g",
+        "page": 11
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4280g",
+        "page": 11
+      }
+    ]
+  },
+  "s_d486dfbd5fb57834": {
+    "source": "Green",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX2257g",
+        "page": 16
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX2257g",
+        "page": 23
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX2257g",
+        "page": 25
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3250g",
+        "page": 11
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3250g",
+        "page": 24
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3250g",
+        "page": 25
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3251g",
+        "page": 12
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3251g",
+        "page": 24
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3251g",
+        "page": 25
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3252g",
+        "page": 11
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3252g",
+        "page": 24
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3252g",
+        "page": 25
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4250g",
+        "page": 10
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4250g",
+        "page": 25
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4250g",
+        "page": 26
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4280g",
+        "page": 10
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4280g",
+        "page": 25
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4280g",
+        "page": 26
+      }
+    ]
+  },
+  "s_fa15a5c1d6101055": {
+    "source": "Teal",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX2257g",
+        "page": 17
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX2257g",
+        "page": 18
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3250g",
+        "page": 17
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3250g",
+        "page": 18
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3251g",
+        "page": 18
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3251g",
+        "page": 19
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3252g",
+        "page": 17
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3252g",
+        "page": 18
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4250g",
+        "page": 17
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4250g",
+        "page": 18
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4280g",
+        "page": 17
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4280g",
+        "page": 18
+      }
+    ]
+  },
+  "s_ec7d56a01607001e": {
+    "source": "Blue",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX2257g",
+        "page": 22
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX2257g",
+        "page": 24
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3250g",
+        "page": 23
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3251g",
+        "page": 23
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3252g",
+        "page": 23
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4250g",
+        "page": 24
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4280g",
+        "page": 24
+      }
+    ]
+  },
+  "s_ba19e9c3d5f49882": {
+    "source": "Red",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX2257g",
+        "page": 23
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3250g",
+        "page": 21
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3250g",
+        "page": 24
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3251g",
+        "page": 21
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3251g",
+        "page": 24
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3252g",
+        "page": 19
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX3252g",
+        "page": 24
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4250g",
+        "page": 21
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4250g",
+        "page": 25
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4280g",
+        "page": 21
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX4280g",
+        "page": 25
+      }
+    ]
+  },
+  "s_fb2604077aeab684": {
+    "source": "Cover unused PCIe slots.",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware G: description",
+        "model": "CX3250g",
+        "page": 7
+      },
+      {
+        "use": "hardware G: description",
+        "model": "CX3251g",
+        "page": 7
+      },
+      {
+        "use": "hardware G: description",
+        "model": "CX3252g",
+        "page": 7
+      },
+      {
+        "use": "hardware G: description",
+        "model": "CX4250g",
+        "page": 6
+      },
+      {
+        "use": "hardware G: description",
+        "model": "CX4280g",
+        "page": 6
+      }
+    ]
+  },
+  "s_a34c25b94a5ca2d3": {
+    "source": "25\" DEEP 3U CHASSIS",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cover_description",
+        "model": "CX3250g",
+        "page": 1
+      },
+      {
+        "use": "cover_description",
+        "model": "CX3251g",
+        "page": 1
+      },
+      {
+        "use": "cover_description",
+        "model": "CX3252g",
+        "page": 1
+      }
+    ]
+  },
+  "s_36ff0b5a09735b0d": {
+    "source": "6 × 5.25\" BAYS",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cover_description_detail",
+        "model": "CX3250g",
+        "page": 1
+      },
+      {
+        "use": "cover_description_detail",
+        "model": "CX3251g",
+        "page": 1
+      },
+      {
+        "use": "cover_description_detail",
+        "model": "CX3252g",
+        "page": 1
+      }
+    ]
+  },
+  "s_1fdc1acea36a0515": {
+    "source": "Remove the motherboard tray",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cross-reference link text",
+        "model": "CX3250g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 11
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3251g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 12
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3252g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 11
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX4250g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 10
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX4280g",
+        "page": 3
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 10
+      }
+    ]
+  },
+  "s_0d9b1a09859c1186": {
+    "source": "Motherboard tray",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3250g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3251g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3252g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4250g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4280g",
+        "page": 3
+      }
+    ]
+  },
+  "s_7198a981b9df8338": {
+    "source": "USB Type-C",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3250g",
+        "page": 8
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3251g",
+        "page": 9
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3252g",
+        "page": 8
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4250g",
+        "page": 7
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4280g",
+        "page": 7
+      }
+    ]
+  },
+  "s_2e3a3109c07846dd": {
+    "source": "Install an AIO radiator",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 15
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 16
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 15
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 14
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 14
+      }
+    ]
+  },
+  "s_a98c1dd1c8fd7aed": {
+    "source": "Prepare the motherboard tray",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 17
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 18
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 17
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 17
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 17
+      }
+    ]
+  },
+  "s_70fdd38c27739586": {
+    "source": "Install 2.5-inch SSDs",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 21
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 21
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 19
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX3252g",
+        "page": 20
+      }
+    ]
+  },
+  "s_3f4d379dee161aad": {
+    "source": "04 / REASSEMBLY",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 22
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 23
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 24
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 25
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 26
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 29
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 22
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 23
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 24
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 25
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 26
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 26
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 27
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 26
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 27
+      }
+    ]
+  },
+  "s_19836984915760ad": {
+    "source": "Reinstall the motherboard tray",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX3250g",
+        "page": 25
+      },
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 25
+      },
+      {
+        "use": "title",
+        "model": "CX3252g",
+        "page": 25
+      },
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 26
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 26
+      }
+    ]
+  },
+  "s_a5edaf2dcd9fdb6e": {
+    "source": "Cable-routing area between the fans and motherboard tray",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX3250g",
+        "page": 26
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4250g",
+        "page": 27
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4280g",
+        "page": 27
+      }
+    ]
+  },
+  "s_01a7e346e7a01e63": {
+    "source": "05 / REFERENCE",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 27
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 28
+      },
+      {
+        "use": "section",
+        "model": "CX3250g",
+        "page": 29
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 30
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 31
+      },
+      {
+        "use": "section",
+        "model": "CX3251g",
+        "page": 32
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 27
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 28
+      },
+      {
+        "use": "section",
+        "model": "CX3252g",
+        "page": 29
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 28
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 29
+      },
+      {
+        "use": "section",
+        "model": "CX4250g",
+        "page": 30
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 28
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 29
+      },
+      {
+        "use": "section",
+        "model": "CX4280g",
+        "page": 30
+      }
+    ]
+  },
+  "s_a67112da15be27a3": {
+    "source": "GPU support braces",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware J: name",
+        "model": "CX3251g",
+        "page": 7
+      }
+    ]
+  },
+  "s_d7b4e4ced5ac1d06": {
+    "source": "3D printed. Short brace for GPUs with a backplate, tall brace for GPUs without one.",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware J: description",
+        "model": "CX3251g",
+        "page": 7
+      }
+    ]
+  },
+  "s_281b1a90b5fe1938": {
+    "source": "6-32 × 1-inch screws (217-349)",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware K: name",
+        "model": "CX3251g",
+        "page": 7
+      }
+    ]
+  },
+  "s_16c3b07aecd7d6da": {
+    "source": "Secure the GPU support brace to the motherboard tray.",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware K: description",
+        "model": "CX3251g",
+        "page": 7
+      }
+    ]
+  },
+  "s_51e0f33633e1c6af": {
+    "source": "Teal in drawings",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware K: color_label",
+        "model": "CX3251g",
+        "page": 7
+      }
+    ]
+  },
+  "s_b5ddfaf5e30bbafa": {
+    "source": "GPU support kit",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 8
+      }
+    ]
+  },
+  "s_b728a3ac640c62dd": {
+    "source": "Remove the rear slot cover",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 26
+      }
+    ]
+  },
+  "s_497bf7e5919b4881": {
+    "source": "Fit the GPU support brace",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 27
+      }
+    ]
+  },
+  "s_1fa05f33be67007b": {
+    "source": "GPU support brace",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware J: reference in instructions",
+        "model": "CX3251g",
+        "page": 27
+      }
+    ]
+  },
+  "s_22eb4d758fbaadb7": {
+    "source": "brace screws",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "hardware K: reference in instructions",
+        "model": "CX3251g",
+        "page": 27
+      }
+    ]
+  },
+  "s_3103c092c7672ec5": {
+    "source": "Install the riser GPU",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX3251g",
+        "page": 28
+      }
+    ]
+  },
+  "s_5c3ddba1f8efbea1": {
+    "source": "25\" DEEP 4U CHASSIS",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cover_description",
+        "model": "CX4250g",
+        "page": 1
+      }
+    ]
+  },
+  "s_57f83fe440f245d3": {
+    "source": "8 × 5.25\" BAYS",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cover_description_detail",
+        "model": "CX4250g",
+        "page": 1
+      },
+      {
+        "use": "cover_description_detail",
+        "model": "CX4280g",
+        "page": 1
+      }
+    ]
+  },
+  "s_21574bacda44887c": {
+    "source": "Rack ears and pull handles",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4250g",
+        "page": 3
+      },
+      {
+        "use": "diagram accessibility label",
+        "model": "CX4280g",
+        "page": 3
+      }
+    ]
+  },
+  "s_164257756627a9af": {
+    "source": "Remove the faceplate",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 9
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 9
+      }
+    ]
+  },
+  "s_9711d9548093532c": {
+    "source": "Install push-pull cooling",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 15
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 15
+      }
+    ]
+  },
+  "s_54cdc22efa3766b8": {
+    "source": "the front-view drawing",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cross-reference link text",
+        "model": "CX4250g",
+        "page": 19
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX4280g",
+        "page": 19
+      }
+    ]
+  },
+  "s_f42d03667fb96491": {
+    "source": "Install a 2.5-inch SSD",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 21
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 21
+      }
+    ]
+  },
+  "s_8f61fe9a4a7578e9": {
+    "source": "Install the rear fan bracket",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX4250g",
+        "page": 22
+      },
+      {
+        "use": "title",
+        "model": "CX4280g",
+        "page": 22
+      }
+    ]
+  },
+  "s_05898c3548d4b2cf": {
+    "source": "28\" DEEP 4U CHASSIS",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cover_description",
+        "model": "CX4280g",
+        "page": 1
+      }
+    ]
+  }
+}
