@@ -21,6 +21,8 @@ CX4280n uses the CX4713 cover photo and clearance drawings for review. CX4280g u
 
 ## Rebuild and rerender
 
+See [Exploded assembly renders](exploded-view-renders.md) for the camera, part separation, and callout conventions.
+
 Run `python scripts/build_manual.py --model <model>` from the repository root with the manual build environment active. The local HTML, page overview, and validation report sit beside each PDF. Guide text, page definitions, and callout coordinates are in `content/en/4u/<model>/`. The shared backplane procedure is in `content/en/shared/rackmount/backplane-connections.md`. The builder uses publication copies in `illustrations/published/4u/<model>/`.
 
 On the CAD workstation, the local Solid Edge scripts, step JSONs, saved cameras, and render outputs are in `scripts/solidedge/`. Full-resolution images used by the guides are staged in `illustrations/4u/<model>/`. These local CAD files are outside the Git handoff.

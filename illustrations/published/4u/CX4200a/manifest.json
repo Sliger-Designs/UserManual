@@ -957,33 +957,16 @@
     }
   },
   "_CX4200a_CHASSIS_EXPLODE.jpg": {
-    "path": "illustrations/published/4u/CX4200a/cx4200a-5d1f626c0a75.jpg",
-    "source_path": "illustrations/4u/CX4200a/_CX4200a_CHASSIS_EXPLODE.jpg",
-    "source_sha256": "9e449ecf7c9f1c953d8cd52762d38ece43b4c7cf4be08c1ed572ac5e2d9f0b54",
-    "sha256": "8ff0b997c1d5296d0d87fc72e002c051a01c458801997245220c9063745e0014",
+    "path": "illustrations/published/4u/CX4200a/cx4200a-80332a92e29e.jpg",
+    "source_path": "illustrations/4u/CX4200a/CX4200a-exploded-v1.3.jpg",
+    "source_sha256": "80332a92e29e5a157268c4f4dd63564ece5472a493309449327634bde5fcefea",
+    "sha256": "80332a92e29e5a157268c4f4dd63564ece5472a493309449327634bde5fcefea",
     "dimensions_px": [
-      1800,
-      847
+      9000,
+      5137
     ],
-    "transformation": "EXIF orientation; flat gray background replaced with white before resizing; fit within 1800x1400 without upscaling; no crop; RGB JPEG quality 90, subsampling 0. Full-resolution cleaned copy saved separately; original unchanged.",
-    "status": "prototype_selection_needs_review",
-    "background_cleanup": {
-      "reference_rgb": [
-        250,
-        252,
-        251
-      ],
-      "tolerance_per_channel": 4,
-      "background_pixels_replaced": 2036151,
-      "total_pixels": 2947356,
-      "method": "Replace only pixels within the specified distance of the flat background with RGB white; preserve all other source pixels exactly.",
-      "full_resolution_path": "_build/cleaned-renders/CX4200a/_CX4200a_CHASSIS_EXPLODE-white.png",
-      "full_resolution_dimensions_px": [
-        2502,
-        1178
-      ],
-      "full_resolution_sha256": "11c3051c3407dd9b6662ff5fd48619f138fdaab99639ac954708f4b5fbd5a3a2"
-    }
+    "transformation": "Solid Edge export preserved without resizing; no crop",
+    "status": "approved"
   },
   "_CX4200a_rendering.jpg": {
     "path": "illustrations/published/4u/CX4200a/cx4200a-522e283f1f39.jpg",
