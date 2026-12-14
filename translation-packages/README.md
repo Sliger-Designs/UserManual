@@ -21,11 +21,11 @@
 | [2U-3U-4U-G-v1.0-en-20261204](2U-3U-4U-G-v1.0-en-20261204/README.md) | CX2257g, CX3250g, CX3251g, CX3252g, CX4250g, CX4280g v1.0 | 2026-12-04 |
 | [KIT-NAS-RETROFIT-v1.0-en](KIT-NAS-RETROFIT-v1.0-en/README.md) | KIT-NAS-RETROFIT v1.0 installation guide | 2026-12-04 |
 
-A package is the English snapshot of released manuals that are translated together:
+A package is the English snapshot of released manuals that are translated together. It includes
 their Markdown and display/accessibility strings (shared text and identical labels once),
-page maps, and hashes of the approved English PDFs in `releases/`. It is internal: nothing
-here is sent to translators. Translators work only in the web editor built from a package,
-and return one small translation file.
+page maps, and hashes of the approved English PDFs in `releases/`. Translators use the web
+editor built from the package and return one translation file. The per-package README is
+part of the export snapshot. Current editor instructions come from `docs/translation-handoff.md`.
 
 [`superseded.json`](superseded.json) maps replaced packages to their successors. Superseded
 packages stay as records (and still validate), but only current packages get an editor on
@@ -117,7 +117,8 @@ Older editor ZIPs and package folders are still accepted by the same commands. T
 **Open file…** reads a translation file from any package: pairs are keyed by English text, so
 a file from one package fills in every text another package shares with it.
 
-Output goes to `_build/unpublished/chassis/<form-factor>/<model>/<language>/` with the usual layout,
-overflow and link checks. Translated builds are never marked released. Review every page
+Output goes to `_build/unpublished/chassis/<form-factor>/<model>/<language>/` or
+`_build/unpublished/accessories/<sku>/<language>/` with the usual layout, overflow and
+link checks. Review every page
 for meaning and layout, approve the language, then archive its PDFs under
 `releases/<language>/<category>/<model>/<revision>/` as a separate release step.

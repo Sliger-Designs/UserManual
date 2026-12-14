@@ -1,6 +1,9 @@
 # Terminology
 
-Create an approved English glossary while migrating the first manual. Include component names, fastener names, abbreviations, and guidance for translators. Translations will need source revision and review status; no translations are present yet.
+This glossary records approved English terminology. [Protected terms](protected-terms.json)
+lists the technical terms, part numbers, and patterns that translators keep unchanged.
+The translation tools also protect model IDs and hardware letters. Translated text lives
+in the [per-language memories](../translations/README.md).
 
 ## Approved terminology
 
