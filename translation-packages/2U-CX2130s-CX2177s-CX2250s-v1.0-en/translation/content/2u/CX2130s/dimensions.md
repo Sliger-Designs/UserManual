@@ -1,0 +1,1 @@
+The front panel is at the bottom of the drawing. The green outline shows the Mini-ITX board. The blue outline shows the power supply. Allow room for the cables where the power supply faces the drive bracket.
