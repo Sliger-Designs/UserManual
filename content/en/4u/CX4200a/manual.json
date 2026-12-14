@@ -4,7 +4,7 @@
   "language_label": "ENGLISH",
   "revision": "v1.3",
   "status": "User guide",
-  "release_ready": false,
+  "release_ready": true,
   "text_checks": {
     "required": [
       "508",
@@ -481,5 +481,6 @@
     "height": 6.96
   },
   "cover_description": "20\" DEEP 4U CHASSIS",
-  "cover_format": "landscape"
+  "cover_format": "landscape",
+  "release_date": "2026-12-14"
 }

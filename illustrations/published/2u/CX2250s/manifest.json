@@ -1,0 +1,254 @@
+{
+  "CX2250s-exploded-print.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-f9688d7e15b2.jpg",
+    "source_path": "illustrations/source/2u/CX2250s/CX2250s-exploded-print.jpg",
+    "source_sha256": "f9688d7e15b2b29b42c24741fed28866534beb27f35b611ea689e29deecf5a21",
+    "sha256": "f9688d7e15b2b29b42c24741fed28866534beb27f35b611ea689e29deecf5a21",
+    "dimensions_px": [
+      2102,
+      1200
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  },
+  "CX2250s-INT-top-4000.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-ee7a6637aef3.jpg",
+    "source_path": "illustrations/source/2u/CX2250s/CX2250s-INT-top-4000.jpg",
+    "source_sha256": "ee7a6637aef36052545c7e30897340657480bc15a79ec90ec23691474dff57d7",
+    "sha256": "ee7a6637aef36052545c7e30897340657480bc15a79ec90ec23691474dff57d7",
+    "dimensions_px": [
+      4000,
+      2283
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  },
+  "CX2250s-1a.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-35d1cfd729d3.jpg",
+    "source_path": "illustrations/source/2u/CX2250s/CX2250s-1a.jpg",
+    "source_sha256": "35d1cfd729d3f3f1cbcec368dcf1356764bc15e4ef09c50b138dc1a9a749a06a",
+    "sha256": "35d1cfd729d3f3f1cbcec368dcf1356764bc15e4ef09c50b138dc1a9a749a06a",
+    "dimensions_px": [
+      2400,
+      1500
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  },
+  "CX2250s-1b.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-d39aae285a31.jpg",
+    "source_path": "illustrations/source/2u/CX2250s/CX2250s-1b.jpg",
+    "source_sha256": "d39aae285a31b068bf09a4efa8cd040c51ebd0f76ba08fc8d699f66494edf43d",
+    "sha256": "d39aae285a31b068bf09a4efa8cd040c51ebd0f76ba08fc8d699f66494edf43d",
+    "dimensions_px": [
+      2400,
+      1500
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  },
+  "CX2250s-1c.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-16ca5e34047c.jpg",
+    "source_path": "illustrations/source/2u/CX2250s/CX2250s-1c.jpg",
+    "source_sha256": "16ca5e34047c97fb58695f50b5049ba61f77a42ee235229e43e0c39c21df5719",
+    "sha256": "16ca5e34047c97fb58695f50b5049ba61f77a42ee235229e43e0c39c21df5719",
+    "dimensions_px": [
+      2400,
+      1500
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  },
+  "CX2250s-bracket-lift.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-8a6a35b1ddf1.jpg",
+    "source_path": "illustrations/source/2u/CX2250s/CX2250s-bracket-lift.jpg",
+    "source_sha256": "8a6a35b1ddf1048ac2abb1f18e833b6ee3ec99452bfd2efe77fbd05c37964d10",
+    "sha256": "8a6a35b1ddf1048ac2abb1f18e833b6ee3ec99452bfd2efe77fbd05c37964d10",
+    "dimensions_px": [
+      2400,
+      1500
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  },
+  "CX2250s-side-support.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-72b99ee89a7a.jpg",
+    "source_path": "illustrations/source/2u/CX2250s/CX2250s-side-support.jpg",
+    "source_sha256": "72b99ee89a7ae15abe14d7e8c10eff12d22034395d6f59881d60c7163cad5084",
+    "sha256": "72b99ee89a7ae15abe14d7e8c10eff12d22034395d6f59881d60c7163cad5084",
+    "dimensions_px": [
+      2400,
+      1500
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  },
+  "CX2250s-2.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-877b34426972.jpg",
+    "source_path": "illustrations/source/2u/CX2250s/CX2250s-2.jpg",
+    "source_sha256": "877b34426972cb092d5a2f7e9bb8b9b25435a15ff1b4661576f739c1a85d1d54",
+    "sha256": "877b34426972cb092d5a2f7e9bb8b9b25435a15ff1b4661576f739c1a85d1d54",
+    "dimensions_px": [
+      2400,
+      1500
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  },
+  "CX2250s-3.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-f6b0803d0ac9.jpg",
+    "source_path": "illustrations/source/2u/CX2250s/CX2250s-3.jpg",
+    "source_sha256": "f6b0803d0ac94b7353026bede11e47e3f54253449186bfb73a12ba9aa6a5e990",
+    "sha256": "f6b0803d0ac94b7353026bede11e47e3f54253449186bfb73a12ba9aa6a5e990",
+    "dimensions_px": [
+      2400,
+      1500
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  },
+  "CX2250s-4.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-1929ff1c2d13.jpg",
+    "source_path": "illustrations/source/2u/CX2250s/CX2250s-4.jpg",
+    "source_sha256": "1929ff1c2d138ca39850e14d3a5324607338054a77eb383778ed58ee5499fb73",
+    "sha256": "1929ff1c2d138ca39850e14d3a5324607338054a77eb383778ed58ee5499fb73",
+    "dimensions_px": [
+      2400,
+      1500
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  },
+  "CX2250s-5a.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-70b2d631dfa2.jpg",
+    "source_path": "illustrations/source/2u/CX2250s/CX2250s-5a.jpg",
+    "source_sha256": "70b2d631dfa23b0e8d296333e76ed554bde9975f8d2c866ac708fe2e4fdfbcc9",
+    "sha256": "70b2d631dfa23b0e8d296333e76ed554bde9975f8d2c866ac708fe2e4fdfbcc9",
+    "dimensions_px": [
+      2400,
+      1500
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  },
+  "CX2250s-5b.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-08de63b96b37.jpg",
+    "source_path": "illustrations/source/2u/CX2250s/CX2250s-5b.jpg",
+    "source_sha256": "08de63b96b37e45fc0f43584ce10c555dcbd8a98106eaedd8b544e205b210063",
+    "sha256": "08de63b96b37e45fc0f43584ce10c555dcbd8a98106eaedd8b544e205b210063",
+    "dimensions_px": [
+      2400,
+      1500
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  },
+  "CX2250s-6.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-4d063057c38e.jpg",
+    "source_path": "illustrations/source/2u/CX2250s/CX2250s-6.jpg",
+    "source_sha256": "4d063057c38e1e94f29cf35430b39871070fa8e477817e3b08ee7c89c78b0564",
+    "sha256": "4d063057c38e1e94f29cf35430b39871070fa8e477817e3b08ee7c89c78b0564",
+    "dimensions_px": [
+      2400,
+      1500
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  },
+  "CX2250s-7.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-f39e8e0e672b.jpg",
+    "source_path": "illustrations/source/2u/CX2250s/CX2250s-7.jpg",
+    "source_sha256": "f39e8e0e672bc6639020af99677ad6b653cc1f80c44e5075bd9b51464f16689f",
+    "sha256": "f39e8e0e672bc6639020af99677ad6b653cc1f80c44e5075bd9b51464f16689f",
+    "dimensions_px": [
+      2400,
+      1500
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  },
+  "CX2250s-8.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-e613925febf5.jpg",
+    "source_path": "illustrations/source/2u/CX2250s/CX2250s-8.jpg",
+    "source_sha256": "e613925febf585ab61e5fc9fff62954ed7a2f58b4a28809d1e54320cb1df39c9",
+    "sha256": "e613925febf585ab61e5fc9fff62954ed7a2f58b4a28809d1e54320cb1df39c9",
+    "dimensions_px": [
+      2400,
+      1500
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  },
+  "157.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-53736c3b0dfb.jpg",
+    "source_path": "https://sliger-part-images.s3.amazonaws.com/157.webp",
+    "source_sha256": "53736c3b0dfbf4b9deca6aca9dff6f27cffee71946b5ae935cdc0c25fdc6147c",
+    "sha256": "53736c3b0dfbf4b9deca6aca9dff6f27cffee71946b5ae935cdc0c25fdc6147c",
+    "dimensions_px": [
+      2057,
+      1200
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  },
+  "158.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-1809cb8e5300.jpg",
+    "source_path": "https://sliger-part-images.s3.amazonaws.com/158.webp",
+    "source_sha256": "1809cb8e5300eb9b0d0515479116d32182f8c989c1fb3105efd645a04588a564",
+    "sha256": "1809cb8e5300eb9b0d0515479116d32182f8c989c1fb3105efd645a04588a564",
+    "dimensions_px": [
+      9000,
+      5250
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  },
+  "159.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-a6bc12b8b0d7.jpg",
+    "source_path": "https://sliger-part-images.s3.amazonaws.com/159.webp",
+    "source_sha256": "a6bc12b8b0d7a7c24c6e05a20608facea896c6185c9cfa562029a1ff01071271",
+    "sha256": "a6bc12b8b0d7a7c24c6e05a20608facea896c6185c9cfa562029a1ff01071271",
+    "dimensions_px": [
+      2057,
+      1200
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  },
+  "160.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-42d02a252163.jpg",
+    "source_path": "https://sliger-part-images.s3.amazonaws.com/160.webp",
+    "source_sha256": "42d02a252163e380f8a8b8e264deff6b1c861a6c715c1da88f701cc6aef33c0a",
+    "sha256": "42d02a252163e380f8a8b8e264deff6b1c861a6c715c1da88f701cc6aef33c0a",
+    "dimensions_px": [
+      2057,
+      1200
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  },
+  "CX2250s-9a.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-051f8a61f2e8.jpg",
+    "source_path": "illustrations/source/2u/CX2250s/CX2250s-9a.jpg",
+    "source_sha256": "051f8a61f2e870e1dc42375636038624242c3f955796bda94be92d0940156eb7",
+    "sha256": "051f8a61f2e870e1dc42375636038624242c3f955796bda94be92d0940156eb7",
+    "dimensions_px": [
+      2400,
+      1500
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  },
+  "CX2250s-9b.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-751c39fb1931.jpg",
+    "source_path": "illustrations/source/2u/CX2250s/CX2250s-9b.jpg",
+    "source_sha256": "751c39fb1931daf6c0469b1bdfb5c8eea011d0b755afdcd289d70e6fe4d23f63",
+    "sha256": "751c39fb1931daf6c0469b1bdfb5c8eea011d0b755afdcd289d70e6fe4d23f63",
+    "dimensions_px": [
+      2400,
+      1500
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
+  }
+}

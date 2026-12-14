@@ -1,0 +1,158 @@
+{
+  "asset_key": "CX2250s-INT-top-4000.jpg",
+  "source_sha256": "ee7a6637aef36052545c7e30897340657480bc15a79ec90ec23691474dff57d7",
+  "coordinate_space": "uncropped_image",
+  "aspect_ratio": 1.7520805957074026,
+  "view_box": [
+    0.10981927710843374,
+    0.0032292787944025836,
+    0.7742168674698795,
+    0.984930032292788
+  ],
+  "note_font_size_height_fraction": 0.017,
+  "notes": [
+    {
+      "label": "CASE WIDTH",
+      "at": [
+        0.6874096385542168,
+        0.02583423035522067
+      ],
+      "leader": [
+        0.6253493975903613,
+        0.05597416576964478
+      ],
+      "anchor": "start",
+      "wrap_chars": 18
+    },
+    {
+      "label": "SIDE WALL TO PSU",
+      "at": [
+        0.3402409638554217,
+        0.05166846071044134
+      ],
+      "leader": [
+        0.4256506024096386,
+        0.09149623250807319
+      ],
+      "anchor": "end",
+      "wrap_chars": 18
+    },
+    {
+      "label": "SIDE WALL TO MICROATX BOARD",
+      "at": [
+        0.32918072289156625,
+        0.0968783638320775
+      ],
+      "leader": [
+        0.38632530120481934,
+        0.271259418729817
+      ],
+      "anchor": "end",
+      "wrap_chars": 19
+    },
+    {
+      "label": "PCIe LENGTH WITH THREE BRACKETS",
+      "at": [
+        0.2419277108433735,
+        0.1991388589881593
+      ],
+      "leader": [
+        0.33809036144578314,
+        0.2378902045209903
+      ],
+      "anchor": "end",
+      "wrap_chars": 18
+    },
+    {
+      "label": "PCIe LENGTH WITH TWO BRACKETS",
+      "at": [
+        0.2419277108433735,
+        0.348762109795479
+      ],
+      "leader": [
+        0.31719879518072286,
+        0.3982777179763186
+      ],
+      "anchor": "end",
+      "wrap_chars": 18
+    },
+    {
+      "label": "PCIe LENGTH WITH ONE BRACKET",
+      "at": [
+        0.2419277108433735,
+        0.5392895586652314
+      ],
+      "leader": [
+        0.2972289156626506,
+        0.5974165769644779
+      ],
+      "anchor": "end",
+      "wrap_chars": 18
+    },
+    {
+      "label": "INTERNAL DEPTH WITHOUT FANS",
+      "at": [
+        0.2419277108433735,
+        0.6458557588805167
+      ],
+      "leader": [
+        0.27418674698795176,
+        0.7007534983853606
+      ],
+      "anchor": "end",
+      "wrap_chars": 18
+    },
+    {
+      "label": "PULL HANDLE PROJECTION",
+      "at": [
+        0.2419277108433735,
+        0.806243272335845
+      ],
+      "leader": [
+        0.34577108433734943,
+        0.9020452099031216
+      ],
+      "anchor": "end",
+      "wrap_chars": 18
+    },
+    {
+      "label": "PSU CLEARANCE TO NEAREST BRACKET",
+      "at": [
+        0.7457831325301205,
+        0.1668460710441335
+      ],
+      "leader": [
+        0.6880240963855422,
+        0.22066738428417654
+      ],
+      "anchor": "start",
+      "wrap_chars": 16
+    },
+    {
+      "label": "REAR PANEL TO RACK EARS",
+      "at": [
+        0.7457831325301205,
+        0.39289558665231433
+      ],
+      "leader": [
+        0.7267349397590361,
+        0.43057050592034446
+      ],
+      "anchor": "start",
+      "wrap_chars": 17
+    },
+    {
+      "label": "WIDTH WITH RACK EARS",
+      "at": [
+        0.7089156626506024,
+        0.961248654467169
+      ],
+      "leader": [
+        0.6314939759036144,
+        0.9429494079655544
+      ],
+      "anchor": "start",
+      "wrap_chars": 24
+    }
+  ]
+}
