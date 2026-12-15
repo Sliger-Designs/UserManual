@@ -838,5 +838,48 @@
       2019,
       663
     ]
+  },
+  "CX2250s": {
+    "path": "illustrations/published/covers/CX2257g-7d8088911862.jpg",
+    "sha256": "7d808891186203b2272d1748255a0d1be1841caa9e2df74a26c2b9fb78ddfc37",
+    "source_path": "sources/web/covers/CX2257g-b93104633b26.webp",
+    "source_sha256": "b93104633b2626144b0c09fb41c9211536e5d94dd2345d9436c443578c5f1c8a",
+    "product_url": "https://sliger.com/products/cx2250s",
+    "image_url": "https://sliger-part-images.s3.amazonaws.com/1312.webp",
+    "retrieved_at": "2026-11-23T18:56:00.293095+00:00",
+    "selection": "Shared CX2257g exterior photograph approved for CX2250s.",
+    "transformation": "EXIF orientation; fit within 2400x1800 without upscaling; cropped to the case with a 40 px margin (box [240, 456, 2259, 1119] of the 2400x1600 fit), so the cover shows it larger; RGB JPEG quality 94.",
+    "dimensions_px": [
+      2019,
+      663
+    ]
+  },
+  "CX2130s": {
+    "path": "illustrations/published/covers/CX2130s-cb3d46041dd2.jpg",
+    "sha256": "624c38e91127567de8dcba771554bc5939a4b0bb0f1f4b01e7f8be5ddd0287a3",
+    "source_path": "https://sliger-part-images.s3.amazonaws.com/1496.webp",
+    "source_sha256": "cb3d46041dd2ed7908864a6389c9327ab0a611b45cbbd7f5b86c0b043cf221ac",
+    "image_url": "https://sliger-part-images.s3.amazonaws.com/1496.webp",
+    "product_url": "https://sliger.com/products/cx2130s",
+    "selection": "Approved storefront cover.",
+    "transformation": "RGB JPEG quality 95.",
+    "dimensions_px": [
+      1800,
+      952
+    ]
+  },
+  "CX2177s": {
+    "path": "illustrations/published/covers/CX2177s-99774e9be97c.jpg",
+    "sha256": "107ea0803d346b598ef18521883a87b7d9c667411270204d81b60cf2ab6a3e61",
+    "source_path": "https://sliger-part-images.s3.amazonaws.com/1461.webp",
+    "source_sha256": "99774e9be97cf016ca49dd0ed786bbcd368eced3fa15964858b8aca5fede3a45",
+    "image_url": "https://sliger-part-images.s3.amazonaws.com/1461.webp",
+    "product_url": "https://sliger.com/products/cx2177s",
+    "selection": "Approved storefront cover.",
+    "transformation": "RGB JPEG quality 95.",
+    "dimensions_px": [
+      5880,
+      2316
+    ]
   }
 }

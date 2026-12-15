@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "sku": "CX2250s",
+  "status": "approved",
+  "release_ready": true,
+  "review_issues": [],
+  "facts": {
+    "height_description": {
+      "value": "2U",
+      "source": {
+        "id": "decision",
+        "record": "Approved CX2250s v1.0 manual, 2026-12-14"
+      }
+    },
+    "rack_ear_screw_count": {
+      "value": 4,
+      "source": {
+        "id": "decision",
+        "record": "Approved CX2250s v1.0 manual, 2026-12-14"
+      }
+    },
+    "rack_ear_screws_per_side": {
+      "value": 2,
+      "source": {
+        "id": "decision",
+        "record": "Approved CX2250s v1.0 manual, 2026-12-14"
+      }
+    },
+    "depth_in": {
+      "value": 25,
+      "source": {
+        "id": "decision",
+        "record": "Approved CX2250s v1.0 manual, 2026-12-14"
+      }
+    }
+  }
+}

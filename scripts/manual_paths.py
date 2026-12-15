@@ -6,6 +6,7 @@ ACCESSORY_SKUS = {'KIT-NAS-RETROFIT'}
 MODEL_CATEGORIES = {
     'CX2130a': '2u',
     'CX2130c': '2u',
+    'CX2130s': '2u',
     'CX2130x': '2u',
     'CX2151a': '2u',
     'CX2151c': '2u',
@@ -14,7 +15,9 @@ MODEL_CATEGORIES = {
     'CX2137b': '2u',
     'CX2177a': '2u',
     'CX2177c': '2u',
+    'CX2177s': '2u',
     'CX2177x': '2u',
+    'CX2250s': '2u',
     'CX2257g': '2u',
     'CX3150a': '3u',
     'CX3150i': '3u',

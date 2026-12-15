@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "sku": "CX2130s",
+  "status": "approved",
+  "release_ready": true,
+  "review_issues": [],
+  "facts": {
+    "height_description": {
+      "value": "2U",
+      "source": {
+        "id": "decision",
+        "record": "Approved CX2130s v1.0 manual, 2026-12-14"
+      }
+    },
+    "rack_ear_screw_count": {
+      "value": 4,
+      "source": {
+        "id": "decision",
+        "record": "Approved CX2130s v1.0 manual, 2026-12-14"
+      }
+    },
+    "rack_ear_screws_per_side": {
+      "value": 2,
+      "source": {
+        "id": "decision",
+        "record": "Approved CX2130s v1.0 manual, 2026-12-14"
+      }
+    },
+    "outer_dimensions_mm": {
+      "value": {
+        "depth": 330.2,
+        "width": 431.8,
+        "height": 87.88
+      },
+      "source": {
+        "id": "decision",
+        "record": "Approved CX2130s v1.0 manual, 2026-12-14"
+      }
+    },
+    "depth_in": {
+      "value": 13,
+      "source": {
+        "id": "decision",
+        "record": "Approved CX2130s v1.0 manual, 2026-12-14"
+      }
+    }
+  }
+}

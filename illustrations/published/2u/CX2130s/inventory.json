@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "model": "CX2130s",
+  "items": [
+    {
+      "id": "cx2130s-654b418edeaf",
+      "original_filename": "CX2130s-CHASSIS_EXPLODE.jpg",
+      "local_path": "illustrations/source/2u/CX2130s/CX2130s-CHASSIS_EXPLODE.jpg",
+      "width_px": 9000,
+      "height_px": 5082,
+      "format": "JPEG",
+      "size_bytes": 3543684,
+      "sha256": "654b418edeaf4f417b620abf252cd25432a48306393521ff396f4af3890b28b5",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-25cdff5b222f",
+      "original_filename": "_CX2130s_topDims2.jpg",
+      "local_path": "illustrations/source/2u/CX2130s/_CX2130s_topDims2.jpg",
+      "width_px": 7000,
+      "height_px": 3995,
+      "format": "JPEG",
+      "size_bytes": 1854590,
+      "sha256": "25cdff5b222f6b4b4ed78f3b4eb77dcf356ba5e936d7104e944efa1ece5a5774",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-0575d2e62758",
+      "original_filename": "CX2130s-1a.jpg",
+      "local_path": "illustrations/source/2u/CX2130s/CX2130s-1a.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 170437,
+      "sha256": "0575d2e62758d5c1385c6c93d0d04f87a5fce4ff67ae9730587e8be18b8a9d04",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-f79aa8100896",
+      "original_filename": "CX2130s-1b.jpg",
+      "local_path": "illustrations/source/2u/CX2130s/CX2130s-1b.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 298353,
+      "sha256": "f79aa810089639cd5762b131ad981986948fb8a14e35c401c2bb82a1f640aac3",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-a56059371996",
+      "original_filename": "CX2130s-1c.jpg",
+      "local_path": "illustrations/source/2u/CX2130s/CX2130s-1c.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 311520,
+      "sha256": "a56059371996e04016ba8430c283d85ceecf00c174538c9092efcddc1bc4881b",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-55be7b66e35b",
+      "original_filename": "CX2130s-bracket-lift.jpg",
+      "local_path": "illustrations/source/2u/CX2130s/CX2130s-bracket-lift.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 605905,
+      "sha256": "55be7b66e35ba8c243ef58ca6e8678f6632c8a0fa6150b9a6d483ff498d557ea",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-a7bd6f2c99d5",
+      "original_filename": "CX2130s-side-support.jpg",
+      "local_path": "illustrations/source/2u/CX2130s/CX2130s-side-support.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 376449,
+      "sha256": "a7bd6f2c99d5c07c4ea0e72bc665e1fb5afbaad8796e550bca7c5d61d4060797",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-4c22da923732",
+      "original_filename": "CX2130s-2.jpg",
+      "local_path": "illustrations/source/2u/CX2130s/CX2130s-2.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 450884,
+      "sha256": "4c22da92373287f3342e218c6d3e90aebf6f0b8bb4ec72ab68570b195690244f",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-ce3f535b9b09",
+      "original_filename": "CX2130s-3.jpg",
+      "local_path": "illustrations/source/2u/CX2130s/CX2130s-3.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 293996,
+      "sha256": "ce3f535b9b0917224cb75f8d07dec0398dd5643402f28a10a815d3fc2563da4b",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-b6b11a683757",
+      "original_filename": "CX2130s-4.jpg",
+      "local_path": "illustrations/source/2u/CX2130s/CX2130s-4.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 467311,
+      "sha256": "b6b11a683757dce9ba87ff95d60c436d3dc0b07b49f01b27438c1ae33a001fc2",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-45e3589b635b",
+      "original_filename": "CX2130s-5a.jpg",
+      "local_path": "illustrations/source/2u/CX2130s/CX2130s-5a.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 443412,
+      "sha256": "45e3589b635be79aeff84c95ff2054bcd59f40f5d347ff57b6c2ce3eb87222e8",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-30761e5bd8b3",
+      "original_filename": "CX2130s-5b.jpg",
+      "local_path": "illustrations/source/2u/CX2130s/CX2130s-5b.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 432473,
+      "sha256": "30761e5bd8b3627e1d8b99b66aa445e42aad05d1a2ccd1ec170eb1e5fdf28a5a",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-5d1b88dfda17",
+      "original_filename": "CX2130s-6.jpg",
+      "local_path": "illustrations/source/2u/CX2130s/CX2130s-6.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 469945,
+      "sha256": "5d1b88dfda1739413b6f03ef51a1f04b8e0b80d7513c7bdeab3dcc18e4e96a20",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-2aa8a2857f1d",
+      "original_filename": "CX2130s-7.jpg",
+      "local_path": "illustrations/source/2u/CX2130s/CX2130s-7.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 508525,
+      "sha256": "2aa8a2857f1d07bf115609d7c2e90e11ed92c56ea99657a625781940079c0ade",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-5b7ea0549a78",
+      "original_filename": "CX2130s-8.jpg",
+      "local_path": "illustrations/source/2u/CX2130s/CX2130s-8.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 568064,
+      "sha256": "5b7ea0549a7827eb2013cc21e162c9bb404dd59b92acfed50e765670f940cb0a",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-53736c3b0dfb",
+      "original_filename": "157.jpg",
+      "local_path": "https://sliger-part-images.s3.amazonaws.com/157.webp",
+      "width_px": 2057,
+      "height_px": 1200,
+      "format": "JPEG",
+      "size_bytes": 174050,
+      "sha256": "53736c3b0dfbf4b9deca6aca9dff6f27cffee71946b5ae935cdc0c25fdc6147c",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-1809cb8e5300",
+      "original_filename": "158.jpg",
+      "local_path": "https://sliger-part-images.s3.amazonaws.com/158.webp",
+      "width_px": 9000,
+      "height_px": 5250,
+      "format": "JPEG",
+      "size_bytes": 1539640,
+      "sha256": "1809cb8e5300eb9b0d0515479116d32182f8c989c1fb3105efd645a04588a564",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-a6bc12b8b0d7",
+      "original_filename": "159.jpg",
+      "local_path": "https://sliger-part-images.s3.amazonaws.com/159.webp",
+      "width_px": 2057,
+      "height_px": 1200,
+      "format": "JPEG",
+      "size_bytes": 210041,
+      "sha256": "a6bc12b8b0d7a7c24c6e05a20608facea896c6185c9cfa562029a1ff01071271",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-42d02a252163",
+      "original_filename": "160.jpg",
+      "local_path": "https://sliger-part-images.s3.amazonaws.com/160.webp",
+      "width_px": 2057,
+      "height_px": 1200,
+      "format": "JPEG",
+      "size_bytes": 143200,
+      "sha256": "42d02a252163e380f8a8b8e264deff6b1c861a6c715c1da88f701cc6aef33c0a",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-3c70de41d97f",
+      "original_filename": "CX2130s-9a.jpg",
+      "local_path": "illustrations/source/2u/CX2130s/CX2130s-9a.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 338849,
+      "sha256": "3c70de41d97fa19bb5c8d9b22e746cd468b3382e48226032a8b4778233344d1f",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-c097b49fabf2",
+      "original_filename": "CX2130s-9b.jpg",
+      "local_path": "illustrations/source/2u/CX2130s/CX2130s-9b.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 512145,
+      "sha256": "c097b49fabf2e3e2d5317ce49510be0761d7d9abae4d2c5482b8f4330549c7a3",
+      "selection_status": "selected"
+    }
+  ]
+}

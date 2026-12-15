@@ -1,0 +1,1 @@
+The front fans are at the bottom. The drawing shows the six-drive front bracket and the rear drive bracket above the power supply. Dimensions are in inches and millimeters. See the {{ ref('specifications', 'PCIe card clearance table') }} for card length limits.

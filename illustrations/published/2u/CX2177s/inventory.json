@@ -1,0 +1,303 @@
+{
+  "schema_version": 1,
+  "model": "CX2177s",
+  "items": [
+    {
+      "id": "cx2177s-ed9a564132ae",
+      "original_filename": "CX2177s-CHASSIS_EXPLODE-REV20261112-S.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-CHASSIS_EXPLODE-REV20261112-S.jpg",
+      "width_px": 5200,
+      "height_px": 2658,
+      "format": "JPEG",
+      "size_bytes": 1513824,
+      "sha256": "ed9a564132ae077cf19fd51661992d93f63c7e2d92178b6f8012494ee7d1a1bc",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-a33c163c5cff",
+      "original_filename": "_CX2177s_TOP-DIMS.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/_CX2177s_TOP-DIMS.jpg",
+      "width_px": 4000,
+      "height_px": 2283,
+      "format": "JPEG",
+      "size_bytes": 854759,
+      "sha256": "a33c163c5cffcf773be5b2d3a59c06507793fca619f965b0c301acec0f7a902e",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-9bf3c8539df4",
+      "original_filename": "CX2177s-1a.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-1a.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 160466,
+      "sha256": "9bf3c8539df4caae0130a6a3a300a48310a5d646f6d24f3af3a16a17ac2b5e64",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-5b9c4c2d4a0c",
+      "original_filename": "CX2177s-1b.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-1b.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 268147,
+      "sha256": "5b9c4c2d4a0caae7273de8a18e2f04cf62f83873a6ec3ca5e19334e99df2d737",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-0eb1dbf3392a",
+      "original_filename": "CX2177s-1c.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-1c.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 324310,
+      "sha256": "0eb1dbf3392a34754ef836e50f0d5a0ab034f0d9f328338b2dc3c090d79feac3",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-323387b25846",
+      "original_filename": "CX2177s-bracket-lift.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-bracket-lift.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 688079,
+      "sha256": "323387b25846ea519d80083de5354270fa918dd6488c49a9f920f5be8a06ae50",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-562b7160234a",
+      "original_filename": "CX2177s-side-support.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-side-support.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 370381,
+      "sha256": "562b7160234a083b53da6916ff1136191a65651b7df61b8ae4ceffd8a3818d01",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-25d3cbdca8a2",
+      "original_filename": "CX2177s-2.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-2.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 455606,
+      "sha256": "25d3cbdca8a22b6049c192743ce512ed530ca0cd0c2be162926404e396539462",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-db5c2e9af283",
+      "original_filename": "CX2177s-3.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-3.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 321755,
+      "sha256": "db5c2e9af283ae2a999cb98245680721f4e4d9b42812a9f142e189f798b4cc98",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-a7b509e67590",
+      "original_filename": "CX2177s-4.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-4.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 492868,
+      "sha256": "a7b509e67590c21000ab901aaf3e9543de6493b6eaf32d775a20710a9bee63e7",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-1112b5ad4bdc",
+      "original_filename": "CX2177s-rear-out.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-rear-out.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 366997,
+      "sha256": "1112b5ad4bdce2996142d3faed82e3111c9b7b27cd619d8f891e4cd9e94035f2",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-5fdbd1ef7bcc",
+      "original_filename": "CX2177s-rear-lift.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-rear-lift.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 548189,
+      "sha256": "5fdbd1ef7bcc207f70627de026a9510e7ff86c8021084ca8652c105baf7e5280",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-7a2ecd24b6cb",
+      "original_filename": "CX2177s-5a.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-5a.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 381631,
+      "sha256": "7a2ecd24b6cb7535d4d5b2b27ac4455600e0340590969963ff85cbc78951f9fe",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-5f3920c0ec03",
+      "original_filename": "CX2177s-5b.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-5b.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 391414,
+      "sha256": "5f3920c0ec03c7df01575363731575cb4c1f817342d4074f12cc8eb86549abe5",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-1bb7a75cc500",
+      "original_filename": "CX2177s-6.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-6.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 501758,
+      "sha256": "1bb7a75cc500e58a8ebf6b22b6cf4c53c54268a37ff68f8782b3b3c3988e77cf",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-736aae474bd1",
+      "original_filename": "CX2177s-7.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-7.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 349782,
+      "sha256": "736aae474bd117ecc59f7577cff5d1ff4520143119461b46d7fba4c15e550904",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-e5290a7cf767",
+      "original_filename": "CX2177s-8.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-8.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 476755,
+      "sha256": "e5290a7cf767d6966c9c453c3536137d5c005ec4d34e448fa9a7854def6017f9",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-f451bdfd1d22",
+      "original_filename": "4c_CX2177a_DRIVE BRACKET SSD INSTALL.jpg",
+      "local_path": "illustrations/source/2u/CX2177a/4c_CX2177a_DRIVE BRACKET SSD INSTALL.jpg",
+      "width_px": 4768,
+      "height_px": 3405,
+      "format": "JPEG",
+      "size_bytes": 590670,
+      "sha256": "f451bdfd1d225364277f66df41fec25ee71ff428fa357586bd829487dc827efb",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-d9cfe73bcf12",
+      "original_filename": "4d_CX2177a_DRIVE BRACKET HDD INSTALL.jpg",
+      "local_path": "illustrations/source/2u/CX2177a/4d_CX2177a_DRIVE BRACKET HDD INSTALL.jpg",
+      "width_px": 4006,
+      "height_px": 2861,
+      "format": "JPEG",
+      "size_bytes": 486660,
+      "sha256": "d9cfe73bcf1283be4c51c01afae8af9df8441c5c43a20974161154fc96a1a1ba",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-e667d9ad4bb7",
+      "original_filename": "CX2177s-rear-in.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-rear-in.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 493916,
+      "sha256": "e667d9ad4bb7293449712402c41e09a587b1a47a04efb558a310883c04e7d2eb",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-65931636374f",
+      "original_filename": "CX2177s-rear-side.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-rear-side.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 302578,
+      "sha256": "65931636374fd22892b6c29b7ff09e2c9c57075aa27533a8cdceac920f328fb8",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-53736c3b0dfb",
+      "original_filename": "157.jpg",
+      "local_path": "https://sliger-part-images.s3.amazonaws.com/157.webp",
+      "width_px": 2057,
+      "height_px": 1200,
+      "format": "JPEG",
+      "size_bytes": 174050,
+      "sha256": "53736c3b0dfbf4b9deca6aca9dff6f27cffee71946b5ae935cdc0c25fdc6147c",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-1809cb8e5300",
+      "original_filename": "158.jpg",
+      "local_path": "https://sliger-part-images.s3.amazonaws.com/158.webp",
+      "width_px": 9000,
+      "height_px": 5250,
+      "format": "JPEG",
+      "size_bytes": 1539640,
+      "sha256": "1809cb8e5300eb9b0d0515479116d32182f8c989c1fb3105efd645a04588a564",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-a6bc12b8b0d7",
+      "original_filename": "159.jpg",
+      "local_path": "https://sliger-part-images.s3.amazonaws.com/159.webp",
+      "width_px": 2057,
+      "height_px": 1200,
+      "format": "JPEG",
+      "size_bytes": 210041,
+      "sha256": "a6bc12b8b0d7a7c24c6e05a20608facea896c6185c9cfa562029a1ff01071271",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-42d02a252163",
+      "original_filename": "160.jpg",
+      "local_path": "https://sliger-part-images.s3.amazonaws.com/160.webp",
+      "width_px": 2057,
+      "height_px": 1200,
+      "format": "JPEG",
+      "size_bytes": 143200,
+      "sha256": "42d02a252163e380f8a8b8e264deff6b1c861a6c715c1da88f701cc6aef33c0a",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-e71ff4dd3943",
+      "original_filename": "CX2177s-9a.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-9a.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 340013,
+      "sha256": "e71ff4dd39436f428bc24e325ede5f4e7dcdef1b8985577ea8938664387d7279",
+      "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-ef87264125db",
+      "original_filename": "CX2177s-9b.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-9b.jpg",
+      "width_px": 2400,
+      "height_px": 1500,
+      "format": "JPEG",
+      "size_bytes": 382097,
+      "sha256": "ef87264125db4dd21aad44d5a54d69d49111df5009d5b5cb2b895e8abd48ba3a",
+      "selection_status": "selected"
+    }
+  ]
+}
