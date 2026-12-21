@@ -250,5 +250,17 @@
     ],
     "transformation": "Approved JPEG, no crop.",
     "status": "approved"
+  },
+  "CX2250s-front-clearance.jpg": {
+    "path": "illustrations/published/2u/CX2250s/cx2250s-ffd1bb0be15b.jpg",
+    "source_path": "illustrations/source/2u/CX2250s/CX2250s-front-clearance.jpg",
+    "source_sha256": "ffd1bb0be15bb32f7d8b57ae1f9ca23dfe63f0d57ee53b2db850ad968e687d6a",
+    "sha256": "ffd1bb0be15bb32f7d8b57ae1f9ca23dfe63f0d57ee53b2db850ad968e687d6a",
+    "dimensions_px": [
+      1600,
+      477
+    ],
+    "transformation": "Approved JPEG, no crop.",
+    "status": "approved"
   }
 }

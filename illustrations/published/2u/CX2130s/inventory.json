@@ -232,6 +232,17 @@
       "size_bytes": 512145,
       "sha256": "c097b49fabf2e3e2d5317ce49510be0761d7d9abae4d2c5482b8f4330549c7a3",
       "selection_status": "selected"
+    },
+    {
+      "id": "cx2130s-ffd1bb0be15b",
+      "original_filename": "CX2130s-front-clearance.jpg",
+      "local_path": "illustrations/source/2u/CX2130s/CX2130s-front-clearance.jpg",
+      "width_px": 1600,
+      "height_px": 477,
+      "format": "JPEG",
+      "size_bytes": 122830,
+      "sha256": "ffd1bb0be15bb32f7d8b57ae1f9ca23dfe63f0d57ee53b2db850ad968e687d6a",
+      "selection_status": "selected"
     }
   ]
 }

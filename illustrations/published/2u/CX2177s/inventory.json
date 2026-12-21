@@ -298,6 +298,17 @@
       "size_bytes": 382097,
       "sha256": "ef87264125db4dd21aad44d5a54d69d49111df5009d5b5cb2b895e8abd48ba3a",
       "selection_status": "selected"
+    },
+    {
+      "id": "cx2177s-ace8bfdabba8",
+      "original_filename": "CX2177s-front-clearance.jpg",
+      "local_path": "illustrations/source/2u/CX2177s/CX2177s-front-clearance.jpg",
+      "width_px": 1800,
+      "height_px": 1286,
+      "format": "JPEG",
+      "size_bytes": 197553,
+      "sha256": "ace8bfdabba853906a0c1b07ba974b7f3e8b5abb3e3f79966d8013b6a4230f15",
+      "selection_status": "selected"
     }
   ]
 }

@@ -14,6 +14,7 @@
       "25 mm",
       "HSB-233B",
       "Mini-ITX",
+      "Mini-DTX",
       "SFX-L",
       "32 2.5-inch"
     ],
@@ -66,13 +67,24 @@
     },
     {
       "id": "dimensions",
-      "title": "Clearance drawing \u2014 top view",
+      "title": "Clearance drawing — top view",
       "section": "01 / PRODUCT INFORMATION",
       "source": "dimensions.md",
       "images": [
         "_CX2130s_topDims2.jpg"
       ],
       "layout": "reference-drawing"
+    },
+    {
+      "id": "front-clearance",
+      "title": "Front-view component clearances",
+      "section": "01 / PRODUCT INFORMATION",
+      "source": "front-clearance.md",
+      "images": [
+        "CX2130s-front-clearance.jpg"
+      ],
+      "layout": "reference-drawing",
+      "crop_margins": true
     },
     {
       "id": "specifications",
@@ -355,7 +367,7 @@
   "missing_assets": [],
   "cover_description": "13\" DEEP 2U CHASSIS",
   "cover_description_detail": [
-    "MINI-ITX",
+    "MINI-ITX / MINI-DTX",
     "INTERNAL DRIVE BRACKET"
   ],
   "cover_format": "landscape",

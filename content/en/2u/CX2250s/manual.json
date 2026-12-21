@@ -9,6 +9,8 @@
   "text_checks": {
     "required": [
       "HSB-236A",
+      "64 SSD",
+      "middle position empty",
       "three brackets",
       "SFX-L",
       "32 2.5-inch",
@@ -70,7 +72,7 @@
     },
     {
       "id": "dimensions",
-      "title": "Clearance drawing \u2014 top view",
+      "title": "Clearance drawing — top view",
       "section": "01 / PRODUCT INFORMATION",
       "source": "dimensions.md",
       "images": [
@@ -81,6 +83,17 @@
       "image_annotations": {
         "CX2250s-INT-top-4000.jpg": "top-view-dimensions.json"
       }
+    },
+    {
+      "id": "front-clearance",
+      "title": "Front-view component clearances",
+      "section": "01 / PRODUCT INFORMATION",
+      "source": "front-clearance.md",
+      "images": [
+        "CX2250s-front-clearance.jpg"
+      ],
+      "layout": "reference-drawing",
+      "crop_margins": true
     },
     {
       "id": "specifications",
