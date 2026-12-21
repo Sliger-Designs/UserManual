@@ -232,6 +232,17 @@
       "size_bytes": 522437,
       "sha256": "751c39fb1931daf6c0469b1bdfb5c8eea011d0b755afdcd289d70e6fe4d23f63",
       "selection_status": "selected"
+    },
+    {
+      "id": "cx2250s-ffd1bb0be15b",
+      "original_filename": "CX2250s-front-clearance.jpg",
+      "local_path": "illustrations/source/2u/CX2250s/CX2250s-front-clearance.jpg",
+      "width_px": 1600,
+      "height_px": 477,
+      "format": "JPEG",
+      "size_bytes": 122830,
+      "sha256": "ffd1bb0be15bb32f7d8b57ae1f9ca23dfe63f0d57ee53b2db850ad968e687d6a",
+      "selection_status": "selected"
     }
   ]
 }

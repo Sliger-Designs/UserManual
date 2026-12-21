@@ -64,7 +64,7 @@
     },
     {
       "id": "dimensions",
-      "title": "Clearance drawing \u2014 top view",
+      "title": "Clearance drawing — top view",
       "section": "01 / PRODUCT INFORMATION",
       "source": "dimensions.md",
       "images": [
@@ -72,6 +72,17 @@
       ],
       "layout": "reference-drawing",
       "layout_variant": "notes-above"
+    },
+    {
+      "id": "front-clearance",
+      "title": "Front-view component clearances",
+      "section": "01 / PRODUCT INFORMATION",
+      "source": "front-clearance.md",
+      "images": [
+        "CX2177s-front-clearance.jpg"
+      ],
+      "layout": "reference-drawing",
+      "crop_margins": true
     },
     {
       "id": "specifications",

@@ -32,6 +32,14 @@
     },
     {
       "page": 5,
+      "id": "front-clearance",
+      "title": "Front-view component clearances",
+      "markdown": [
+        "content/en/2u/CX2130s/front-clearance.md"
+      ]
+    },
+    {
+      "page": 6,
       "id": "specifications",
       "title": "Dimensions & compatibility",
       "markdown": [
@@ -39,7 +47,7 @@
       ]
     },
     {
-      "page": 6,
+      "page": 7,
       "id": "hardware",
       "title": "Hardware kit",
       "markdown": [
@@ -47,7 +55,7 @@
       ]
     },
     {
-      "page": 7,
+      "page": 8,
       "id": "front-ports",
       "title": "Front ports & connections",
       "markdown": [
@@ -55,7 +63,7 @@
       ]
     },
     {
-      "page": 8,
+      "page": 9,
       "id": "lid-removal",
       "title": "Remove the lid",
       "markdown": [
@@ -63,7 +71,7 @@
       ]
     },
     {
-      "page": 9,
+      "page": 10,
       "id": "bracket-removal",
       "title": "Remove the drive bracket",
       "markdown": [
@@ -71,7 +79,7 @@
       ]
     },
     {
-      "page": 10,
+      "page": 11,
       "id": "faceplate-removal",
       "title": "Remove the faceplate & filter",
       "markdown": [
@@ -79,7 +87,7 @@
       ]
     },
     {
-      "page": 11,
+      "page": 12,
       "id": "rack-ears",
       "title": "Install rack ears & handles",
       "markdown": [
@@ -87,7 +95,7 @@
       ]
     },
     {
-      "page": 12,
+      "page": 13,
       "id": "fan-installation",
       "title": "Install fans",
       "markdown": [
@@ -95,7 +103,7 @@
       ]
     },
     {
-      "page": 13,
+      "page": 14,
       "id": "motherboard-preparation",
       "title": "Prepare the motherboard area",
       "markdown": [
@@ -103,7 +111,7 @@
       ]
     },
     {
-      "page": 14,
+      "page": 15,
       "id": "motherboard-installation",
       "title": "Install the motherboard",
       "markdown": [
@@ -111,7 +119,7 @@
       ]
     },
     {
-      "page": 15,
+      "page": 16,
       "id": "psu-installation",
       "title": "Install the power supply",
       "markdown": [
@@ -119,7 +127,7 @@
       ]
     },
     {
-      "page": 16,
+      "page": 17,
       "id": "gpu-installation",
       "title": "Install a GPU or PCIe card",
       "markdown": [
@@ -127,7 +135,7 @@
       ]
     },
     {
-      "page": 17,
+      "page": 18,
       "id": "drive-cage-layouts-1",
       "title": "Identify the drive bracket",
       "markdown": [
@@ -135,7 +143,7 @@
       ]
     },
     {
-      "page": 18,
+      "page": 19,
       "id": "drives",
       "title": "Install the drives",
       "markdown": [
@@ -143,7 +151,7 @@
       ]
     },
     {
-      "page": 19,
+      "page": 20,
       "id": "cable-management",
       "title": "Route cables & close the chassis",
       "markdown": [
@@ -151,7 +159,7 @@
       ]
     },
     {
-      "page": 20,
+      "page": 21,
       "id": "support",
       "title": "Warranty & support",
       "markdown": [
@@ -160,7 +168,7 @@
       ]
     },
     {
-      "page": 21,
+      "page": 22,
       "id": "regulations",
       "title": "Regulations",
       "markdown": [
@@ -168,7 +176,7 @@
       ]
     },
     {
-      "page": 22,
+      "page": 23,
       "id": "revision-history",
       "title": "Manual revision history",
       "markdown": [
@@ -209,6 +217,14 @@
     },
     {
       "page": 5,
+      "id": "front-clearance",
+      "title": "Front-view component clearances",
+      "markdown": [
+        "content/en/2u/CX2177s/front-clearance.md"
+      ]
+    },
+    {
+      "page": 6,
       "id": "specifications",
       "title": "Dimensions & compatibility",
       "markdown": [
@@ -216,7 +232,7 @@
       ]
     },
     {
-      "page": 6,
+      "page": 7,
       "id": "hardware",
       "title": "Hardware kit",
       "markdown": [
@@ -224,7 +240,7 @@
       ]
     },
     {
-      "page": 7,
+      "page": 8,
       "id": "front-ports",
       "title": "Front ports & connections",
       "markdown": [
@@ -232,7 +248,7 @@
       ]
     },
     {
-      "page": 8,
+      "page": 9,
       "id": "lid-removal",
       "title": "Remove the lid",
       "markdown": [
@@ -240,7 +256,7 @@
       ]
     },
     {
-      "page": 9,
+      "page": 10,
       "id": "bracket-removal",
       "title": "Remove the front bracket",
       "markdown": [
@@ -248,7 +264,7 @@
       ]
     },
     {
-      "page": 10,
+      "page": 11,
       "id": "faceplate-removal",
       "title": "Remove the faceplate & filter",
       "markdown": [
@@ -256,7 +272,7 @@
       ]
     },
     {
-      "page": 11,
+      "page": 12,
       "id": "rack-ears",
       "title": "Install rack ears & handles",
       "markdown": [
@@ -264,7 +280,7 @@
       ]
     },
     {
-      "page": 12,
+      "page": 13,
       "id": "fan-installation",
       "title": "Install fans",
       "markdown": [
@@ -272,7 +288,7 @@
       ]
     },
     {
-      "page": 13,
+      "page": 14,
       "id": "drive-bracket-removal",
       "title": "Remove the rear drive bracket",
       "markdown": [
@@ -280,7 +296,7 @@
       ]
     },
     {
-      "page": 14,
+      "page": 15,
       "id": "motherboard-preparation",
       "title": "Prepare the motherboard area",
       "markdown": [
@@ -288,7 +304,7 @@
       ]
     },
     {
-      "page": 15,
+      "page": 16,
       "id": "motherboard-installation",
       "title": "Install the motherboard",
       "markdown": [
@@ -296,7 +312,7 @@
       ]
     },
     {
-      "page": 16,
+      "page": 17,
       "id": "psu-installation",
       "title": "Install the power supply",
       "markdown": [
@@ -304,7 +320,7 @@
       ]
     },
     {
-      "page": 17,
+      "page": 18,
       "id": "gpu-installation",
       "title": "Install a GPU or PCIe card",
       "markdown": [
@@ -312,7 +328,7 @@
       ]
     },
     {
-      "page": 18,
+      "page": 19,
       "id": "drive-bracket-drives",
       "title": "Fit the rear drives",
       "markdown": [
@@ -320,7 +336,7 @@
       ]
     },
     {
-      "page": 19,
+      "page": 20,
       "id": "drive-bracket-installation",
       "title": "Refit the rear bracket",
       "markdown": [
@@ -328,7 +344,7 @@
       ]
     },
     {
-      "page": 20,
+      "page": 21,
       "id": "drive-cage-layouts-1",
       "title": "Identify the front bracket",
       "markdown": [
@@ -336,7 +352,7 @@
       ]
     },
     {
-      "page": 21,
+      "page": 22,
       "id": "front-drives",
       "title": "Install the front drives",
       "markdown": [
@@ -344,7 +360,7 @@
       ]
     },
     {
-      "page": 22,
+      "page": 23,
       "id": "cable-management",
       "title": "Route cables & close the chassis",
       "markdown": [
@@ -352,7 +368,7 @@
       ]
     },
     {
-      "page": 23,
+      "page": 24,
       "id": "support",
       "title": "Warranty & support",
       "markdown": [
@@ -361,7 +377,7 @@
       ]
     },
     {
-      "page": 24,
+      "page": 25,
       "id": "regulations",
       "title": "Regulations",
       "markdown": [
@@ -369,7 +385,7 @@
       ]
     },
     {
-      "page": 25,
+      "page": 26,
       "id": "revision-history",
       "title": "Manual revision history",
       "markdown": [
@@ -410,6 +426,14 @@
     },
     {
       "page": 5,
+      "id": "front-clearance",
+      "title": "Front-view component clearances",
+      "markdown": [
+        "content/en/2u/CX2250s/front-clearance.md"
+      ]
+    },
+    {
+      "page": 6,
       "id": "specifications",
       "title": "Dimensions & compatibility",
       "markdown": [
@@ -417,7 +441,7 @@
       ]
     },
     {
-      "page": 6,
+      "page": 7,
       "id": "hardware",
       "title": "Hardware kit",
       "markdown": [
@@ -425,7 +449,7 @@
       ]
     },
     {
-      "page": 7,
+      "page": 8,
       "id": "front-ports",
       "title": "Front ports & connections",
       "markdown": [
@@ -433,7 +457,7 @@
       ]
     },
     {
-      "page": 8,
+      "page": 9,
       "id": "lid-removal",
       "title": "Remove the lid",
       "markdown": [
@@ -441,7 +465,7 @@
       ]
     },
     {
-      "page": 9,
+      "page": 10,
       "id": "bracket-removal",
       "title": "Remove drive brackets",
       "markdown": [
@@ -449,7 +473,7 @@
       ]
     },
     {
-      "page": 10,
+      "page": 11,
       "id": "faceplate-removal",
       "title": "Remove the faceplate & filter",
       "markdown": [
@@ -457,7 +481,7 @@
       ]
     },
     {
-      "page": 11,
+      "page": 12,
       "id": "rack-ears",
       "title": "Install rack ears & handles",
       "markdown": [
@@ -465,7 +489,7 @@
       ]
     },
     {
-      "page": 12,
+      "page": 13,
       "id": "fan-installation",
       "title": "Install fans",
       "markdown": [
@@ -473,7 +497,7 @@
       ]
     },
     {
-      "page": 13,
+      "page": 14,
       "id": "motherboard-preparation",
       "title": "Prepare the motherboard area",
       "markdown": [
@@ -481,7 +505,7 @@
       ]
     },
     {
-      "page": 14,
+      "page": 15,
       "id": "motherboard-installation",
       "title": "Install the motherboard",
       "markdown": [
@@ -489,7 +513,7 @@
       ]
     },
     {
-      "page": 15,
+      "page": 16,
       "id": "psu-installation",
       "title": "Install the power supply",
       "markdown": [
@@ -497,7 +521,7 @@
       ]
     },
     {
-      "page": 16,
+      "page": 17,
       "id": "gpu-installation",
       "title": "Install a GPU or PCIe card",
       "markdown": [
@@ -505,7 +529,7 @@
       ]
     },
     {
-      "page": 17,
+      "page": 18,
       "id": "drive-cage-layouts-1",
       "title": "Identify drive brackets",
       "markdown": [
@@ -513,7 +537,7 @@
       ]
     },
     {
-      "page": 18,
+      "page": 19,
       "id": "drives",
       "title": "Install the drives",
       "markdown": [
@@ -521,7 +545,7 @@
       ]
     },
     {
-      "page": 19,
+      "page": 20,
       "id": "cable-management",
       "title": "Route cables & close the chassis",
       "markdown": [
@@ -529,7 +553,7 @@
       ]
     },
     {
-      "page": 20,
+      "page": 21,
       "id": "support",
       "title": "Warranty & support",
       "markdown": [
@@ -538,7 +562,7 @@
       ]
     },
     {
-      "page": 21,
+      "page": 22,
       "id": "regulations",
       "title": "Regulations",
       "markdown": [
@@ -546,7 +570,7 @@
       ]
     },
     {
-      "page": 22,
+      "page": 23,
       "id": "revision-history",
       "title": "Manual revision history",
       "markdown": [

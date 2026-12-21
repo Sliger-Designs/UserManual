@@ -1,4 +1,4 @@
-Match your pre-installed brackets to the examples below. The chassis accepts up to three brackets in any combination.
+Match your pre-installed brackets to the examples below. The standard configuration includes three HSB-233B brackets.
 
 ### 1. HSB-222A
 
@@ -14,4 +14,4 @@ Six 3.5-inch drives in two stacks of three.
 
 ### 4. HSB-236A
 
-Up to 32 2.5-inch SSDs. Check the available power and data connections.
+Up to 32 2.5-inch SSDs. Use at most two of these brackets. See {{ ref('specifications', 'SSD bracket placement') }}.
