@@ -13,6 +13,6 @@
 | Motherboard | Front fan thickness | Maximum card length |
 | --- | --- | --- |
 | SSI-CEB or EATX | 25 mm | 267 mm |
-| ATX | 38 mm | 256 mm |
+| ATX and smaller (up to 244 mm deep) | 38 mm | 256 mm |
 
 Include the power connector in the card length. Leave room for the cable to bend and check that the motherboard power and data plugs remain accessible.

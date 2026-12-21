@@ -6,17 +6,17 @@
       {
         "use": "hardware A: name",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware A: name",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware A: name",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -27,17 +27,17 @@
       {
         "use": "hardware A: description",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware A: description",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware A: description",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -48,17 +48,17 @@
       {
         "use": "hardware B: name",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware B: name",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware B: name",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -69,32 +69,32 @@
       {
         "use": "hardware B: description",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware D: description",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware B: description",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware D: description",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware B: description",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware D: description",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -105,17 +105,17 @@
       {
         "use": "hardware C: name",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware C: name",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware C: name",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -126,17 +126,17 @@
       {
         "use": "hardware C: description",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware C: description",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware C: description",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -147,17 +147,17 @@
       {
         "use": "hardware C: color_label",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware C: color_label",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware C: color_label",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -168,17 +168,17 @@
       {
         "use": "hardware D: name",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware D: name",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware D: name",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -189,17 +189,17 @@
       {
         "use": "hardware E: name",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware E: name",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware E: name",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -210,17 +210,17 @@
       {
         "use": "hardware E: description",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware E: description",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware E: description",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -231,17 +231,17 @@
       {
         "use": "hardware F: name",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware F: name",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware F: name",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -252,17 +252,17 @@
       {
         "use": "hardware F: description",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware F: description",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware F: description",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -273,17 +273,17 @@
       {
         "use": "hardware G: name",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware G: name",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware G: name",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -294,17 +294,17 @@
       {
         "use": "hardware G: description",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware G: description",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware G: description",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -315,17 +315,17 @@
       {
         "use": "hardware H: name",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware H: name",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware H: name",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -336,17 +336,17 @@
       {
         "use": "hardware H: description",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware H: description",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware H: description",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -357,32 +357,32 @@
       {
         "use": "hardware H: quantity",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware I: quantity",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware H: quantity",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware I: quantity",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware H: quantity",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware I: quantity",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -393,17 +393,17 @@
       {
         "use": "hardware I: name",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware I: name",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware I: name",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -414,17 +414,17 @@
       {
         "use": "hardware I: description",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware I: description",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware I: description",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -439,8 +439,8 @@
       }
     ]
   },
-  "s_fcdc2b89e8a01dc5": {
-    "source": "MINI-ITX",
+  "s_b239d848d4d7d135": {
+    "source": "MINI-ITX / MINI-DTX",
     "translation": "",
     "contexts": [
       {
@@ -590,7 +590,7 @@
       {
         "use": "title",
         "model": "CX2130s",
-        "page": 17
+        "page": 18
       }
     ]
   },
@@ -611,7 +611,12 @@
       {
         "use": "cross-reference: word before the page number, as in \"(page 8)\"",
         "model": "CX2130s",
-        "page": 18
+        "page": 5
+      },
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "CX2130s",
+        "page": 19
       },
       {
         "use": "cross-reference: word before the page number, as in \"(page 8)\"",
@@ -636,12 +641,17 @@
       {
         "use": "cross-reference: word before the page number, as in \"(page 8)\"",
         "model": "CX2177s",
-        "page": 17
+        "page": 6
       },
       {
         "use": "cross-reference: word before the page number, as in \"(page 8)\"",
         "model": "CX2177s",
-        "page": 21
+        "page": 18
+      },
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "CX2177s",
+        "page": 22
       },
       {
         "use": "cross-reference: word before the page number, as in \"(page 8)\"",
@@ -656,12 +666,22 @@
       {
         "use": "cross-reference: word before the page number, as in \"(page 8)\"",
         "model": "CX2250s",
-        "page": 16
+        "page": 5
+      },
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "CX2250s",
+        "page": 17
       },
       {
         "use": "cross-reference: word before the page number, as in \"(page 8)\"",
         "model": "CX2250s",
         "page": 18
+      },
+      {
+        "use": "cross-reference: word before the page number, as in \"(page 8)\"",
+        "model": "CX2250s",
+        "page": 19
       }
     ]
   },
@@ -717,6 +737,11 @@
       },
       {
         "use": "section",
+        "model": "CX2130s",
+        "page": 8
+      },
+      {
+        "use": "section",
         "model": "CX2177s",
         "page": 3
       },
@@ -742,6 +767,11 @@
       },
       {
         "use": "section",
+        "model": "CX2177s",
+        "page": 8
+      },
+      {
+        "use": "section",
         "model": "CX2250s",
         "page": 3
       },
@@ -764,6 +794,11 @@
         "use": "section",
         "model": "CX2250s",
         "page": 7
+      },
+      {
+        "use": "section",
+        "model": "CX2250s",
+        "page": 8
       }
     ]
   },
@@ -779,7 +814,7 @@
       {
         "use": "title",
         "model": "CX2130s",
-        "page": 8
+        "page": 9
       },
       {
         "use": "cross-reference link text",
@@ -789,7 +824,7 @@
       {
         "use": "title",
         "model": "CX2177s",
-        "page": 8
+        "page": 9
       },
       {
         "use": "cross-reference link text",
@@ -799,7 +834,7 @@
       {
         "use": "title",
         "model": "CX2250s",
-        "page": 8
+        "page": 9
       }
     ]
   },
@@ -815,7 +850,7 @@
       {
         "use": "title",
         "model": "CX2130s",
-        "page": 10
+        "page": 11
       },
       {
         "use": "cross-reference link text",
@@ -825,7 +860,7 @@
       {
         "use": "title",
         "model": "CX2177s",
-        "page": 10
+        "page": 11
       },
       {
         "use": "cross-reference link text",
@@ -835,7 +870,7 @@
       {
         "use": "title",
         "model": "CX2250s",
-        "page": 10
+        "page": 11
       }
     ]
   },
@@ -851,7 +886,7 @@
       {
         "use": "title",
         "model": "CX2130s",
-        "page": 12
+        "page": 13
       },
       {
         "use": "cross-reference link text",
@@ -861,7 +896,7 @@
       {
         "use": "title",
         "model": "CX2177s",
-        "page": 12
+        "page": 13
       },
       {
         "use": "cross-reference link text",
@@ -871,7 +906,7 @@
       {
         "use": "title",
         "model": "CX2250s",
-        "page": 12
+        "page": 13
       }
     ]
   },
@@ -887,7 +922,7 @@
       {
         "use": "title",
         "model": "CX2130s",
-        "page": 7
+        "page": 8
       },
       {
         "use": "cross-reference link text",
@@ -897,7 +932,7 @@
       {
         "use": "title",
         "model": "CX2177s",
-        "page": 7
+        "page": 8
       },
       {
         "use": "cross-reference link text",
@@ -907,7 +942,7 @@
       {
         "use": "title",
         "model": "CX2250s",
-        "page": 7
+        "page": 8
       }
     ]
   },
@@ -923,7 +958,7 @@
       {
         "use": "title",
         "model": "CX2130s",
-        "page": 11
+        "page": 12
       },
       {
         "use": "cross-reference link text",
@@ -933,7 +968,7 @@
       {
         "use": "title",
         "model": "CX2177s",
-        "page": 11
+        "page": 12
       },
       {
         "use": "cross-reference link text",
@@ -943,7 +978,7 @@
       {
         "use": "title",
         "model": "CX2250s",
-        "page": 11
+        "page": 12
       }
     ]
   },
@@ -959,12 +994,12 @@
       {
         "use": "title",
         "model": "CX2130s",
-        "page": 9
+        "page": 10
       },
       {
         "use": "cross-reference link text",
         "model": "CX2130s",
-        "page": 18
+        "page": 19
       }
     ]
   },
@@ -1147,8 +1182,8 @@
       }
     ]
   },
-  "s_93f78c6771549a03": {
-    "source": "Dimensions & compatibility",
+  "s_2269850583debe12": {
+    "source": "Front-view component clearances",
     "translation": "",
     "contexts": [
       {
@@ -1162,6 +1197,48 @@
         "page": 5
       },
       {
+        "use": "title",
+        "model": "CX2250s",
+        "page": 5
+      }
+    ]
+  },
+  "s_015b4e0a76e50458": {
+    "source": "Specifications",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cross-reference link text",
+        "model": "CX2130s",
+        "page": 5
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX2177s",
+        "page": 5
+      },
+      {
+        "use": "cross-reference link text",
+        "model": "CX2250s",
+        "page": 5
+      }
+    ]
+  },
+  "s_93f78c6771549a03": {
+    "source": "Dimensions & compatibility",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2130s",
+        "page": 6
+      },
+      {
+        "use": "title",
+        "model": "CX2177s",
+        "page": 6
+      },
+      {
         "use": "cross-reference link text",
         "model": "CX2250s",
         "page": 4
@@ -1169,7 +1246,7 @@
       {
         "use": "title",
         "model": "CX2250s",
-        "page": 5
+        "page": 6
       }
     ]
   },
@@ -1180,17 +1257,17 @@
       {
         "use": "title",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "title",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "title",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -1201,17 +1278,17 @@
       {
         "use": "diagram accessibility label",
         "model": "CX2130s",
-        "page": 7
+        "page": 8
       },
       {
         "use": "diagram accessibility label",
         "model": "CX2177s",
-        "page": 7
+        "page": 8
       },
       {
         "use": "diagram accessibility label",
         "model": "CX2250s",
-        "page": 7
+        "page": 8
       }
     ]
   },
@@ -1222,17 +1299,17 @@
       {
         "use": "diagram accessibility label",
         "model": "CX2130s",
-        "page": 7
+        "page": 8
       },
       {
         "use": "diagram accessibility label",
         "model": "CX2177s",
-        "page": 7
+        "page": 8
       },
       {
         "use": "diagram accessibility label",
         "model": "CX2250s",
-        "page": 7
+        "page": 8
       }
     ]
   },
@@ -1243,11 +1320,6 @@
       {
         "use": "section",
         "model": "CX2130s",
-        "page": 8
-      },
-      {
-        "use": "section",
-        "model": "CX2130s",
         "page": 9
       },
       {
@@ -1262,8 +1334,8 @@
       },
       {
         "use": "section",
-        "model": "CX2177s",
-        "page": 8
+        "model": "CX2130s",
+        "page": 12
       },
       {
         "use": "section",
@@ -1282,8 +1354,8 @@
       },
       {
         "use": "section",
-        "model": "CX2250s",
-        "page": 8
+        "model": "CX2177s",
+        "page": 12
       },
       {
         "use": "section",
@@ -1299,6 +1371,11 @@
         "use": "section",
         "model": "CX2250s",
         "page": 11
+      },
+      {
+        "use": "section",
+        "model": "CX2250s",
+        "page": 12
       }
     ]
   },
@@ -1309,12 +1386,7 @@
       {
         "use": "hardware A: reference in instructions",
         "model": "CX2130s",
-        "page": 8
-      },
-      {
-        "use": "hardware A: reference in instructions",
-        "model": "CX2130s",
-        "page": 14
+        "page": 9
       },
       {
         "use": "hardware A: reference in instructions",
@@ -1329,22 +1401,22 @@
       {
         "use": "hardware A: reference in instructions",
         "model": "CX2130s",
-        "page": 19
+        "page": 17
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX2130s",
+        "page": 20
       },
       {
         "use": "hardware A: reference in instructions",
         "model": "CX2177s",
-        "page": 8
+        "page": 9
       },
       {
         "use": "hardware A: reference in instructions",
         "model": "CX2177s",
-        "page": 13
-      },
-      {
-        "use": "hardware A: reference in instructions",
-        "model": "CX2177s",
-        "page": 15
+        "page": 14
       },
       {
         "use": "hardware A: reference in instructions",
@@ -1369,17 +1441,17 @@
       {
         "use": "hardware A: reference in instructions",
         "model": "CX2177s",
-        "page": 22
+        "page": 20
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX2177s",
+        "page": 23
       },
       {
         "use": "hardware A: reference in instructions",
         "model": "CX2250s",
-        "page": 8
-      },
-      {
-        "use": "hardware A: reference in instructions",
-        "model": "CX2250s",
-        "page": 14
+        "page": 9
       },
       {
         "use": "hardware A: reference in instructions",
@@ -1394,7 +1466,12 @@
       {
         "use": "hardware A: reference in instructions",
         "model": "CX2250s",
-        "page": 19
+        "page": 17
+      },
+      {
+        "use": "hardware A: reference in instructions",
+        "model": "CX2250s",
+        "page": 20
       }
     ]
   },
@@ -1405,42 +1482,42 @@
       {
         "use": "hardware E: reference in instructions",
         "model": "CX2130s",
-        "page": 9
+        "page": 10
       },
       {
         "use": "hardware E: reference in instructions",
         "model": "CX2130s",
-        "page": 18
-      },
-      {
-        "use": "hardware E: reference in instructions",
-        "model": "CX2177s",
-        "page": 9
-      },
-      {
-        "use": "hardware E: reference in instructions",
-        "model": "CX2177s",
-        "page": 13
-      },
-      {
-        "use": "hardware E: reference in instructions",
-        "model": "CX2177s",
         "page": 19
       },
       {
         "use": "hardware E: reference in instructions",
         "model": "CX2177s",
-        "page": 21
+        "page": 10
+      },
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX2177s",
+        "page": 14
+      },
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX2177s",
+        "page": 20
+      },
+      {
+        "use": "hardware E: reference in instructions",
+        "model": "CX2177s",
+        "page": 22
       },
       {
         "use": "hardware E: reference in instructions",
         "model": "CX2250s",
-        "page": 9
+        "page": 10
       },
       {
         "use": "hardware E: reference in instructions",
         "model": "CX2250s",
-        "page": 18
+        "page": 19
       }
     ]
   },
@@ -1451,17 +1528,17 @@
       {
         "use": "hardware H: reference in instructions",
         "model": "CX2130s",
-        "page": 11
+        "page": 12
       },
       {
         "use": "hardware H: reference in instructions",
         "model": "CX2177s",
-        "page": 11
+        "page": 12
       },
       {
         "use": "hardware H: reference in instructions",
         "model": "CX2250s",
-        "page": 11
+        "page": 12
       }
     ]
   },
@@ -1472,17 +1549,17 @@
       {
         "use": "hardware I: reference in instructions",
         "model": "CX2130s",
-        "page": 11
+        "page": 12
       },
       {
         "use": "hardware I: reference in instructions",
         "model": "CX2177s",
-        "page": 11
+        "page": 12
       },
       {
         "use": "hardware I: reference in instructions",
         "model": "CX2250s",
-        "page": 11
+        "page": 12
       }
     ]
   },
@@ -1493,17 +1570,17 @@
       {
         "use": "hardware F: reference in instructions",
         "model": "CX2130s",
-        "page": 11
+        "page": 12
       },
       {
         "use": "hardware F: reference in instructions",
         "model": "CX2177s",
-        "page": 11
+        "page": 12
       },
       {
         "use": "hardware F: reference in instructions",
         "model": "CX2250s",
-        "page": 11
+        "page": 12
       }
     ]
   },
@@ -1514,11 +1591,6 @@
       {
         "use": "section",
         "model": "CX2130s",
-        "page": 12
-      },
-      {
-        "use": "section",
-        "model": "CX2130s",
         "page": 13
       },
       {
@@ -1553,8 +1625,8 @@
       },
       {
         "use": "section",
-        "model": "CX2177s",
-        "page": 12
+        "model": "CX2130s",
+        "page": 20
       },
       {
         "use": "section",
@@ -1608,8 +1680,8 @@
       },
       {
         "use": "section",
-        "model": "CX2250s",
-        "page": 12
+        "model": "CX2177s",
+        "page": 23
       },
       {
         "use": "section",
@@ -1645,6 +1717,11 @@
         "use": "section",
         "model": "CX2250s",
         "page": 19
+      },
+      {
+        "use": "section",
+        "model": "CX2250s",
+        "page": 20
       }
     ]
   },
@@ -1655,17 +1732,17 @@
       {
         "use": "title",
         "model": "CX2130s",
-        "page": 13
-      },
-      {
-        "use": "title",
-        "model": "CX2177s",
         "page": 14
       },
       {
         "use": "title",
+        "model": "CX2177s",
+        "page": 15
+      },
+      {
+        "use": "title",
         "model": "CX2250s",
-        "page": 13
+        "page": 14
       }
     ]
   },
@@ -1676,17 +1753,12 @@
       {
         "use": "hardware C: reference in instructions",
         "model": "CX2130s",
-        "page": 13
+        "page": 14
       },
       {
         "use": "hardware C: reference in instructions",
         "model": "CX2130s",
-        "page": 14
-      },
-      {
-        "use": "hardware C: reference in instructions",
-        "model": "CX2177s",
-        "page": 14
+        "page": 15
       },
       {
         "use": "hardware C: reference in instructions",
@@ -1695,13 +1767,18 @@
       },
       {
         "use": "hardware C: reference in instructions",
-        "model": "CX2250s",
-        "page": 13
+        "model": "CX2177s",
+        "page": 16
       },
       {
         "use": "hardware C: reference in instructions",
         "model": "CX2250s",
         "page": 14
+      },
+      {
+        "use": "hardware C: reference in instructions",
+        "model": "CX2250s",
+        "page": 15
       }
     ]
   },
@@ -1712,17 +1789,17 @@
       {
         "use": "title",
         "model": "CX2130s",
-        "page": 14
-      },
-      {
-        "use": "title",
-        "model": "CX2177s",
         "page": 15
       },
       {
         "use": "title",
+        "model": "CX2177s",
+        "page": 16
+      },
+      {
+        "use": "title",
         "model": "CX2250s",
-        "page": 14
+        "page": 15
       }
     ]
   },
@@ -1733,17 +1810,17 @@
       {
         "use": "title",
         "model": "CX2130s",
-        "page": 15
-      },
-      {
-        "use": "title",
-        "model": "CX2177s",
         "page": 16
       },
       {
         "use": "title",
+        "model": "CX2177s",
+        "page": 17
+      },
+      {
+        "use": "title",
         "model": "CX2250s",
-        "page": 15
+        "page": 16
       }
     ]
   },
@@ -1754,17 +1831,17 @@
       {
         "use": "title",
         "model": "CX2130s",
-        "page": 16
-      },
-      {
-        "use": "title",
-        "model": "CX2177s",
         "page": 17
       },
       {
         "use": "title",
+        "model": "CX2177s",
+        "page": 18
+      },
+      {
+        "use": "title",
         "model": "CX2250s",
-        "page": 16
+        "page": 17
       }
     ]
   },
@@ -1775,17 +1852,17 @@
       {
         "use": "hardware G: reference in instructions",
         "model": "CX2130s",
-        "page": 16
-      },
-      {
-        "use": "hardware G: reference in instructions",
-        "model": "CX2177s",
         "page": 17
       },
       {
         "use": "hardware G: reference in instructions",
+        "model": "CX2177s",
+        "page": 18
+      },
+      {
+        "use": "hardware G: reference in instructions",
         "model": "CX2250s",
-        "page": 16
+        "page": 17
       }
     ]
   },
@@ -1796,12 +1873,12 @@
       {
         "use": "title",
         "model": "CX2130s",
-        "page": 18
+        "page": 19
       },
       {
         "use": "title",
         "model": "CX2250s",
-        "page": 18
+        "page": 19
       }
     ]
   },
@@ -1812,17 +1889,17 @@
       {
         "use": "title",
         "model": "CX2130s",
-        "page": 19
+        "page": 20
       },
       {
         "use": "title",
         "model": "CX2177s",
-        "page": 22
+        "page": 23
       },
       {
         "use": "title",
         "model": "CX2250s",
-        "page": 19
+        "page": 20
       }
     ]
   },
@@ -1833,17 +1910,17 @@
       {
         "use": "title",
         "model": "CX2130s",
-        "page": 20
+        "page": 21
       },
       {
         "use": "title",
         "model": "CX2177s",
-        "page": 23
+        "page": 24
       },
       {
         "use": "title",
         "model": "CX2250s",
-        "page": 20
+        "page": 21
       }
     ]
   },
@@ -1854,11 +1931,6 @@
       {
         "use": "section",
         "model": "CX2130s",
-        "page": 20
-      },
-      {
-        "use": "section",
-        "model": "CX2130s",
         "page": 21
       },
       {
@@ -1868,7 +1940,7 @@
       },
       {
         "use": "section",
-        "model": "CX2177s",
+        "model": "CX2130s",
         "page": 23
       },
       {
@@ -1883,8 +1955,8 @@
       },
       {
         "use": "section",
-        "model": "CX2250s",
-        "page": 20
+        "model": "CX2177s",
+        "page": 26
       },
       {
         "use": "section",
@@ -1895,32 +1967,16 @@
         "use": "section",
         "model": "CX2250s",
         "page": 22
+      },
+      {
+        "use": "section",
+        "model": "CX2250s",
+        "page": 23
       }
     ]
   },
   "s_d985e3d3a2c4923a": {
     "source": "Regulations",
-    "translation": "",
-    "contexts": [
-      {
-        "use": "title",
-        "model": "CX2130s",
-        "page": 21
-      },
-      {
-        "use": "title",
-        "model": "CX2177s",
-        "page": 24
-      },
-      {
-        "use": "title",
-        "model": "CX2250s",
-        "page": 21
-      }
-    ]
-  },
-  "s_86ec1bdcc59bb75e": {
-    "source": "Manual revision history",
     "translation": "",
     "contexts": [
       {
@@ -1937,6 +1993,27 @@
         "use": "title",
         "model": "CX2250s",
         "page": 22
+      }
+    ]
+  },
+  "s_86ec1bdcc59bb75e": {
+    "source": "Manual revision history",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "title",
+        "model": "CX2130s",
+        "page": 23
+      },
+      {
+        "use": "title",
+        "model": "CX2177s",
+        "page": 26
+      },
+      {
+        "use": "title",
+        "model": "CX2250s",
+        "page": 23
       }
     ]
   },
@@ -1968,17 +2045,17 @@
       {
         "use": "hardware key patch-color label",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware key patch-color label",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware key patch-color label",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -1989,17 +2066,17 @@
       {
         "use": "hardware image accessibility suffix",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware image accessibility suffix",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware image accessibility suffix",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -2010,17 +2087,17 @@
       {
         "use": "hardware key patch-color label",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware key patch-color label",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware key patch-color label",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -2031,17 +2108,17 @@
       {
         "use": "hardware key patch-color label",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware key patch-color label",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware key patch-color label",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -2052,17 +2129,17 @@
       {
         "use": "hardware key patch-color label",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware key patch-color label",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware key patch-color label",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -2073,17 +2150,17 @@
       {
         "use": "hardware key patch-color label",
         "model": "CX2130s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware key patch-color label",
         "model": "CX2177s",
-        "page": 6
+        "page": 7
       },
       {
         "use": "hardware key patch-color label",
         "model": "CX2250s",
-        "page": 6
+        "page": 7
       }
     ]
   },
@@ -2094,17 +2171,17 @@
       {
         "use": "front I/O table heading",
         "model": "CX2130s",
-        "page": 7
+        "page": 8
       },
       {
         "use": "front I/O table heading",
         "model": "CX2177s",
-        "page": 7
+        "page": 8
       },
       {
         "use": "front I/O table heading",
         "model": "CX2250s",
-        "page": 7
+        "page": 8
       }
     ]
   },
@@ -2115,17 +2192,17 @@
       {
         "use": "front I/O table heading",
         "model": "CX2130s",
-        "page": 7
+        "page": 8
       },
       {
         "use": "front I/O table heading",
         "model": "CX2177s",
-        "page": 7
+        "page": 8
       },
       {
         "use": "front I/O table heading",
         "model": "CX2250s",
-        "page": 7
+        "page": 8
       }
     ]
   },
@@ -2136,12 +2213,7 @@
       {
         "use": "hardware chip color; translate display text, keep internal color key",
         "model": "CX2130s",
-        "page": 8
-      },
-      {
-        "use": "hardware chip color; translate display text, keep internal color key",
-        "model": "CX2130s",
-        "page": 14
+        "page": 9
       },
       {
         "use": "hardware chip color; translate display text, keep internal color key",
@@ -2155,18 +2227,18 @@
       },
       {
         "use": "hardware chip color; translate display text, keep internal color key",
-        "model": "CX2177s",
-        "page": 8
+        "model": "CX2130s",
+        "page": 17
       },
       {
         "use": "hardware chip color; translate display text, keep internal color key",
         "model": "CX2177s",
-        "page": 13
+        "page": 9
       },
       {
         "use": "hardware chip color; translate display text, keep internal color key",
         "model": "CX2177s",
-        "page": 15
+        "page": 14
       },
       {
         "use": "hardware chip color; translate display text, keep internal color key",
@@ -2190,13 +2262,13 @@
       },
       {
         "use": "hardware chip color; translate display text, keep internal color key",
-        "model": "CX2250s",
-        "page": 8
+        "model": "CX2177s",
+        "page": 20
       },
       {
         "use": "hardware chip color; translate display text, keep internal color key",
         "model": "CX2250s",
-        "page": 14
+        "page": 9
       },
       {
         "use": "hardware chip color; translate display text, keep internal color key",
@@ -2207,6 +2279,11 @@
         "use": "hardware chip color; translate display text, keep internal color key",
         "model": "CX2250s",
         "page": 16
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX2250s",
+        "page": 17
       }
     ]
   },
@@ -2217,27 +2294,27 @@
       {
         "use": "hardware chip color; translate display text, keep internal color key",
         "model": "CX2130s",
-        "page": 9
+        "page": 10
       },
       {
         "use": "hardware chip color; translate display text, keep internal color key",
         "model": "CX2177s",
-        "page": 9
+        "page": 10
       },
       {
         "use": "hardware chip color; translate display text, keep internal color key",
         "model": "CX2177s",
-        "page": 13
+        "page": 14
       },
       {
         "use": "hardware chip color; translate display text, keep internal color key",
         "model": "CX2177s",
-        "page": 19
+        "page": 20
       },
       {
         "use": "hardware chip color; translate display text, keep internal color key",
         "model": "CX2250s",
-        "page": 9
+        "page": 10
       }
     ]
   },
@@ -2248,17 +2325,17 @@
       {
         "use": "hardware chip color; translate display text, keep internal color key",
         "model": "CX2130s",
-        "page": 11
+        "page": 12
       },
       {
         "use": "hardware chip color; translate display text, keep internal color key",
         "model": "CX2177s",
-        "page": 11
+        "page": 12
       },
       {
         "use": "hardware chip color; translate display text, keep internal color key",
         "model": "CX2250s",
-        "page": 11
+        "page": 12
       }
     ]
   },
@@ -2269,17 +2346,12 @@
       {
         "use": "hardware chip color; translate display text, keep internal color key",
         "model": "CX2130s",
-        "page": 13
+        "page": 14
       },
       {
         "use": "hardware chip color; translate display text, keep internal color key",
         "model": "CX2130s",
-        "page": 14
-      },
-      {
-        "use": "hardware chip color; translate display text, keep internal color key",
-        "model": "CX2177s",
-        "page": 14
+        "page": 15
       },
       {
         "use": "hardware chip color; translate display text, keep internal color key",
@@ -2288,13 +2360,18 @@
       },
       {
         "use": "hardware chip color; translate display text, keep internal color key",
-        "model": "CX2250s",
-        "page": 13
+        "model": "CX2177s",
+        "page": 16
       },
       {
         "use": "hardware chip color; translate display text, keep internal color key",
         "model": "CX2250s",
         "page": 14
+      },
+      {
+        "use": "hardware chip color; translate display text, keep internal color key",
+        "model": "CX2250s",
+        "page": 15
       }
     ]
   },
@@ -2359,12 +2436,12 @@
       {
         "use": "title",
         "model": "CX2177s",
-        "page": 9
+        "page": 10
       },
       {
         "use": "cross-reference link text",
         "model": "CX2177s",
-        "page": 21
+        "page": 22
       }
     ]
   },
@@ -2402,7 +2479,7 @@
       {
         "use": "cross-reference link text",
         "model": "CX2177s",
-        "page": 17
+        "page": 18
       }
     ]
   },
@@ -2413,7 +2490,7 @@
       {
         "use": "cross-reference link text",
         "model": "CX2177s",
-        "page": 5
+        "page": 6
       }
     ]
   },
@@ -2424,7 +2501,7 @@
       {
         "use": "title",
         "model": "CX2177s",
-        "page": 13
+        "page": 14
       }
     ]
   },
@@ -2435,7 +2512,7 @@
       {
         "use": "title",
         "model": "CX2177s",
-        "page": 18
+        "page": 19
       }
     ]
   },
@@ -2446,7 +2523,7 @@
       {
         "use": "hardware D: reference in instructions",
         "model": "CX2177s",
-        "page": 18
+        "page": 19
       }
     ]
   },
@@ -2457,7 +2534,7 @@
       {
         "use": "title",
         "model": "CX2177s",
-        "page": 19
+        "page": 20
       }
     ]
   },
@@ -2468,7 +2545,7 @@
       {
         "use": "title",
         "model": "CX2177s",
-        "page": 20
+        "page": 21
       }
     ]
   },
@@ -2479,7 +2556,7 @@
       {
         "use": "title",
         "model": "CX2177s",
-        "page": 21
+        "page": 22
       }
     ]
   },
@@ -2490,7 +2567,7 @@
       {
         "use": "hardware chip color; translate display text, keep internal color key",
         "model": "CX2177s",
-        "page": 18
+        "page": 19
       }
     ]
   },
@@ -2528,12 +2605,12 @@
       {
         "use": "title",
         "model": "CX2250s",
-        "page": 9
+        "page": 10
       },
       {
         "use": "cross-reference link text",
         "model": "CX2250s",
-        "page": 18
+        "page": 19
       }
     ]
   },
@@ -2676,7 +2753,18 @@
       {
         "use": "cross-reference link text",
         "model": "CX2250s",
-        "page": 16
+        "page": 17
+      }
+    ]
+  },
+  "s_4a699f369cad013d": {
+    "source": "SSD placement rules",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cross-reference link text",
+        "model": "CX2250s",
+        "page": 17
       }
     ]
   },
@@ -2687,7 +2775,18 @@
       {
         "use": "title",
         "model": "CX2250s",
-        "page": 17
+        "page": 18
+      }
+    ]
+  },
+  "s_2f8fb48942a258f5": {
+    "source": "SSD bracket placement",
+    "translation": "",
+    "contexts": [
+      {
+        "use": "cross-reference link text",
+        "model": "CX2250s",
+        "page": 18
       }
     ]
   }

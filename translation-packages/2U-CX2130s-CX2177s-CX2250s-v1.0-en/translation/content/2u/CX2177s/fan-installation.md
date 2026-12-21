@@ -1,6 +1,6 @@
 ### 1. Position the fans
 
-Use 25 mm thick fans with SSI-CEB or EATX motherboards. With an ATX board, 38 mm fans fit with up to 256 mm of PCIe card clearance.
+Use 25 mm thick fans with SSI-CEB or EATX motherboards. For ATX and smaller (up to 244 mm deep), 38 mm fans fit with up to 256 mm of PCIe card clearance.
 
 The example shows four 80 mm fans, each 25 mm thick. Point the airflow arrows into the chassis.
 

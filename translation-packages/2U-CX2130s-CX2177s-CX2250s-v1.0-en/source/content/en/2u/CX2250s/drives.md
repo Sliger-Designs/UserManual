@@ -6,4 +6,4 @@ Align the drive mounting holes with the bracket and use fasteners appropriate fo
 
 ### 2. Secure each bracket
 
-If you removed the HSB-300A side brackets, refit each one with its two {{ hw('E') }}. Lower the drive bracket onto the supports and reinstall its four silver 6-32 flat-head screws. Connect and check each drive before fitting the next bracket. Keep the cables clear of the fans and lid.
+If you removed the HSB-300A side brackets, refit each one with its two {{ hw('E') }}. When fitting one SSD bracket and two HDD brackets, place the SSD bracket closest to the motherboard. With two SSD brackets, leave the middle position empty. Lower the drive bracket onto the supports and reinstall its four silver 6-32 flat-head screws. Connect and check each drive before fitting the next bracket. Keep the cables clear of the fans and lid.
